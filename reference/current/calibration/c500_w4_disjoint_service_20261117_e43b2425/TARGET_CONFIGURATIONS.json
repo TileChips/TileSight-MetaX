@@ -1,0 +1,120 @@
+[
+  {
+    "case": "120_gemm_w4a16_s1_d1",
+    "parameters": {
+      "grid": [
+        2,
+        4,
+        1
+      ],
+      "block": [
+        128,
+        1,
+        1
+      ],
+      "buffers": [
+        [
+          "activation",
+          [
+            64,
+            128
+          ],
+          "fp16"
+        ],
+        [
+          "packed_weight",
+          [
+            64,
+            64
+          ],
+          "u8"
+        ],
+        [
+          "weight_scale",
+          [
+            64,
+            1
+          ],
+          "fp32"
+        ],
+        [
+          "weight_zero",
+          [
+            64,
+            1
+          ],
+          "u8"
+        ],
+        [
+          "output",
+          [
+            64,
+            64
+          ],
+          "fp16"
+        ]
+      ]
+    },
+    "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/120_gemm_w4a16/120_gemm_w4a16_s1_d1/prediction_current",
+    "source_sha256": "7b44e53c47284bee4cca4853c94b49a998ca5ceb6b8d68872759086d0677abbb"
+  },
+  {
+    "case": "120_gemm_w4a16_s2_d1",
+    "parameters": {
+      "grid": [
+        8,
+        8,
+        1
+      ],
+      "block": [
+        128,
+        1,
+        1
+      ],
+      "buffers": [
+        [
+          "activation",
+          [
+            128,
+            256
+          ],
+          "fp16"
+        ],
+        [
+          "packed_weight",
+          [
+            256,
+            128
+          ],
+          "u8"
+        ],
+        [
+          "weight_scale",
+          [
+            256,
+            2
+          ],
+          "fp32"
+        ],
+        [
+          "weight_zero",
+          [
+            256,
+            2
+          ],
+          "u8"
+        ],
+        [
+          "output",
+          [
+            128,
+            256
+          ],
+          "fp16"
+        ]
+      ]
+    },
+    "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/120_gemm_w4a16/120_gemm_w4a16_s2_d1/prediction_current",
+    "source_sha256": "f662dc428d3c7f77e363c2775eb1cec678f73a4adc9245ff4e29b89dda8cc5dc"
+  }
+]

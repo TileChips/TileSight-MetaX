@@ -1,0 +1,34 @@
+{
+  "actual_profile_sources": {
+    "architecture_class": "tilesight.arch.c500.C500",
+    "architecture_sha256": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+    "architecture_source": "/data/c500/c500_learning/run/ts_c500_v1_prediction378_20261106_d728cf31/shared/ts/tilesight/arch/c500.py",
+    "configuration": "/data/c500/c500_learning/run/ts_c500_v1_prediction378_20261106_d728cf31/shared/ts/C500_PREDICTION_DEFAULTS.json",
+    "configuration_sha256": "5a72e1e2ada95f9abe54a4515f7d1396fc4a28948843bfe04c6093555dc685af",
+    "microbenchmark_data": "/data/c500/c500_learning/run/ts_c500_v1_prediction378_20261106_d728cf31/shared/ts/profiles/c500_microbenchmark_gemm_2026-08-16.json",
+    "microbenchmark_sha256": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+    "mode": "C500().set_to_microbench(microbenchmark_data)",
+    "parameters": {
+      "core": "C500",
+      "ddr_bandwidth": 1589122048196.6082,
+      "ddr_capacity": 68719476736,
+      "fp16_cuda_core_flops": 3962930000000.0,
+      "freq": 1125000000.0,
+      "l2_bandwidth": 3686477000000.0,
+      "profile_name": "C500 Microbenchmark generated",
+      "sfu_flops": 1037088219000.0,
+      "sm_count": 104,
+      "smem_bandwidth": 14476410000000.0,
+      "warp_size": 64
+    },
+    "target_measurements_used": false
+  },
+  "analyze_calls": 0,
+  "build_program": "actual",
+  "build_variant_original": "actual_equal",
+  "cost_configuration_source": "exact archived cpu_worker freeze-prefix + unmodified cpu_prediction.configuration",
+  "policy": "c500.m2.fixed/1",
+  "snapshot_sha256": "4f71a2d4c0f04d7518d50a7284d56d5cdd64f97ce3b773b2f4ef2a9f27029188",
+  "source_model": "8ed8dd8c9f78a566721392b744aa0a0a382bf255ec6d2ed4b10cfd9d0d650f43",
+  "status": "pass"
+}

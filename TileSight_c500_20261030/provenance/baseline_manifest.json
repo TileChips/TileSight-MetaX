@@ -1,0 +1,1667 @@
+{
+  "upstream_head": "75428c41b7a1127497151a3db4316a1223d342cf",
+  "branch": "",
+  "source_root": "/data/c500_10/c500_64gb/c500_learning/src/TileSight_75428c41b7a1",
+  "copy_root": "/data/c500_10/c500_64gb/c500_learning/TileSight_c500_20261030",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "7f2ea85eeb3827924cfbf01fb4f771ab4e6e6536f7fdfb5ba10f6acb0014210e",
+      "size": 1034,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909523,
+      "copy_inode": 5796362
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "5d10154aaea93ecbd88371f5ad022d0a40e9f9a44bdcc9c4bbfd69807df3ea1c",
+      "size": 1066,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909826,
+      "copy_inode": 5796363
+    },
+    {
+      "path": "README.md",
+      "sha256": "f7abf36868ceb3a456f9ae73fbdeb9fd1dafb0cc27fe33996f295798130bb614",
+      "size": 1955,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909783,
+      "copy_inode": 5796364
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "a40ed6c4f4f045ee561682f01c516d84b66c73a452c6598fe62727122914ad98",
+      "size": 2864,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909495,
+      "copy_inode": 5796365
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "1978c5330a34a48fac00c1107de3949b8c8da3bd11517f59ca9b4510363c6c8a",
+      "size": 12,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909784,
+      "copy_inode": 5796366
+    },
+    {
+      "path": "setup.py",
+      "sha256": "64a2db20ee3bf501fdf44d28dc4b2c31ea7ff58a6c1cae4b2e2f27cd2ea51368",
+      "size": 114,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909520,
+      "copy_inode": 5796367
+    },
+    {
+      "path": "examples/fa3_fa4_schedule_modes.py",
+      "sha256": "71a7943e2a0abd164073e010f7cbb2c7306359e328411ebd0b933975e9995264",
+      "size": 1986,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909527,
+      "copy_inode": 5796369
+    },
+    {
+      "path": "examples/flashmla_decode.py",
+      "sha256": "616a17d7953f4a7a780aeb09e4f4bd3cbdcd603960cc193eaa1a3e40d2f26994",
+      "size": 1487,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909525,
+      "copy_inode": 5796370
+    },
+    {
+      "path": "examples/periodic_schedule_basics.py",
+      "sha256": "8be8d479d61908429d030371e46c1144601ea95a392ed29c6fb6fccb50bdc254",
+      "size": 1393,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909526,
+      "copy_inode": 5796371
+    },
+    {
+      "path": "profiles/c500_microbenchmark_gemm_2026-08-16.json",
+      "sha256": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+      "size": 6477,
+      "mode": 420,
+      "mtime_ns": 1787887635000000000,
+      "source_inode": 5909522,
+      "copy_inode": 5796373
+    },
+    {
+      "path": "tests/test_amd_micro_benchmark_runner.py",
+      "sha256": "be82ea7b92a6e5fa843028b5ebe91f8c32c7a7ae78f4d15ca05ae649c9edcd9a",
+      "size": 8282,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909823,
+      "copy_inode": 5796375
+    },
+    {
+      "path": "tests/test_micro_benchmark_runner.py",
+      "sha256": "9eb25b62abc2a6a58afe10ff6d2d1093fc2611139cf874a3501f7fe7b9aa00e4",
+      "size": 11585,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909825,
+      "copy_inode": 5796376
+    },
+    {
+      "path": "tests/test_multi_gpu_runner.py",
+      "sha256": "be45b4e7d9dc030b51407e99d0d22fd520e853d6d0b13ca8ba51bde59dab06d3",
+      "size": 8889,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909822,
+      "copy_inode": 5796377
+    },
+    {
+      "path": "tests/test_overlap_analysis.py",
+      "sha256": "04e9ae10d1210b3b159174dc57a05578f53171e4c9b175f155c9fe73527bc9bb",
+      "size": 2120,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909821,
+      "copy_inode": 5796378
+    },
+    {
+      "path": "tests/test_periodic_schedule.py",
+      "sha256": "a7a581dae3af2c9e0e307046b784498343284ec12811f6e81e04140d71a7d061",
+      "size": 21624,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909824,
+      "copy_inode": 5796379
+    },
+    {
+      "path": "tests/test_sdcm.py",
+      "sha256": "3ffa2a3cb8e3616dbdbd0a7e421c5b90b1b1a191eaa00919b220687433a0c18a",
+      "size": 1852,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909820,
+      "copy_inode": 5796380
+    },
+    {
+      "path": "tilesight/__init__.py",
+      "sha256": "9099614ce37a2f1e62e00b35f9a71d559341d9579170767a3f49073c0f5a55b8",
+      "size": 687,
+      "mode": 493,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909780,
+      "copy_inode": 5796382
+    },
+    {
+      "path": "tilesight/modeling/__init__.py",
+      "sha256": "e4917b7f3edc31350699f59ab47239fe08770aaa27ad357e0f42bfa868553c16",
+      "size": 5827,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909636,
+      "copy_inode": 5796384
+    },
+    {
+      "path": "tilesight/modeling/errors.py",
+      "sha256": "5d5c696377940936d209e91f7271b9a352dfa1b5b06ba2f67b02090439853d6a",
+      "size": 385,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909579,
+      "copy_inode": 5796385
+    },
+    {
+      "path": "tilesight/modeling/frontend.py",
+      "sha256": "0cc8fe961007a26c77c4bc4dd8775939d48f996c10c0f8f1febaf127171ed3d8",
+      "size": 46559,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909706,
+      "copy_inode": 5796386
+    },
+    {
+      "path": "tilesight/modeling/full_model.py",
+      "sha256": "b15c6cc8268dd207088ea2a6fa853c0c6e3483dd6cd1fdbdbfcf33ec1b02d7b3",
+      "size": 23793,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909638,
+      "copy_inode": 5796387
+    },
+    {
+      "path": "tilesight/modeling/ir.py",
+      "sha256": "aafd25c889470d1ecd3514ba36a05fd1a588d7edf5ab50029b95c23bb49f0b30",
+      "size": 62622,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909634,
+      "copy_inode": 5796388
+    },
+    {
+      "path": "tilesight/modeling/liveness.py",
+      "sha256": "ceda0dd57f12b667cd952094dac66825c40d6ceebf46b0970612895b6653af45",
+      "size": 37668,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909705,
+      "copy_inode": 5796389
+    },
+    {
+      "path": "tilesight/modeling/lowering.py",
+      "sha256": "179a59872fcacd6f1bd48165ca9696096fb2f18bb28957e1cdc31f5808eeb6bd",
+      "size": 13808,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909540,
+      "copy_inode": 5796390
+    },
+    {
+      "path": "tilesight/modeling/native_executor.py",
+      "sha256": "016df100a93a73db6d9c1d849d94c28922f6c8d715025ab6ac0cb53f1f7f4876",
+      "size": 97633,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909637,
+      "copy_inode": 5796391
+    },
+    {
+      "path": "tilesight/modeling/native_policy.py",
+      "sha256": "e5ec9138363b6b0851302c51b4c0f186f527a57f8a8f15ad85fbda8eafb84759",
+      "size": 11339,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909707,
+      "copy_inode": 5796392
+    },
+    {
+      "path": "tilesight/modeling/oracle.py",
+      "sha256": "930186bc786628403dedc4d1236102a73704654aa49e6eca862c2fa5404ff584",
+      "size": 901,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909539,
+      "copy_inode": 5796393
+    },
+    {
+      "path": "tilesight/modeling/periodic_proposals.py",
+      "sha256": "17bd4b832e3f9d27156c36727568bc79ffc63252c4b4e6763439ef36935c6894",
+      "size": 3285,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909572,
+      "copy_inode": 5796394
+    },
+    {
+      "path": "tilesight/modeling/regions.py",
+      "sha256": "0a91ca1620370c88a23e1348046695a8a7b2a67684e9bd79edc5e12544d5bb00",
+      "size": 8984,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909635,
+      "copy_inode": 5796395
+    },
+    {
+      "path": "tilesight/modeling/resident_schedule.py",
+      "sha256": "357e4f6e52ca10141929f70a4f2dedce84637231a916665e10687febcf775d05",
+      "size": 32597,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909633,
+      "copy_inode": 5796396
+    },
+    {
+      "path": "tilesight/modeling/units.py",
+      "sha256": "2d9e5907695176e05b20f7842345df01b1ce363aeb1ccdd72f5c64f621701040",
+      "size": 160,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909667,
+      "copy_inode": 5796397
+    },
+    {
+      "path": "tilesight/modeling/adapters/__init__.py",
+      "sha256": "63f3ea42cdf043c39dab07bfbfc8da96689c351ed64b89027f345638360d5b59",
+      "size": 1611,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909641,
+      "copy_inode": 5796399
+    },
+    {
+      "path": "tilesight/modeling/adapters/b200_cta2_gemm.py",
+      "sha256": "c3e7ef08c2e265f87998e633fd4b3dd666e9a69fb8fba92dffa8e7bb138ede51",
+      "size": 50487,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909643,
+      "copy_inode": 5796400
+    },
+    {
+      "path": "tilesight/modeling/adapters/flash_attention.py",
+      "sha256": "029cc6f7cbb034a7e83fa50a1863de0029e056e7821aa5d5817fff6c324c77ea",
+      "size": 49404,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909644,
+      "copy_inode": 5796401
+    },
+    {
+      "path": "tilesight/modeling/adapters/gemm.py",
+      "sha256": "b8285e295d91570aab03d4fcd46d7486b6fe6532a4d15fe2fee310a6fc61302f",
+      "size": 34764,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909640,
+      "copy_inode": 5796402
+    },
+    {
+      "path": "tilesight/modeling/adapters/general_gemm.py",
+      "sha256": "91338e5744e14fb3070ea7ec1bc05eb022a41a046d55d3ac6f99dd35fce2021a",
+      "size": 55689,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909642,
+      "copy_inode": 5796403
+    },
+    {
+      "path": "tilesight/modeling/tests/__init__.py",
+      "sha256": "5983c7e338c7cbdd9e005c6629185f3c1c9c3ad49c39709ed74112e412199a93",
+      "size": 69,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909686,
+      "copy_inode": 5796405
+    },
+    {
+      "path": "tilesight/modeling/tests/test_b200_cta2_native.py",
+      "sha256": "9acfa19af5cd86ce692edf8f505a98372e5a5c277813df0c46561ac9309b41c7",
+      "size": 9869,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909671,
+      "copy_inode": 5796406
+    },
+    {
+      "path": "tilesight/modeling/tests/test_b200_cta2_native_audit_tool.py",
+      "sha256": "80947a6b89a4582ed7b0b777dc08b451cb8ef3526e68ae6fd4f89577467adb1e",
+      "size": 2887,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909687,
+      "copy_inode": 5796407
+    },
+    {
+      "path": "tilesight/modeling/tests/test_cache_phase1.py",
+      "sha256": "efa9778b711b053af09a87fcd2f0475cb007bad5fa6bddd97bc0a1c00369c9c1",
+      "size": 16649,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909678,
+      "copy_inode": 5796408
+    },
+    {
+      "path": "tilesight/modeling/tests/test_cache_phase2_distinct.py",
+      "sha256": "3456cd9faba2c42e342cbf126215391d63c7d26d7d8a5bf08faa41bf69e59250",
+      "size": 10365,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909703,
+      "copy_inode": 5796409
+    },
+    {
+      "path": "tilesight/modeling/tests/test_cache_stable_shadow.py",
+      "sha256": "8b611054cb589abc0862168219b181e54b37c0d30822cf3258481d26b6d2f273",
+      "size": 8761,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909681,
+      "copy_inode": 5796410
+    },
+    {
+      "path": "tilesight/modeling/tests/test_fa3_model.py",
+      "sha256": "256f5ad63c6074e1ce9835e1d38b20822cbb42a79de18a9aa5c5e2b29fd70a51",
+      "size": 6635,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909699,
+      "copy_inode": 5796411
+    },
+    {
+      "path": "tilesight/modeling/tests/test_fa4_periodic.py",
+      "sha256": "936e4f735c5de9ccd894b9b1f37420adbdedb05cdb4fcfdff21112bd5039a152",
+      "size": 12268,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909701,
+      "copy_inode": 5796412
+    },
+    {
+      "path": "tilesight/modeling/tests/test_frontend_core.py",
+      "sha256": "6fb7cae64917a42d7330f03bd0e362ab24b3c9d0f7b0f61066e84dcb07f53827",
+      "size": 17598,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909670,
+      "copy_inode": 5796413
+    },
+    {
+      "path": "tilesight/modeling/tests/test_full_flash_attention.py",
+      "sha256": "4f259179b2885402eb85ccca83396335bafbb5273c3791dab35cd9bf86f1aaea",
+      "size": 12674,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909677,
+      "copy_inode": 5796414
+    },
+    {
+      "path": "tilesight/modeling/tests/test_full_gemm_adapter.py",
+      "sha256": "566b60578fc74da2263c1f3d7ef2b93feb3e82f7f78810ae45ad3aabdc0f3801",
+      "size": 15877,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909688,
+      "copy_inode": 5796415
+    },
+    {
+      "path": "tilesight/modeling/tests/test_full_model_contract.py",
+      "sha256": "bdb031ff52782f9ee494a738c2495553c1f69ecd1c2acc28b88aacb7dac82940",
+      "size": 3916,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909676,
+      "copy_inode": 5796416
+    },
+    {
+      "path": "tilesight/modeling/tests/test_fusion_frontend.py",
+      "sha256": "a3129a98e826418af2fee2e8fba29f5874fd0919a8f6585c3764a012b7bf82ba",
+      "size": 23894,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909700,
+      "copy_inode": 5796417
+    },
+    {
+      "path": "tilesight/modeling/tests/test_gemm_cutlass_prediction_tools.py",
+      "sha256": "bb9db8c57617f73f937a0dfae63e265879d3decafe992838ef512582105cd906",
+      "size": 4710,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909689,
+      "copy_inode": 5796418
+    },
+    {
+      "path": "tilesight/modeling/tests/test_general_gemm_adapter.py",
+      "sha256": "2403d5348d67204da9bf5f0cd351d315c75dbffeb106ddbf605d9cc0661b7543",
+      "size": 20039,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909685,
+      "copy_inode": 5796419
+    },
+    {
+      "path": "tilesight/modeling/tests/test_native_policies.py",
+      "sha256": "d9931af17a853f822e2adb06463de1a9fee913a519b2326d98934c0bf3faaafe",
+      "size": 20902,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909674,
+      "copy_inode": 5796420
+    },
+    {
+      "path": "tilesight/modeling/tests/test_native_recursive_executor.py",
+      "sha256": "286b4cf2010e99763525bad6c3a60929470e367abcfe444a2f9b23a6b13b7751",
+      "size": 19846,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909691,
+      "copy_inode": 5796421
+    },
+    {
+      "path": "tilesight/modeling/tests/test_program_analyze.py",
+      "sha256": "00b1bbdba4411430aeac08c9de20231f7d810eb220d40c460240e119ff2b0491",
+      "size": 51172,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909690,
+      "copy_inode": 5796422
+    },
+    {
+      "path": "tilesight/modeling/tests/test_program_builder.py",
+      "sha256": "ce317b778abdf3582d7778be07f0ebb7fbe1b3726656daa3108199a2c27aad4e",
+      "size": 19582,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909680,
+      "copy_inode": 5796423
+    },
+    {
+      "path": "tilesight/modeling/tests/test_program_contract.py",
+      "sha256": "27599165e3ad9520852e4f1b9af83a619789bef85984d4465fb717edf172e33a",
+      "size": 8740,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909673,
+      "copy_inode": 5796424
+    },
+    {
+      "path": "tilesight/modeling/tests/test_program_fa4_b200.py",
+      "sha256": "ff101d425b7ddcd0f4cd690177110726852bd0d02affb2da53feed9a45ae6064",
+      "size": 8683,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909669,
+      "copy_inode": 5796425
+    },
+    {
+      "path": "tilesight/modeling/tests/test_program_gemm_cache_regression.py",
+      "sha256": "043535bec77bafd464277ecff15f11a503685c4eaecd724e58f6e1b576dad660",
+      "size": 8344,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909682,
+      "copy_inode": 5796426
+    },
+    {
+      "path": "tilesight/modeling/tests/test_program_report.py",
+      "sha256": "1230131e9cb16d9998ebe9aab108bb2340dfecdd7bf726c18b0bd0afc08f89e3",
+      "size": 18946,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909679,
+      "copy_inode": 5796427
+    },
+    {
+      "path": "tilesight/modeling/tests/test_program_review8.py",
+      "sha256": "03cdf7a7274983682bb7d557eb486fe32774cfdea5dc5d90b06a02302f0abcff",
+      "size": 62093,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909702,
+      "copy_inode": 5796428
+    },
+    {
+      "path": "tilesight/modeling/tests/test_program_snapshot.py",
+      "sha256": "8633bfeeee5a67623355310c8b4754fdc18fb8ace9696186fba88c246d77b0fa",
+      "size": 2036,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909675,
+      "copy_inode": 5796429
+    },
+    {
+      "path": "tilesight/modeling/tests/test_public_exports.py",
+      "sha256": "439d8f25f4571b75a6fed8c77b96e128684a0cd901d61c953cde16ac9e342d4d",
+      "size": 925,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909684,
+      "copy_inode": 5796430
+    },
+    {
+      "path": "tilesight/modeling/tests/test_resident_schedule.py",
+      "sha256": "96be901d063a60c5cd4e887326fa0c1ba85dc646d4cb3f0a684e5a96b3c6b01d",
+      "size": 8251,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909672,
+      "copy_inode": 5796431
+    },
+    {
+      "path": "tilesight/modeling/tests/test_semantic_ops_registry.py",
+      "sha256": "5399506e20bac01e28f7562f60e7fe2223610a26e252aa59ab6c0e1c24371162",
+      "size": 7011,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909683,
+      "copy_inode": 5796432
+    },
+    {
+      "path": "tilesight/modeling/tests/test_witness_liveness.py",
+      "sha256": "4ac8abc421a1071f976a05066db8638a93a2ac0ec38b763c300df93a71fb50d5",
+      "size": 14376,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909704,
+      "copy_inode": 5796433
+    },
+    {
+      "path": "tilesight/modeling/tests/fixtures/__init__.py",
+      "sha256": "d6a4cb8d4ac1d86e5a1d76e5b7137e78ff6b5fff6550a4980414d595a79ec48e",
+      "size": 209,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909695,
+      "copy_inode": 5796435
+    },
+    {
+      "path": "tilesight/modeling/tests/fixtures/legacy_fa3.py",
+      "sha256": "00dd1eeaffd0dd10958fba9679660ed0d6f42e44deca8554ad833c022cf6c6f5",
+      "size": 8688,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909696,
+      "copy_inode": 5796436
+    },
+    {
+      "path": "tilesight/modeling/tests/fixtures/legacy_fa4.py",
+      "sha256": "921b1521c25434f76872af02fab7ae7f0ff331a793390be5094bf258aa388397",
+      "size": 13094,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909697,
+      "copy_inode": 5796437
+    },
+    {
+      "path": "tilesight/modeling/tests/fixtures/legacy_fusion_gemm_bias.py",
+      "sha256": "a601fdb4b6f2a8efbff5b6b9c4b346b9e8883dd57e53ff2aedaa96a23777e6cb",
+      "size": 6955,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909693,
+      "copy_inode": 5796438
+    },
+    {
+      "path": "tilesight/modeling/tests/fixtures/legacy_gemm.py",
+      "sha256": "7bfba5741852b7e2c28611b94a657d324edb12d32d8505e84c39fc13713ba86e",
+      "size": 5616,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909698,
+      "copy_inode": 5796439
+    },
+    {
+      "path": "tilesight/modeling/tests/fixtures/legacy_gemm_b200_cta2.py",
+      "sha256": "fc73fcd7b6a8940309e8ef39211c027dbb914923166d3e7c3f2b06da8fe06eef",
+      "size": 1456,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909694,
+      "copy_inode": 5796440
+    },
+    {
+      "path": "tilesight/modeling/_attention/__init__.py",
+      "sha256": "b007ed52cc333bf88b249c197568aa969cb6361b84c280d2012649e0f0e3b3a3",
+      "size": 69,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909578,
+      "copy_inode": 5796442
+    },
+    {
+      "path": "tilesight/modeling/_attention/fa3_model.py",
+      "sha256": "f3fcbe49928a55945d02085c920dd3fa76f5c6c429d774130b7bd1c5427af65c",
+      "size": 20401,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909577,
+      "copy_inode": 5796443
+    },
+    {
+      "path": "tilesight/modeling/_attention/fa3_periodic.py",
+      "sha256": "a7114711dafdedbd2d919fdf95aaedbe69f8b8ac462be84f0dc97acc70bfefb4",
+      "size": 9004,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909576,
+      "copy_inode": 5796444
+    },
+    {
+      "path": "tilesight/modeling/_attention/fa4_model.py",
+      "sha256": "6b39ed6d30256ae6ee32d64a2aa6a26030d993d9c5d7841bec9974bff9cebca6",
+      "size": 16109,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909574,
+      "copy_inode": 5796445
+    },
+    {
+      "path": "tilesight/modeling/_attention/fa4_periodic.py",
+      "sha256": "eb0033c15c0c6aa326d9240d529dfc230f49a95435f1d872203da1fad79a4f77",
+      "size": 23910,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909575,
+      "copy_inode": 5796446
+    },
+    {
+      "path": "tilesight/modeling/_pipeline/__init__.py",
+      "sha256": "b9306d2b384c81a379522f2fd90dc526a6cc6ab58833569886871354ece4f9a6",
+      "size": 60,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909656,
+      "copy_inode": 5796448
+    },
+    {
+      "path": "tilesight/modeling/_pipeline/matmul_pipeline_wave.py",
+      "sha256": "12d1f0b54fc1e5137a444e186b156cf53f5de42d6009de8505a5615432cd61cf",
+      "size": 25460,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909666,
+      "copy_inode": 5796449
+    },
+    {
+      "path": "tilesight/modeling/_pipeline/occupancy.py",
+      "sha256": "e54e36cb8f468231a51c32c47965de40460e382ee2fa502bc5b1ebac53a401fe",
+      "size": 2367,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909654,
+      "copy_inode": 5796450
+    },
+    {
+      "path": "tilesight/modeling/_pipeline/overlap_analysis.py",
+      "sha256": "a3f340c840473fe614c05bc7bd2907b90d67eab194626ce927a03220b93fed62",
+      "size": 23609,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909657,
+      "copy_inode": 5796451
+    },
+    {
+      "path": "tilesight/modeling/_pipeline/periodic_schedule.py",
+      "sha256": "156aaf466029b7796c2f1679836eb49d8e2000be0a4f23040b113aa2bdad8ee4",
+      "size": 56156,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909653,
+      "copy_inode": 5796452
+    },
+    {
+      "path": "tilesight/modeling/_pipeline/pipeline_overlap.py",
+      "sha256": "04a36dd6ac1f83b14b9c1bd21aaa12dd46b41bf49e93f05cea036bb8cf3c2f3f",
+      "size": 10320,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909655,
+      "copy_inode": 5796453
+    },
+    {
+      "path": "tilesight/modeling/_pipeline/resource_types.py",
+      "sha256": "d3477d9ba48d29a1deff2425e69fff2f7dcd3a5d1c8908565e88cb5fce13d0f0",
+      "size": 3554,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909652,
+      "copy_inode": 5796454
+    },
+    {
+      "path": "tilesight/modeling/_pipeline/wave_model.py",
+      "sha256": "d4f5036f24643c0f56f1fa0d8b37d76b998e0137174fd15ad6d3aa9c427eee0a",
+      "size": 4623,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909658,
+      "copy_inode": 5796455
+    },
+    {
+      "path": "tilesight/modeling/_cache_compat/__init__.py",
+      "sha256": "48eebb031c66a15065e32ea11c38877617581243d08c291bb09d0acf71fad27f",
+      "size": 608,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909710,
+      "copy_inode": 5796457
+    },
+    {
+      "path": "tilesight/modeling/_cache_compat/cache_model.py",
+      "sha256": "9dd26a230ca0676b605fb453712df4044d27f04a6a567749db783e320e7f5edd",
+      "size": 3281,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909709,
+      "copy_inode": 5796458
+    },
+    {
+      "path": "tilesight/modeling/_cache_compat/reuse_distance_multilevel.py",
+      "sha256": "1f8b40eb183d935a1002f41df99ff335ff6023a822e8ef13ed33ad4ab2de13d0",
+      "size": 16998,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909711,
+      "copy_inode": 5796459
+    },
+    {
+      "path": "tilesight/modeling/program/__init__.py",
+      "sha256": "78d89c024318b8071abe76538c1388870f2b97c354be267f3b6a51ec1c8f461b",
+      "size": 2948,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909609,
+      "copy_inode": 5796461
+    },
+    {
+      "path": "tilesight/modeling/program/analysis.py",
+      "sha256": "568f1a3651a67a25989aee213b1d240661bb6b452cec39a2b7571a4c9766bef3",
+      "size": 38905,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909604,
+      "copy_inode": 5796462
+    },
+    {
+      "path": "tilesight/modeling/program/builder.py",
+      "sha256": "baf91d834497b08b546e46281d5eb604b17bf44573bbf2777630887b50b2cec2",
+      "size": 69953,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909608,
+      "copy_inode": 5796463
+    },
+    {
+      "path": "tilesight/modeling/program/cache_binding.py",
+      "sha256": "257c51d12eeeb5b30f3a778b35f3167816b32a16c5d608e7a171fa769d70ec1b",
+      "size": 33762,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909610,
+      "copy_inode": 5796464
+    },
+    {
+      "path": "tilesight/modeling/program/compare.py",
+      "sha256": "d95446e46ad422521d1a73070cec1e3c79c8fb1479d750166277aff24989305b",
+      "size": 17289,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909630,
+      "copy_inode": 5796465
+    },
+    {
+      "path": "tilesight/modeling/program/contract.py",
+      "sha256": "0e48ef7e7e670a498d612434aadebf9cd09ba0bec782c91e5b62101c3bdc476e",
+      "size": 75340,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909585,
+      "copy_inode": 5796466
+    },
+    {
+      "path": "tilesight/modeling/program/explicit_trace.py",
+      "sha256": "d4632f1351e9d52040585f8744802e884313183ca3df822d33c1e130faa8ed2a",
+      "size": 14535,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909606,
+      "copy_inode": 5796467
+    },
+    {
+      "path": "tilesight/modeling/program/generic_oracle.py",
+      "sha256": "2de89b494d69b9ad29beb96e1081be680e6969d42b6b1a38ed3a3a5c1fc05528",
+      "size": 24627,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909607,
+      "copy_inode": 5796468
+    },
+    {
+      "path": "tilesight/modeling/program/lowering.py",
+      "sha256": "440363a85a6d8d40cb332a5031321843b77eace08bafe5b8e4bc2baeff613cb1",
+      "size": 9047,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909586,
+      "copy_inode": 5796469
+    },
+    {
+      "path": "tilesight/modeling/program/options.py",
+      "sha256": "417beb60a2c33c06366015ca0131e7092ed5953381a67e70575bd5be7378060d",
+      "size": 18744,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909632,
+      "copy_inode": 5796470
+    },
+    {
+      "path": "tilesight/modeling/program/perfetto.py",
+      "sha256": "92a3443646679e5d586dc78072f99e9ed37d7fd46611b9024a923127a626f3ba",
+      "size": 7570,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909631,
+      "copy_inode": 5796471
+    },
+    {
+      "path": "tilesight/modeling/program/periodic_diagnostics.py",
+      "sha256": "ef322dbb043a1f2152ca0ff56a50cfc0ca8deeed22c9b41a007acf09f72a569e",
+      "size": 11405,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909605,
+      "copy_inode": 5796472
+    },
+    {
+      "path": "tilesight/modeling/program/results.py",
+      "sha256": "852157c01d66fff3c0a808562c82fbe6d6bdd4c69665b5c315c6079c20883c20",
+      "size": 24269,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909612,
+      "copy_inode": 5796473
+    },
+    {
+      "path": "tilesight/modeling/program/snapshot.py",
+      "sha256": "0d8f41d3a5206d81b831c9f006ffd813aedea4ddaee68e9d8e80cc22010f7ad7",
+      "size": 21077,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909588,
+      "copy_inode": 5796474
+    },
+    {
+      "path": "tilesight/modeling/program/spatial.py",
+      "sha256": "0a61e13189a285dcc5393a377f75a70e37a7859c8745a97baa85b0f26f9cf738",
+      "size": 4861,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909587,
+      "copy_inode": 5796475
+    },
+    {
+      "path": "tilesight/modeling/program/traffic.py",
+      "sha256": "22bddf2dbd65168381aaa80ad35e32438e0af993224f9c3c1c5e1d3c1fb35fdf",
+      "size": 14800,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909589,
+      "copy_inode": 5796476
+    },
+    {
+      "path": "tilesight/modeling/program/validation.py",
+      "sha256": "1f8b831d66638df4f71f63cce93d143663b7a5c47f2ef3e1ace1d36850971427",
+      "size": 25633,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909611,
+      "copy_inode": 5796477
+    },
+    {
+      "path": "tilesight/modeling/program/examples/__init__.py",
+      "sha256": "386bcc18dfd80be406db46dbdcf59eba4427aeefd0fa2a8f0455906e59668fc8",
+      "size": 1784,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909595,
+      "copy_inode": 5796479
+    },
+    {
+      "path": "tilesight/modeling/program/examples/_common.py",
+      "sha256": "b5ff8b6ae719c559fcaffa9440f57993925fac7df056314cd9e4d8ec4eef0e00",
+      "size": 8414,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909596,
+      "copy_inode": 5796480
+    },
+    {
+      "path": "tilesight/modeling/program/examples/elementwise_add.py",
+      "sha256": "a3661aa808e769499ea294e21a0e7a435c43d8ae90840b8b489fcd5bc9823ae9",
+      "size": 2387,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909603,
+      "copy_inode": 5796481
+    },
+    {
+      "path": "tilesight/modeling/program/examples/fa3.py",
+      "sha256": "f9bfd6fe8e42b0d84cb59814410d157d1a8c51f21a64e5145fc47f8fbdd4c15d",
+      "size": 6184,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909591,
+      "copy_inode": 5796482
+    },
+    {
+      "path": "tilesight/modeling/program/examples/fa4_ts.py",
+      "sha256": "d191c46c82dddb3ed1c1be634c34ab5647ff1fe57cf31bdd7a9b9f1bce596816",
+      "size": 7084,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909594,
+      "copy_inode": 5796483
+    },
+    {
+      "path": "tilesight/modeling/program/examples/fa4_wasp.py",
+      "sha256": "38636160eff1c4e921d6dc29a71ad692518a79fcded03782f3c1fa10bb6e746a",
+      "size": 11147,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909592,
+      "copy_inode": 5796484
+    },
+    {
+      "path": "tilesight/modeling/program/examples/flashmla_decode.py",
+      "sha256": "c100dde2370cc5d45ee20e74c89750bc8feefe5ebb81b34f50ff79fdb4fbfda3",
+      "size": 6988,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909598,
+      "copy_inode": 5796485
+    },
+    {
+      "path": "tilesight/modeling/program/examples/gemm.py",
+      "sha256": "07cb33a1518a35a93ace191f85bfeaf0bc1e21713f09a38a3a55026e0033b400",
+      "size": 2941,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909593,
+      "copy_inode": 5796486
+    },
+    {
+      "path": "tilesight/modeling/program/examples/reductions.py",
+      "sha256": "4245939215a15b422b284b057ac1cc5ececc63feb2724e564fb17fc8dd2e0ed1",
+      "size": 3421,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909597,
+      "copy_inode": 5796487
+    },
+    {
+      "path": "tilesight/modeling/tools/audit_b200_cta2_native.py",
+      "sha256": "ed859772a12eccbcf4a13e1218a6eb8459985fc6401abba7c2bea6939e5afc35",
+      "size": 27858,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909581,
+      "copy_inode": 5796489
+    },
+    {
+      "path": "tilesight/modeling/tools/compare_gemm_cutlass.py",
+      "sha256": "9e1126768aa8ad59a20472bfa21bac387c6fe2c81a1623ae7d2cd383220947cd",
+      "size": 11014,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909583,
+      "copy_inode": 5796490
+    },
+    {
+      "path": "tilesight/modeling/tools/generate_gemm_cutlass_predictions.py",
+      "sha256": "2ef5f5cb27d6c4ae8f41ce8b68be65c5b1384f8bb82c69c0023e3df61b66f8f7",
+      "size": 21899,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909582,
+      "copy_inode": 5796491
+    },
+    {
+      "path": "tilesight/modeling/cache/__init__.py",
+      "sha256": "e4bf8cf8b707c764cb54fd0c7c646095caad588589d424d77af6714dac380b01",
+      "size": 1496,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909559,
+      "copy_inode": 5796493
+    },
+    {
+      "path": "tilesight/modeling/cache/adapters.py",
+      "sha256": "341311662840484dc86a52928ae2f476e73072fa1912edb22e2ffe85b82f1db8",
+      "size": 8736,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909560,
+      "copy_inode": 5796494
+    },
+    {
+      "path": "tilesight/modeling/cache/api.py",
+      "sha256": "21fb41d2dcb125058e90d5e70f3f52266ab9578daea934b44e297019bb816f1f",
+      "size": 914,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909561,
+      "copy_inode": 5796495
+    },
+    {
+      "path": "tilesight/modeling/cache/benchmark.py",
+      "sha256": "dc64d0cda0ac136189f83e32353766a700ef5fe700ee691be5782969bde1dbf1",
+      "size": 7665,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909554,
+      "copy_inode": 5796496
+    },
+    {
+      "path": "tilesight/modeling/cache/ir.py",
+      "sha256": "c621a0f274e5b39ee9b61b8ac1a64df202ccaf0e416abe64994e9f38a949c682",
+      "size": 31581,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909558,
+      "copy_inode": 5796497
+    },
+    {
+      "path": "tilesight/modeling/cache/legacy_volume.py",
+      "sha256": "b0f4ecf885a3728ebcb82a0946a843564e7d97a85590dd3562bcc5ccbe749177",
+      "size": 30366,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909556,
+      "copy_inode": 5796498
+    },
+    {
+      "path": "tilesight/modeling/cache/result.py",
+      "sha256": "8afcc149c837a93135779e3a9c2e17f6195233f7e5f5db533d73f2006d600146",
+      "size": 9570,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909557,
+      "copy_inode": 5796499
+    },
+    {
+      "path": "tilesight/modeling/cache/tile_reuse_distance.py",
+      "sha256": "0926ec42ac4140d98425ca0b47d2f3cbaed0cf735a5a57a07a0e86503a31b694",
+      "size": 22880,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909555,
+      "copy_inode": 5796500
+    },
+    {
+      "path": "tilesight/modeling/cache/traversal.py",
+      "sha256": "391e2a64a979b74320674f74194788db279febdf52e92099a7fcdbd99e9c1b12",
+      "size": 3014,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909562,
+      "copy_inode": 5796501
+    },
+    {
+      "path": "tilesight/modeling/ops/__init__.py",
+      "sha256": "3ef4861f52bc56be9dd0923904c6508d85a94602c884e3498ea4c017eb536698",
+      "size": 1499,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909545,
+      "copy_inode": 5796503
+    },
+    {
+      "path": "tilesight/modeling/ops/legacy.py",
+      "sha256": "761b5bc2daaa8c9b13a5bbc2ba3c7cafec420e410ea986596131d042443212ec",
+      "size": 4309,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909543,
+      "copy_inode": 5796504
+    },
+    {
+      "path": "tilesight/modeling/ops/registry.py",
+      "sha256": "709c231dc1b86558ba84f7257a5ce3f06759c0fe2ef5fac96a136c92d4393370",
+      "size": 9687,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909544,
+      "copy_inode": 5796505
+    },
+    {
+      "path": "tilesight/modeling/ops/schema.py",
+      "sha256": "ce52a19420c7c58f2959993ecfa83f7d2a3dddfd6c40762b1c5c138e9a0fed01",
+      "size": 15798,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909542,
+      "copy_inode": 5796506
+    },
+    {
+      "path": "tilesight/modeling/ops/throughput.py",
+      "sha256": "5705cd15f5b90b0d2730a6592bced1708ef200b1d527c6bcd463f6185e99b7b3",
+      "size": 10636,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909546,
+      "copy_inode": 5796507
+    },
+    {
+      "path": "tilesight/arch/__init__.py",
+      "sha256": "6b521d8060da92a5d111ee2312d93e4338b3f2285bd6a8eec1fcf92454815382",
+      "size": 1019,
+      "mode": 493,
+      "mtime_ns": 1792376642000000000,
+      "source_inode": 5909738,
+      "copy_inode": 5796509
+    },
+    {
+      "path": "tilesight/arch/a100.py",
+      "sha256": "8975d2ab86c4e54b377bd3b8e80a3b4a222e4f26f6c0f8471d05b3372bc7c275",
+      "size": 5799,
+      "mode": 493,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909745,
+      "copy_inode": 5796510
+    },
+    {
+      "path": "tilesight/arch/a100_40g.py",
+      "sha256": "9c040f57be87c7d78683a200806e4e387370b499419e4299a1770fc6f7daef07",
+      "size": 5088,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909737,
+      "copy_inode": 5796511
+    },
+    {
+      "path": "tilesight/arch/ampere_a6000.py",
+      "sha256": "f7523fa5352f93c132dfe0ead67aba01ce6a7d008f4253034a5ba998e13c3082",
+      "size": 2454,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909778,
+      "copy_inode": 5796512
+    },
+    {
+      "path": "tilesight/arch/arc770.py",
+      "sha256": "ded89d353a9b2b80c47114a20722207072429a51e92645210bedaa6912ac1057",
+      "size": 3655,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909739,
+      "copy_inode": 5796513
+    },
+    {
+      "path": "tilesight/arch/arch_base.py",
+      "sha256": "92e1f4ea9938e56d94e1f63d280da76793b12aea0c24537bc8803d347512bcfc",
+      "size": 2267,
+      "mode": 493,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909740,
+      "copy_inode": 5796514
+    },
+    {
+      "path": "tilesight/arch/b200.py",
+      "sha256": "950fc455177f0f79a061941514e5b717e8292133deb3849c11d5323131fc9cb2",
+      "size": 9162,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909742,
+      "copy_inode": 5796515
+    },
+    {
+      "path": "tilesight/arch/b6000.py",
+      "sha256": "de3526b57e220f567a0dc7ea5273b0d9b499460dcc9a022e2adc02b463fec0c5",
+      "size": 5199,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909735,
+      "copy_inode": 5796516
+    },
+    {
+      "path": "tilesight/arch/c500.py",
+      "sha256": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+      "size": 13584,
+      "mode": 420,
+      "mtime_ns": 1787887637000000000,
+      "source_inode": 5909777,
+      "copy_inode": 5796517
+    },
+    {
+      "path": "tilesight/arch/h100.py",
+      "sha256": "e5ac08859bda746aff9c0b0d64c74e5dcfde58fc0935e16d12326fd3cff3727a",
+      "size": 3473,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909773,
+      "copy_inode": 5796518
+    },
+    {
+      "path": "tilesight/arch/h100_nvl.py",
+      "sha256": "17070952949d4ad50b73a4ef7bda251161ba563afe22d6f8aaf1627109809dbc",
+      "size": 6456,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909743,
+      "copy_inode": 5796519
+    },
+    {
+      "path": "tilesight/arch/h100_pcie.py",
+      "sha256": "db1fc61a2df66077888621cc4ebc4e80d4b39e3f67f5cdc8ef3c18842bf20409",
+      "size": 6725,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909736,
+      "copy_inode": 5796520
+    },
+    {
+      "path": "tilesight/arch/h100_sxm.py",
+      "sha256": "e690a4b0273a3487fc4f67dbbd3c33d088376cb0231a33fc450d0675bc214914",
+      "size": 7615,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909732,
+      "copy_inode": 5796521
+    },
+    {
+      "path": "tilesight/arch/h20.py",
+      "sha256": "cc14b155f45f44a4185e35605d595e8eeeaf4ec7de3f75b21da3b426f28658d2",
+      "size": 6650,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909741,
+      "copy_inode": 5796522
+    },
+    {
+      "path": "tilesight/arch/h200_sxm.py",
+      "sha256": "911f84223cdc411fd990f45f6d5313ebe3e50f41305f216b5fd75942f34a7780",
+      "size": 7605,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909733,
+      "copy_inode": 5796523
+    },
+    {
+      "path": "tilesight/arch/mi210.py",
+      "sha256": "31741a869baaafee6a5c535f92f2b11467a0ec94bb80ac08a30def787bb1b5d0",
+      "size": 9549,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909734,
+      "copy_inode": 5796524
+    },
+    {
+      "path": "tilesight/arch/mi300x.py",
+      "sha256": "7a24c2767c1c48fc02a6542b5411710832edb4df08cc4d8e7128c02ae63e0388",
+      "size": 45530,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909729,
+      "copy_inode": 5796525
+    },
+    {
+      "path": "tilesight/arch/mi325x.py",
+      "sha256": "a3e6dc9f0358346201c66f3169de4a00816afdf272b6b00795ec70cce9f5292e",
+      "size": 9844,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909728,
+      "copy_inode": 5796526
+    },
+    {
+      "path": "tilesight/arch/mi50.py",
+      "sha256": "e074705c8094689f947c8d928c1b086fe3233b694138ce63e68601dabd3d85ad",
+      "size": 9076,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909779,
+      "copy_inode": 5796527
+    },
+    {
+      "path": "tilesight/arch/p100.py",
+      "sha256": "dbda155c1eb4b5eec3a0b5f6918d71819fb9cb8c013146c6cb553adc870444af",
+      "size": 1467,
+      "mode": 493,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909774,
+      "copy_inode": 5796528
+    },
+    {
+      "path": "tilesight/arch/rtx3090.py",
+      "sha256": "aa1a7597cb5782ab19e72ffffd0dc8ed19f9ab0859a6e9896c7b44c2a1efc678",
+      "size": 2729,
+      "mode": 493,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909775,
+      "copy_inode": 5796529
+    },
+    {
+      "path": "tilesight/arch/rtx4090.py",
+      "sha256": "5229bfb01f50e75ed29078967a6c679442164df1b35c34890f7af84f9bb2a1bc",
+      "size": 4327,
+      "mode": 493,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909731,
+      "copy_inode": 5796530
+    },
+    {
+      "path": "tilesight/arch/rtx5090.py",
+      "sha256": "f27c25c1da92a80017673f1a2ce14e9526e63468851a807e03f0aafb43341115",
+      "size": 4249,
+      "mode": 493,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909727,
+      "copy_inode": 5796531
+    },
+    {
+      "path": "tilesight/arch/rtx_pro_6000_pcie.py",
+      "sha256": "bc67b8c74c98a0be937850471f758fe3c63f85bb3508814fafac803b173cf5de",
+      "size": 2066,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909744,
+      "copy_inode": 5796532
+    },
+    {
+      "path": "tilesight/arch/t4.py",
+      "sha256": "a7da47bb0475bd3100c1af2ed2f6f7184081ab265c87984cba413718ffd8db64",
+      "size": 1315,
+      "mode": 493,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909730,
+      "copy_inode": 5796533
+    },
+    {
+      "path": "tilesight/arch/v100.py",
+      "sha256": "03cfcff4e1f69ba610ead8259b9114329d9e7ea25852b3e864f4c2d429f4abe7",
+      "size": 1323,
+      "mode": 493,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909776,
+      "copy_inode": 5796534
+    },
+    {
+      "path": "tilesight/util/L2_hit_rate_flow_sim_reuse_distance.py",
+      "sha256": "2d924bb8db53a2e3ff8276ef032b716e10370dd4fc722cc0b9a243b75273e563",
+      "size": 5280,
+      "mode": 493,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909537,
+      "copy_inode": 5796536
+    },
+    {
+      "path": "tilesight/util/L2_hit_rate_flow_sim_reuse_distance_triton_swizzle.py",
+      "sha256": "490a41467dc3bd6f56055c2c7d64794a276ddfc2bed0d30f2d4de3b0e262401f",
+      "size": 4154,
+      "mode": 493,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909531,
+      "copy_inode": 5796537
+    },
+    {
+      "path": "tilesight/util/__init__.py",
+      "sha256": "8b16cece9d1a6bbcb6103fee284288d1c34195d5a891020eb08e578ab8b7b466",
+      "size": 62,
+      "mode": 493,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909530,
+      "copy_inode": 5796538
+    },
+    {
+      "path": "tilesight/util/extract_blocks.py",
+      "sha256": "7517c73a2b9b1c376f60294fb4c6681fbbc9135845b42672a3430016864bc422",
+      "size": 5316,
+      "mode": 493,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909533,
+      "copy_inode": 5796539
+    },
+    {
+      "path": "tilesight/util/sdcm.py",
+      "sha256": "25cefff8b8e092a4e68127ed2027b1b59eb65ed0f1263eee31da63b1ef563dff",
+      "size": 2458,
+      "mode": 493,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909532,
+      "copy_inode": 5796540
+    },
+    {
+      "path": "micro_benchmark/README.md",
+      "sha256": "795a00e6c28ab8af4b24f005dde6665382d59b690f7c7c8529f675ec58465093",
+      "size": 5416,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909498,
+      "copy_inode": 5796542
+    },
+    {
+      "path": "micro_benchmark/multi_gpu.py",
+      "sha256": "bc6cd33d90dccb3fb88fa56248a3a2bc48844cb173b02a70fcb70a71a10c1a0a",
+      "size": 23222,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909499,
+      "copy_inode": 5796543
+    },
+    {
+      "path": "micro_benchmark/run.py",
+      "sha256": "3a19a801502a8378a0f0fe70eac84f7265f216182787c468b094364b686a9635",
+      "size": 18716,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909497,
+      "copy_inode": 5796544
+    },
+    {
+      "path": "micro_benchmark/run_amd.py",
+      "sha256": "a3eb2ac6aed3430f06f296e2b0d38391f61b9e5af4cec62beaa8435cd8b11625",
+      "size": 14846,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909500,
+      "copy_inode": 5796545
+    },
+    {
+      "path": "micro_benchmark/src/b200/inline_ptx_func.hpp",
+      "sha256": "2d26d98f791e45f841a1e3f6a791ce466a3555451031a7024e776ef0c2e7020d",
+      "size": 24673,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909510,
+      "copy_inode": 5796548
+    },
+    {
+      "path": "micro_benchmark/src/b200/tcgen05.cu",
+      "sha256": "6afa876f16ad1d42a2d57981603a31940ac773444bf364b34d272af7b5069fc5",
+      "size": 9716,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909511,
+      "copy_inode": 5796549
+    },
+    {
+      "path": "micro_benchmark/src/b200/tmem.cu",
+      "sha256": "edebd7a627aa6d7d0911d6da9cb33523ba8ba7792e70b66ecad42f55bbdf713d",
+      "size": 13004,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909512,
+      "copy_inode": 5796550
+    },
+    {
+      "path": "micro_benchmark/src/common/core.cu",
+      "sha256": "e7130ac2abcd8314a939a02916707e3eb87af5d4bcd8f5d75725b1c1f5653d2e",
+      "size": 13018,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909514,
+      "copy_inode": 5796552
+    },
+    {
+      "path": "micro_benchmark/src/common/data_pattern.hpp",
+      "sha256": "9f6965a99deee3968acf12ab0e2dcc038597ab115168734ebced875eab8fa287",
+      "size": 1298,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909515,
+      "copy_inode": 5796553
+    },
+    {
+      "path": "micro_benchmark/src/common/device_info.cu",
+      "sha256": "3361b4a9478e2a2fcefd5e2d2ac5c38310c3ed045d234a1487ea09d0a584856b",
+      "size": 1906,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909516,
+      "copy_inode": 5796554
+    },
+    {
+      "path": "micro_benchmark/src/common/dram_sweep.cu",
+      "sha256": "47b2cbdc26204b98b19be793be53e30adde546ce52e6fe9ab8bcb00ea1c44598",
+      "size": 20774,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909519,
+      "copy_inode": 5796555
+    },
+    {
+      "path": "micro_benchmark/src/common/p2p.cu",
+      "sha256": "0ee5e887d61444985ce0bbdb0f424b11c6fb3754ee1dc756dbc1cfc73871ffed",
+      "size": 10839,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909518,
+      "copy_inode": 5796556
+    },
+    {
+      "path": "micro_benchmark/src/common/tensor_gemm.cu",
+      "sha256": "bcdb19d90e2e3d3874f5695a8d3719b6204577c79ff34b3b94799037a6a2bef0",
+      "size": 14106,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909517,
+      "copy_inode": 5796557
+    },
+    {
+      "path": "micro_benchmark/src/h200/wgmma.cu",
+      "sha256": "358c24ee099df00354c17cefe65619f159ba3ea8bbe955e8f6f6634c1037cee3",
+      "size": 11423,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909503,
+      "copy_inode": 5796559
+    },
+    {
+      "path": "micro_benchmark/src/amd/common.hpp",
+      "sha256": "14f8506aab7c280beab10871a593131af8c15700aa3ee54247508a24913937b1",
+      "size": 4562,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909506,
+      "copy_inode": 5796561
+    },
+    {
+      "path": "micro_benchmark/src/amd/core.cpp",
+      "sha256": "c7cf649b7035d251bb95e9d810f4f3fc18e5ebb401dc1eaa7cd0c3beb93248a2",
+      "size": 8575,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909508,
+      "copy_inode": 5796562
+    },
+    {
+      "path": "micro_benchmark/src/amd/device_info.cpp",
+      "sha256": "d3279f27f92bf91b90146c2707126bd79df761dc913c002ec6a0c08baa618283",
+      "size": 1388,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909505,
+      "copy_inode": 5796563
+    },
+    {
+      "path": "micro_benchmark/src/amd/rocblas_gemm.cpp",
+      "sha256": "34d11e3a0cd77821c95761962765f84d195e914fc6c27389e3c13403d3e9787f",
+      "size": 3752,
+      "mode": 420,
+      "mtime_ns": 1792339354000000000,
+      "source_inode": 5909507,
+      "copy_inode": 5796564
+    }
+  ],
+  "exclusions": [
+    {
+      "path": ".git",
+      "reason": "Git metadata or generated/non-source cache"
+    },
+    {
+      "path": "tilesight/__pycache__",
+      "reason": "Git metadata or generated/non-source cache"
+    },
+    {
+      "path": "tilesight/modeling/__pycache__",
+      "reason": "Git metadata or generated/non-source cache"
+    },
+    {
+      "path": "tilesight/modeling/adapters/__pycache__",
+      "reason": "Git metadata or generated/non-source cache"
+    },
+    {
+      "path": "tilesight/modeling/_pipeline/__pycache__",
+      "reason": "Git metadata or generated/non-source cache"
+    },
+    {
+      "path": "tilesight/modeling/program/__pycache__",
+      "reason": "Git metadata or generated/non-source cache"
+    },
+    {
+      "path": "tilesight/modeling/program/examples/__pycache__",
+      "reason": "Git metadata or generated/non-source cache"
+    },
+    {
+      "path": "tilesight/modeling/cache/__pycache__",
+      "reason": "Git metadata or generated/non-source cache"
+    },
+    {
+      "path": "tilesight/modeling/ops/__pycache__",
+      "reason": "Git metadata or generated/non-source cache"
+    },
+    {
+      "path": "tilesight/arch/__pycache__",
+      "reason": "Git metadata or generated/non-source cache"
+    },
+    {
+      "path": "tilesight/util/__pycache__",
+      "reason": "Git metadata or generated/non-source cache"
+    }
+  ],
+  "mapping": "source_root / path -> copy_root / path; independent physical copy",
+  "attributes": "sha256,size,mode,mtime_ns verified; ownership/ctime not preserved"
+}

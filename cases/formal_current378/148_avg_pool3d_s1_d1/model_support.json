@@ -1,0 +1,33 @@
+{
+  "method": "R8",
+  "prediction_field": "core_launch.total_s",
+  "source": {
+    "R7_enabled": false,
+    "baseline": "measurement_l2_20261109_71d0ec89",
+    "constant_us": 2.5590829749474158,
+    "device_activity_samples": 300,
+    "method": "R8 sparse-store extra latency",
+    "modeled_write_service_us": 0.0009170250525841346,
+    "point_source": "c500_elementwise_boundary_input_20261124_v1/sparse_store/POINT.json",
+    "probe_block": [
+      128,
+      1,
+      1
+    ],
+    "probe_grid": [
+      8,
+      1,
+      1
+    ],
+    "probe_p50_us": 2.56,
+    "transfer_source": "c500_boundary_transfer_20261124_v1/cpu/PREDICTIONS_FROZEN.json",
+    "validated_elementwise_ctas": [
+      8,
+      15,
+      28,
+      56,
+      60
+    ],
+    "validated_elementwise_threads_per_cta": 128
+  }
+}

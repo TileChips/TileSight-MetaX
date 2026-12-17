@@ -1,0 +1,330 @@
+{
+  "edges": [],
+  "launches": [
+    {
+      "body": {
+        "children": [
+          {
+            "access": null,
+            "actor": "compute",
+            "bytes": 1024.0,
+            "destination": "register",
+            "engine": "ldst",
+            "latency_extra_s": null,
+            "metadata": {
+              "destination_address": "{\"$type\": \"Address\", \"buffer\": \"direct_input_0\", \"byte_offset\": {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 1}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 2}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}, \"indices\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}], \"mask\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"bool\", \"op\": \"const\", \"symbol\": null, \"value\": true}, \"space\": \"private\"}",
+              "destination_buffer": "direct_input_0",
+              "ir_node": "load_view_0",
+              "projection": "issued logical bytes; no physical cacheline/bank proof",
+              "source_address": "{\"$type\": \"Address\", \"buffer\": \"a\", \"byte_offset\": {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"bx\", \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 512}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"tx\", \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 4}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 1}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 2}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}, \"indices\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"bx\", \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 512}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"tx\", \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 4}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}], \"mask\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"bool\", \"op\": \"const\", \"symbol\": null, \"value\": true}, \"space\": \"global\"}",
+              "source_buffer": "a"
+            },
+            "op_id": "load_view_0",
+            "reads": [],
+            "source": "global",
+            "timing": null,
+            "type": "Load",
+            "writes": [
+              "direct_input_0"
+            ]
+          },
+          {
+            "access": null,
+            "actor": "compute",
+            "bytes": 256.0,
+            "destination": "register",
+            "engine": "ldst",
+            "latency_extra_s": null,
+            "metadata": {
+              "destination_address": "{\"$type\": \"Address\", \"buffer\": \"direct_input_1\", \"byte_offset\": {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 1}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 2}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}, \"indices\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}], \"mask\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"bool\", \"op\": \"const\", \"symbol\": null, \"value\": true}, \"space\": \"private\"}",
+              "destination_buffer": "direct_input_1",
+              "ir_node": "load_view_1",
+              "projection": "issued logical bytes; no physical cacheline/bank proof",
+              "source_address": "{\"$type\": \"Address\", \"buffer\": \"b\", \"byte_offset\": {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"bx\", \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 128}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"tx\", \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 784}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"floordiv\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 256}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mod\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 1}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 2}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}, \"indices\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"bx\", \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 128}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"tx\", \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 784}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"floordiv\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 256}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mod\", \"symbol\": null, \"value\": null}], \"mask\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"bool\", \"op\": \"const\", \"symbol\": null, \"value\": true}, \"space\": \"global\"}",
+              "source_buffer": "b"
+            },
+            "op_id": "load_view_1",
+            "reads": [],
+            "source": "global",
+            "timing": null,
+            "type": "Load",
+            "writes": [
+              "direct_input_1"
+            ]
+          },
+          {
+            "actor": "compute",
+            "effective_fraction": 1.0,
+            "engine": null,
+            "latency_extra_s": null,
+            "metadata": {},
+            "op_id": "scalar_value",
+            "reads": [
+              "direct_input_0",
+              "direct_input_1"
+            ],
+            "spec": {
+              "accumulation_dtype": "fp32",
+              "attrs": {
+                "destination_address": "{\"$type\": \"Address\", \"buffer\": \"direct_output\", \"byte_offset\": {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"lane\", \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 1}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 2}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}, \"indices\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"lane\", \"value\": null}], \"mask\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"bool\", \"op\": \"const\", \"symbol\": null, \"value\": true}, \"space\": \"private\"}",
+                "ir_node": "scalar_value",
+                "pricing": "native add/mul precision; otherwise FP32 capacity proxy",
+                "primitive_work": "[{\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 4}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"fp32\", \"id\": \"native_value_0\", \"numerator\": 4, \"op_class\": \"fma\", \"path_policy\": \"loop-free native static lane count / logical output lanes\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 2.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"244\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"246\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"261\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"263\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 16}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"i32\", \"id\": \"native_value_1\", \"numerator\": 16, \"op_class\": \"native_add\", \"path_policy\": \"loop-free native static lane count / logical output lanes\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"215\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"216\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"221\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"222\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"233\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"234\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"239\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"240\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"250\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"251\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"256\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"257\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"267\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"268\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"273\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"274\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 16}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"i32\", \"id\": \"native_value_2\", \"numerator\": 16, \"op_class\": \"native_and\", \"path_policy\": \"loop-free native static lane count / logical output lanes\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"205\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"214\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"217\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"220\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"223\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"224\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"232\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"235\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"238\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"241\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"249\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"255\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"258\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"266\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"272\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"275\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 1}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"i16\", \"id\": \"native_value_3\", \"numerator\": 1, \"op_class\": \"native_llvm_mxc_cvt_f32tobf16\", \"path_policy\": \"loop-free native static lane count / logical output lanes\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"182\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 10}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"i32\", \"id\": \"native_value_4\", \"numerator\": 10, \"op_class\": \"native_lshr\", \"path_policy\": \"loop-free native static lane count / logical output lanes\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"213\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"219\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"231\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"237\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"248\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"252\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"254\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"265\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"269\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"271\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 2}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"i32\", \"id\": \"native_value_5\", \"numerator\": 2, \"op_class\": \"native_or\", \"path_policy\": \"loop-free native static lane count / logical output lanes\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"259\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"276\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 4}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"i32\", \"id\": \"native_value_6\", \"numerator\": 4, \"op_class\": \"native_shl\", \"path_policy\": \"loop-free native static lane count / logical output lanes\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"184\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"196\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"207\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"225\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 2}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"i16\", \"id\": \"native_value_7\", \"numerator\": 2, \"op_class\": \"native_zext\", \"path_policy\": \"loop-free native static lane count / logical output lanes\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"183\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"195\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 4}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"fp32\", \"id\": \"native_value_8\", \"numerator\": 4, \"op_class\": \"sub\", \"path_policy\": \"loop-free native static lane count / logical output lanes\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 1.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"209\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"211\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"227\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"229\", \"origin\": \"static_parse\", \"sha256\": \"48cb5147a592857f2fb04a4adbba8f5e0973229a2293eb94f046dc95738a0862\"}], \"unit\": \"scalar_instruction_equivalent\"}]",
+                "true_math_type": "bf16",
+                "value_expression": "{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"lane\", \"value\": null}], \"buffer\": \"direct_input_0\", \"dtype\": \"bf16\", \"op\": \"load\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"bf16\", \"op\": \"const\", \"symbol\": null, \"value\": 0.25}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}], \"buffer\": \"direct_input_1\", \"dtype\": \"bf16\", \"op\": \"load\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"lane\", \"value\": null}], \"buffer\": \"direct_input_0\", \"dtype\": \"bf16\", \"op\": \"load\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"bf16\", \"op\": \"sub\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"bf16\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"bf16\", \"op\": \"add\", \"symbol\": null, \"value\": null}"
+              },
+              "compute_dtype": "fp32",
+              "op_id": "scalar_value",
+              "operands": [
+                {
+                  "access": "affine",
+                  "index_map": {
+                    "physical_shape": [
+                      4
+                    ]
+                  },
+                  "name": "direct_input_0",
+                  "shape": [
+                    4
+                  ],
+                  "storage_dtype": "bf16"
+                },
+                {
+                  "access": "affine",
+                  "index_map": {
+                    "physical_shape": [
+                      1
+                    ]
+                  },
+                  "name": "direct_input_1",
+                  "shape": [
+                    4
+                  ],
+                  "storage_dtype": "bf16"
+                }
+              ],
+              "operations": [
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 512.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "fma",
+                  "semantic_flops_per_op": 2.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 2048.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_add",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 2048.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_and",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 128.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_llvm_mxc_cvt_f32tobf16",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 1280.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_lshr",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 256.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_or",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 512.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_shl",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 256.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_zext",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 512.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "sub",
+                  "semantic_flops_per_op": 1.0
+                }
+              ],
+              "result": {
+                "name": "direct_output",
+                "shape": [
+                  4
+                ],
+                "storage_dtype": "bf16"
+              },
+              "type": "ElementwiseOpSpec"
+            },
+            "timing": null,
+            "type": "Compute",
+            "writes": [
+              "direct_output"
+            ]
+          },
+          {
+            "access": null,
+            "actor": "compute",
+            "bytes": 1024.0,
+            "destination": "global",
+            "engine": "ldst",
+            "latency_extra_s": null,
+            "metadata": {
+              "destination_address": "{\"$type\": \"Address\", \"buffer\": \"y\", \"byte_offset\": {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"bx\", \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 512}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"tx\", \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 4}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 1}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 2}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}, \"indices\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"bx\", \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 512}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"tx\", \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 4}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}], \"mask\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"bool\", \"op\": \"const\", \"symbol\": null, \"value\": true}, \"space\": \"global\"}",
+              "destination_buffer": "y",
+              "ir_node": "store_output",
+              "projection": "issued logical bytes; no physical cacheline/bank proof",
+              "source_address": "{\"$type\": \"Address\", \"buffer\": \"direct_output\", \"byte_offset\": {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 1}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 2}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}, \"indices\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}], \"mask\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"bool\", \"op\": \"const\", \"symbol\": null, \"value\": true}, \"space\": \"private\"}",
+              "source_buffer": "direct_output"
+            },
+            "op_id": "store_output",
+            "reads": [
+              "direct_output"
+            ],
+            "source": "register",
+            "timing": null,
+            "type": "Store",
+            "writes": []
+          }
+        ],
+        "name": null,
+        "type": "Sequence"
+      },
+      "buffers": [
+        {
+          "dtype": "bf16",
+          "execution_scope": "warpgroup",
+          "name": "direct_input_0",
+          "shape": [
+            4
+          ],
+          "slots": 1,
+          "storage": "register"
+        },
+        {
+          "dtype": "bf16",
+          "execution_scope": "warpgroup",
+          "name": "direct_input_1",
+          "shape": [
+            1
+          ],
+          "slots": 1,
+          "storage": "register"
+        },
+        {
+          "dtype": "bf16",
+          "execution_scope": "warpgroup",
+          "name": "direct_output",
+          "shape": [
+            4
+          ],
+          "slots": 1,
+          "storage": "register"
+        }
+      ],
+      "cluster": [
+        1,
+        1,
+        1
+      ],
+      "dispatch_order": "linear_block_id",
+      "grid": null,
+      "metadata": {
+        "compiler_device_sha256": "36b69b7091ce8ba4f18e39b47baafd7f34c70b45e71f649481b88424794a7191",
+        "host_binding_sha256": "5af0b01674ad7e1b18c38c5aca128a08cbf9608d91476f7c5e2868055f533960",
+        "policy": "c500.m2.fixed/1",
+        "resource_scope": "logical allocation approximation; direct resources kept in IR"
+      },
+      "name": "flat_main_kernel",
+      "requires_arch": [],
+      "residency": "auto",
+      "scheduler": "static_dispatch",
+      "storage_groups": [],
+      "threads": 128,
+      "work_axes": [
+        {
+          "extent": 1,
+          "name": "bz"
+        },
+        {
+          "extent": 1,
+          "name": "by"
+        },
+        {
+          "extent": 25088,
+          "name": "bx"
+        }
+      ],
+      "work_units": null
+    }
+  ],
+  "metadata": {},
+  "name": "flat_main_kernel_program",
+  "schema": "tilesight.program/1"
+}

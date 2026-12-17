@@ -1,0 +1,904 @@
+{
+  "schema": "ts-c500.native-value-registry/1",
+  "policy": "closed signature/version/structural domain; not a name-only whitelist or learned runtime catalog",
+  "rules": [
+    {
+      "symbol": "llvm.ceil.f32",
+      "returns": "float",
+      "arguments": [
+        "float"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "028_ceil_s1_d1",
+        "llvm_sha256": "f01c1e059f8af8bb8f99a72c8abdd04701083e570ad25f9e1be5e8da8901f54b",
+        "declaration": "declare float @llvm.ceil.f32(float) #7"
+      }
+    },
+    {
+      "symbol": "llvm.convert.from.fp16.f32",
+      "returns": "float",
+      "arguments": [
+        "i16"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "004_div_s1_d1",
+        "llvm_sha256": "f526669e71e6e83d7928d53d92be308eb80fdaeeabeb3f76ec8ed0a85aceec05",
+        "declaration": "declare float @llvm.convert.from.fp16.f32(i16) #6"
+      }
+    },
+    {
+      "symbol": "llvm.convert.to.fp16.f32",
+      "returns": "i16",
+      "arguments": [
+        "float"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "004_div_s1_d1",
+        "llvm_sha256": "f526669e71e6e83d7928d53d92be308eb80fdaeeabeb3f76ec8ed0a85aceec05",
+        "declaration": "declare i16 @llvm.convert.to.fp16.f32(float) #6"
+      }
+    },
+    {
+      "symbol": "llvm.copysign.f32",
+      "returns": "float",
+      "arguments": [
+        "float",
+        "float"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "018_sin_s1_d1",
+        "llvm_sha256": "ffe65b13136344abcacea728b44e1ed16e89f0ea6a5462e42f620373eaa55af0",
+        "declaration": "declare float @llvm.copysign.f32(float, float) #9"
+      }
+    },
+    {
+      "symbol": "llvm.exp2.f32",
+      "returns": "float",
+      "arguments": [
+        "float"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "005_pow_s1_d1",
+        "llvm_sha256": "76ee917a86a5eabad2bddf6caf25a8f64b1c93266d36a7dbb7bbf9165039e2e5",
+        "declaration": "declare float @llvm.exp2.f32(float) #7"
+      }
+    },
+    {
+      "symbol": "llvm.fabs.f32",
+      "returns": "float",
+      "arguments": [
+        "float"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "004_div_s1_d1",
+        "llvm_sha256": "f526669e71e6e83d7928d53d92be308eb80fdaeeabeb3f76ec8ed0a85aceec05",
+        "declaration": "declare float @llvm.fabs.f32(float) #5"
+      }
+    },
+    {
+      "symbol": "llvm.fabs.v4f16",
+      "returns": "<4 x half>",
+      "arguments": [
+        "<4 x half>"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "008_abs_s1_d1",
+        "llvm_sha256": "6ebdf31bf3f6d5f8b170b60e37d4e3b4e204866762d3af722fcfddb32b0c91e6",
+        "declaration": "declare <4 x half> @llvm.fabs.v4f16(<4 x half>) #6"
+      }
+    },
+    {
+      "symbol": "llvm.floor.f32",
+      "returns": "float",
+      "arguments": [
+        "float"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "006_remainder_s1_d1",
+        "llvm_sha256": "385debad8ae15916e64599bb7e172e68365157042c4f458b3c3bb799d4dff3d2",
+        "declaration": "declare float @llvm.floor.f32(float) #8"
+      }
+    },
+    {
+      "symbol": "llvm.fma.f32",
+      "returns": "float",
+      "arguments": [
+        "float",
+        "float",
+        "float"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "005_pow_s1_d1",
+        "llvm_sha256": "76ee917a86a5eabad2bddf6caf25a8f64b1c93266d36a7dbb7bbf9165039e2e5",
+        "declaration": "declare float @llvm.fma.f32(float, float, float) #7"
+      }
+    },
+    {
+      "symbol": "llvm.fma.v2f16",
+      "returns": "<2 x half>",
+      "arguments": [
+        "<2 x half>",
+        "<2 x half>",
+        "<2 x half>"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "051_lerp_s2_d1",
+        "llvm_sha256": "06259ce97a853c77a08085da9b85a77c39ee2bb9826ac85d32a11963513efa06",
+        "declaration": "declare <2 x half> @llvm.fma.v2f16(<2 x half>, <2 x half>, <2 x half>) #5"
+      }
+    },
+    {
+      "symbol": "llvm.is.fpclass.f32",
+      "returns": "i1",
+      "arguments": [
+        "float",
+        "i32"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "005_pow_s1_d1",
+        "llvm_sha256": "76ee917a86a5eabad2bddf6caf25a8f64b1c93266d36a7dbb7bbf9165039e2e5",
+        "declaration": "declare i1 @llvm.is.fpclass.f32(float, i32 immarg) #7"
+      }
+    },
+    {
+      "symbol": "llvm.lifetime.end.p5",
+      "returns": "void",
+      "arguments": [
+        "i64",
+        "ptr addrspace(5)"
+      ],
+      "role": "lifetime_or_copy",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "018_sin_s1_d1",
+        "llvm_sha256": "ffe65b13136344abcacea728b44e1ed16e89f0ea6a5462e42f620373eaa55af0",
+        "declaration": "declare void @llvm.lifetime.end.p5(i64 immarg, ptr addrspace(5) nocapture) #4"
+      }
+    },
+    {
+      "symbol": "llvm.lifetime.start.p5",
+      "returns": "void",
+      "arguments": [
+        "i64",
+        "ptr addrspace(5)"
+      ],
+      "role": "lifetime_or_copy",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "018_sin_s1_d1",
+        "llvm_sha256": "ffe65b13136344abcacea728b44e1ed16e89f0ea6a5462e42f620373eaa55af0",
+        "declaration": "declare void @llvm.lifetime.start.p5(i64 immarg, ptr addrspace(5) nocapture) #4"
+      }
+    },
+    {
+      "symbol": "llvm.log.f32",
+      "returns": "float",
+      "arguments": [
+        "float"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "015_log_s1_d1",
+        "llvm_sha256": "5cf25b924f512695015b80267a5b88c8875938f54dc4648c8e5187b9a4897ea1",
+        "declaration": "declare float @llvm.log.f32(float) #5"
+      }
+    },
+    {
+      "symbol": "llvm.maxnum.f16",
+      "returns": "half",
+      "arguments": [
+        "half",
+        "half"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "032_maximum_s1_d1",
+        "llvm_sha256": "6b1ae0faf3ebc15f7ecedaead458c1e162673358e03e332823542fdb1574faf0",
+        "declaration": "declare half @llvm.maxnum.f16(half, half) #6"
+      }
+    },
+    {
+      "symbol": "llvm.maxnum.f32",
+      "returns": "float",
+      "arguments": [
+        "float",
+        "float"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "026_erf_s1_d1",
+        "llvm_sha256": "e333f9fd206fe5b398c76d9873d00173b4b35636968dad4e509f44f3e44ed361",
+        "declaration": "declare float @llvm.maxnum.f32(float, float) #8"
+      }
+    },
+    {
+      "symbol": "llvm.memcpy.p1.p3.i64",
+      "returns": "void",
+      "arguments": [
+        "ptr addrspace(1)",
+        "ptr addrspace(3)",
+        "i64",
+        "i1"
+      ],
+      "role": "lifetime_or_copy",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "078_softmax_s1_d1",
+        "llvm_sha256": "2c4fdb14751bedcdedbe85549e4677cf8a313870e0a85afe32aa06a88cf5139c",
+        "declaration": "declare void @llvm.memcpy.p1.p3.i64(ptr addrspace(1) noalias nocapture writeonly, ptr addrspace(3) noalias nocapture readonly, i64, i1 immarg) #12"
+      }
+    },
+    {
+      "symbol": "llvm.memcpy.p3.p1.i64",
+      "returns": "void",
+      "arguments": [
+        "ptr addrspace(3)",
+        "ptr addrspace(1)",
+        "i64",
+        "i1"
+      ],
+      "role": "lifetime_or_copy",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "120_gemm_w4a16_s1_d1",
+        "llvm_sha256": "8cfe688fa1d43e81c7b3d673bff08000c23550846517a4da4e693c45581fce64",
+        "declaration": "declare void @llvm.memcpy.p3.p1.i64(ptr addrspace(3) noalias nocapture writeonly, ptr addrspace(1) noalias nocapture readonly, i64, i1 immarg) #10"
+      }
+    },
+    {
+      "symbol": "llvm.memcpy.p3.p4.i64",
+      "returns": "void",
+      "arguments": [
+        "ptr addrspace(3)",
+        "ptr addrspace(4)",
+        "i64",
+        "i1"
+      ],
+      "role": "lifetime_or_copy",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "061_reduce_sum_s1_d1",
+        "llvm_sha256": "04e50e2cee77b43b38979fbf0b9fb890e3308826a55e0456e07c3e90c78e4db3",
+        "declaration": "declare void @llvm.memcpy.p3.p4.i64(ptr addrspace(3) noalias nocapture writeonly, ptr addrspace(4) noalias nocapture readonly, i64, i1 immarg) #9"
+      }
+    },
+    {
+      "symbol": "llvm.minnum.f16",
+      "returns": "half",
+      "arguments": [
+        "half",
+        "half"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "033_minimum_s1_d1",
+        "llvm_sha256": "936b94025e56aae8e41b7a769c919d08adc689251a427c3502ee135a4a57fd22",
+        "declaration": "declare half @llvm.minnum.f16(half, half) #6"
+      }
+    },
+    {
+      "symbol": "llvm.minnum.f32",
+      "returns": "float",
+      "arguments": [
+        "float",
+        "float"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "026_erf_s1_d1",
+        "llvm_sha256": "e333f9fd206fe5b398c76d9873d00173b4b35636968dad4e509f44f3e44ed361",
+        "declaration": "declare float @llvm.minnum.f32(float, float) #8"
+      }
+    },
+    {
+      "symbol": "llvm.mxc.block.id.x",
+      "returns": "i32",
+      "arguments": [],
+      "role": "execution_coordinate",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "001_add_s1_d1",
+        "llvm_sha256": "81aee2ab270f522d14f56c19564158b3ee80d04dc04df0cad522e3ac243c6642",
+        "declaration": "declare i32 @llvm.mxc.block.id.x() #4"
+      }
+    },
+    {
+      "symbol": "llvm.mxc.block.id.y",
+      "returns": "i32",
+      "arguments": [],
+      "role": "execution_coordinate",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "001_add_s1_d1",
+        "llvm_sha256": "81aee2ab270f522d14f56c19564158b3ee80d04dc04df0cad522e3ac243c6642",
+        "declaration": "declare i32 @llvm.mxc.block.id.y() #4"
+      }
+    },
+    {
+      "symbol": "llvm.mxc.block.id.z",
+      "returns": "i32",
+      "arguments": [],
+      "role": "execution_coordinate",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "001_add_s1_d1",
+        "llvm_sha256": "81aee2ab270f522d14f56c19564158b3ee80d04dc04df0cad522e3ac243c6642",
+        "declaration": "declare i32 @llvm.mxc.block.id.z() #4"
+      }
+    },
+    {
+      "symbol": "llvm.mxc.cvt.f32tobf16",
+      "returns": "i16",
+      "arguments": [
+        "float"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "005_pow_s1_d2",
+        "llvm_sha256": "4b1cfd36a410da1a9b0dcc6ff462e6f21aa783f170bfbd6f291db600a4a21d37",
+        "declaration": "declare i16 @llvm.mxc.cvt.f32tobf16(float) #4"
+      }
+    },
+    {
+      "symbol": "llvm.mxc.dispatch.ptr",
+      "returns": "ptr addrspace(4)",
+      "arguments": [],
+      "role": "execution_coordinate",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "001_add_s1_d1",
+        "llvm_sha256": "81aee2ab270f522d14f56c19564158b3ee80d04dc04df0cad522e3ac243c6642",
+        "declaration": "declare align 4 ptr addrspace(4) @llvm.mxc.dispatch.ptr() #4"
+      }
+    },
+    {
+      "symbol": "llvm.mxc.expadd.f32.i32",
+      "returns": "float",
+      "arguments": [
+        "float",
+        "i32"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "005_pow_s1_d1",
+        "llvm_sha256": "76ee917a86a5eabad2bddf6caf25a8f64b1c93266d36a7dbb7bbf9165039e2e5",
+        "declaration": "declare float @llvm.mxc.expadd.f32.i32(float, i32) #4"
+      }
+    },
+    {
+      "symbol": "llvm.mxc.fma.clamp.f32",
+      "returns": "float",
+      "arguments": [
+        "float",
+        "float",
+        "float"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "013_exp_s1_d1",
+        "llvm_sha256": "393686b04fbfb6f98f933e9289b9f2036692b0fe5b8899db3c3cdecd4a0f409a",
+        "declaration": "declare float @llvm.mxc.fma.clamp.f32(float, float, float) #7"
+      }
+    },
+    {
+      "symbol": "llvm.mxc.get.exp.i32.f32",
+      "returns": "i32",
+      "arguments": [
+        "float"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "005_pow_s1_d1",
+        "llvm_sha256": "76ee917a86a5eabad2bddf6caf25a8f64b1c93266d36a7dbb7bbf9165039e2e5",
+        "declaration": "declare i32 @llvm.mxc.get.exp.i32.f32(float) #4"
+      }
+    },
+    {
+      "symbol": "llvm.mxc.get.mant.f32",
+      "returns": "float",
+      "arguments": [
+        "float"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "005_pow_s1_d1",
+        "llvm_sha256": "76ee917a86a5eabad2bddf6caf25a8f64b1c93266d36a7dbb7bbf9165039e2e5",
+        "declaration": "declare float @llvm.mxc.get.mant.f32(float) #4"
+      }
+    },
+    {
+      "symbol": "llvm.mxc.gethwreg",
+      "returns": "i32",
+      "arguments": [
+        "i32"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "006_remainder_s1_d1",
+        "llvm_sha256": "385debad8ae15916e64599bb7e172e68365157042c4f458b3c3bb799d4dff3d2",
+        "declaration": "declare i32 @llvm.mxc.gethwreg(i32 immarg) #7"
+      }
+    },
+    {
+      "symbol": "llvm.mxc.implicitarg.ptr",
+      "returns": "ptr addrspace(4)",
+      "arguments": [],
+      "role": "execution_coordinate",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "001_add_s1_d1",
+        "llvm_sha256": "81aee2ab270f522d14f56c19564158b3ee80d04dc04df0cad522e3ac243c6642",
+        "declaration": "declare align 4 ptr addrspace(4) @llvm.mxc.implicitarg.ptr() #4"
+      }
+    },
+    {
+      "symbol": "llvm.mxc.kindof.f32.i32",
+      "returns": "i1",
+      "arguments": [
+        "float",
+        "i32"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "005_pow_s1_d1",
+        "llvm_sha256": "76ee917a86a5eabad2bddf6caf25a8f64b1c93266d36a7dbb7bbf9165039e2e5",
+        "declaration": "declare i1 @llvm.mxc.kindof.f32.i32(float, i32) #4"
+      }
+    },
+    {
+      "symbol": "llvm.mxc.rcp.f32",
+      "returns": "float",
+      "arguments": [
+        "float"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "004_div_s1_d1",
+        "llvm_sha256": "f526669e71e6e83d7928d53d92be308eb80fdaeeabeb3f76ec8ed0a85aceec05",
+        "declaration": "declare float @llvm.mxc.rcp.f32(float) #4"
+      }
+    },
+    {
+      "symbol": "llvm.mxc.rsq.f32",
+      "returns": "float",
+      "arguments": [
+        "float"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "012_rsqrt_s1_d1",
+        "llvm_sha256": "4ad619f8d166e57b4af7658a63305fef1191431d106df9db46f41995921dfa58",
+        "declaration": "declare float @llvm.mxc.rsq.f32(float) #4"
+      }
+    },
+    {
+      "symbol": "llvm.mxc.sethwreg",
+      "returns": "void",
+      "arguments": [
+        "i32",
+        "i32"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "006_remainder_s1_d1",
+        "llvm_sha256": "385debad8ae15916e64599bb7e172e68365157042c4f458b3c3bb799d4dff3d2",
+        "declaration": "declare void @llvm.mxc.sethwreg(i32 immarg, i32) #6"
+      }
+    },
+    {
+      "symbol": "llvm.mxc.thread.id.x",
+      "returns": "i32",
+      "arguments": [],
+      "role": "execution_coordinate",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "001_add_s1_d1",
+        "llvm_sha256": "81aee2ab270f522d14f56c19564158b3ee80d04dc04df0cad522e3ac243c6642",
+        "declaration": "declare i32 @llvm.mxc.thread.id.x() #4"
+      }
+    },
+    {
+      "symbol": "llvm.rint.f32",
+      "returns": "float",
+      "arguments": [
+        "float"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "005_pow_s1_d1",
+        "llvm_sha256": "76ee917a86a5eabad2bddf6caf25a8f64b1c93266d36a7dbb7bbf9165039e2e5",
+        "declaration": "declare float @llvm.rint.f32(float) #7"
+      }
+    },
+    {
+      "symbol": "llvm.smax.i32",
+      "returns": "i32",
+      "arguments": [
+        "i32",
+        "i32"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "148_avg_pool3d_s2_d1",
+        "llvm_sha256": "5eabadcf8bb5e51e456d263f5f442dc9d68a0d4dcf677d00fd62008e8d133980",
+        "declaration": "declare i32 @llvm.smax.i32(i32, i32) #7"
+      }
+    },
+    {
+      "symbol": "llvm.smin.i32",
+      "returns": "i32",
+      "arguments": [
+        "i32",
+        "i32"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "117_grouped_gemm_s1_d1",
+        "llvm_sha256": "a6003ae34f15d3e777543e52f981c6e76c1b55a90872a8106953610856b2b9f9",
+        "declaration": "declare i32 @llvm.smin.i32(i32, i32) #9"
+      }
+    },
+    {
+      "symbol": "llvm.sqrt.f32",
+      "returns": "float",
+      "arguments": [
+        "float"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "011_sqrt_s1_d1",
+        "llvm_sha256": "6e2e6f3ee731311cbd94527d83058084017fc5e2d5f76ac1d73a89238a597eb8",
+        "declaration": "declare float @llvm.sqrt.f32(float) #8"
+      }
+    },
+    {
+      "symbol": "llvm.trunc.f32",
+      "returns": "float",
+      "arguments": [
+        "float"
+      ],
+      "role": "value",
+      "target": "mxc-metax-macahca/xcore1000",
+      "compiler": "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3",
+      "scope": "loop-free core register-copy scalar value closure; exact source math expression separately retained and audited",
+      "semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "count": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "memory_sync": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "bit_level_certification": false,
+      "evidence_example": {
+        "case": "013_exp_s1_d1",
+        "llvm_sha256": "393686b04fbfb6f98f933e9289b9f2036692b0fe5b8899db3c3cdecd4a0f409a",
+        "declaration": "declare float @llvm.trunc.f32(float) #8"
+      }
+    }
+  ]
+}

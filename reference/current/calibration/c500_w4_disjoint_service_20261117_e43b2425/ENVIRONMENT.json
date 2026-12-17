@@ -1,0 +1,67 @@
+{
+  "compiler": {
+    "argv": [
+      "/opt/maca/mxgpu_llvm/bin/mxcc",
+      "--version"
+    ],
+    "end_monotonic_ns": 3140842838776390,
+    "returncode": 0,
+    "start_monotonic_ns": 3140842814153665,
+    "started_UTC": "2026-11-17T14:49:25.994879+00:00",
+    "stderr": "",
+    "stdout": "mxcc version 1.0.0 (6477545d4d)\nTarget: x86_64-unknown-linux-gnu\nThread model: posix\nInstalledDir: /opt/maca-3.5.3/mxgpu_llvm/bin\n",
+    "timeout": false
+  },
+  "gpu": {
+    "argv": [
+      "mx-smi",
+      "-L"
+    ],
+    "end_monotonic_ns": 3140842662601225,
+    "returncode": 0,
+    "start_monotonic_ns": 3140842614359535,
+    "started_UTC": "2026-11-17T14:49:25.795086+00:00",
+    "stderr": "",
+    "stdout": "mx-smi  version: 2.2.12\nGPU#0    MXC500      0000:32:00.0   Available (UUID: GPU-5a564945-9f1f-956d-beca-53271999d71f)\nGPU#1    MXC500      0000:0c:00.0   Not Available(MetaX Sysfs File Unaccessible)\nGPU#2    MXC500      0000:1f:00.0   Not Available(MetaX Sysfs File Unaccessible)\nGPU#3    MXC500      0000:45:00.0   Not Available(MetaX Sysfs File Unaccessible)\nGPU#4    MXC500      0000:58:00.0   Not Available(MetaX Sysfs File Unaccessible)\nGPU#5    MXC500      0000:84:00.0   Not Available(MetaX Sysfs File Unaccessible)\nGPU#6    MXC500      0000:ac:00.0   Not Available(MetaX Sysfs File Unaccessible)\nGPU#7    MXC500      0000:d4:00.0   Not Available(MetaX Sysfs File Unaccessible)\n\n",
+    "timeout": false
+  },
+  "hw": {
+    "argv": [
+      "mx-smi",
+      "--show-hwinfo"
+    ],
+    "end_monotonic_ns": 3140842709390705,
+    "returncode": 0,
+    "start_monotonic_ns": 3140842662611813,
+    "started_UTC": "2026-11-17T14:49:25.843339+00:00",
+    "stderr": "",
+    "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Tue Nov 17 22:49:25 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Hardware Info\n        Model Name                                : MetaX C500 \n        Chip Name                                 : MXC500 \n        Manufacturer                              : MetaX Integrated Circuites \n        Board Serial Number                       : AENA2417000230 \n        Board Part Number                         : 702-M01301 \n        Chip Serial Number                        : TP6B67_4_1_8 \n        Memory Type                               : HBM2e \n        Memory Capacity                           : 64GB \n\nEnd of Log\n",
+    "timeout": false
+  },
+  "process": {
+    "argv": [
+      "mx-smi",
+      "--show-process"
+    ],
+    "end_monotonic_ns": 3140842757112356,
+    "returncode": 0,
+    "start_monotonic_ns": 3140842709399009,
+    "started_UTC": "2026-11-17T14:49:25.890124+00:00",
+    "stderr": "",
+    "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Tue Nov 17 22:49:25 2026\n\nAttached GPUs                                     : 1\n\n+---------------------------------------------------------------------------------+\n| Process:                                                                        |\n|  GPU                    PID         Process Name                 GPU Memory     |\n|                                                                  Usage(MiB)     |\n|=================================================================================|\n|  no process found                                                               |\n+---------------------------------------------------------------------------------+\n\nEnd of Log\n",
+    "timeout": false
+  },
+  "version": {
+    "argv": [
+      "mx-smi",
+      "--show-version"
+    ],
+    "end_monotonic_ns": 3140842814147303,
+    "returncode": 0,
+    "start_monotonic_ns": 3140842757118844,
+    "started_UTC": "2026-11-17T14:49:25.937844+00:00",
+    "stderr": "",
+    "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Tue Nov 17 22:49:25 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Version\n        MACA                                      : 3.5.3.20 \n        BIOS                                      : 1.35.2.0 \n        KMD                                       : 3.9.35 \n        SMP0                                      : 1.35.2.0 \n        SMP1                                      : 1.35.2.0 \n        CCX0                                      : 1.35.0.0 \n        CCX1                                      : 1.35.0.0 \n        CCX2                                      : 1.35.0.0 \n        VR0                                       : 0.13.0.5 \n        VR1                                       : 0.13.0.5 \n        MCU                                       : 1.2.6.0 \n\nEnd of Log\n",
+    "timeout": false
+  }
+}

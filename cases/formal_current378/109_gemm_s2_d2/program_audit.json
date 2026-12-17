@@ -1,0 +1,15 @@
+{
+  "model_hypothesis": {
+    "LDST": "SMEM port proxy retained, not a fourth stage",
+    "fixed_388ns": false,
+    "formula": "aDDR+max(aL2+aSMEM,aL2+bL2,bDDR+bL2)+bSMEM",
+    "model_hypothesis_not_compiler_fact": true,
+    "per_case_original_services": true,
+    "same_all_leaf_nodes_paths_loops_barriers_resources_cache": true,
+    "status": "pass",
+    "whole_Program_equal_after_only_model_selector_restoration": true
+  },
+  "not_compiler_fact": true,
+  "original_source_program_audit_sha256": "a1a331cdb5637a9c23498ec03d1e40484c38ecef61a7c3979f7c71cf119509fe",
+  "status": "pass"
+}

@@ -1,0 +1,2312 @@
+{
+ "edges": [],
+ "launches": [
+  {
+   "body": {
+    "children": [
+     {
+      "body": {
+       "children": [
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 2048.0,
+         "destination": "register",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 30,
+          "source_ports": [
+           "x"
+          ]
+         },
+         "op_id": "r0000_l30_global_to_register",
+         "reads": [],
+         "source": "global",
+         "timing": null,
+         "type": "Load",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "effective_fraction": 1.0,
+         "engine": null,
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 30
+         },
+         "op_id": "r0000_l30_scalar",
+         "reads": [],
+         "spec": {
+          "accumulation_dtype": "fp32",
+          "attrs": {},
+          "compute_dtype": "fp32",
+          "op_id": "compiled.scalar",
+          "operands": [
+           {
+            "access": "identity",
+            "index_map": {},
+            "name": "logical_inputs",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           }
+          ],
+          "operations": [
+           {
+            "attrs": {},
+            "count": 1024.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "abs",
+            "semantic_flops_per_op": 1.0
+           },
+           {
+            "attrs": {},
+            "count": 1024.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "max",
+            "semantic_flops_per_op": 1.0
+           }
+          ],
+          "result": {
+           "name": "logical_results",
+           "shape": [
+            1
+           ],
+           "storage_dtype": "fp32"
+          },
+          "type": "ElementwiseOpSpec"
+         },
+         "timing": null,
+         "type": "Compute",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 2048.0,
+         "destination": "smem",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "destination_ports": [
+           "tile"
+          ],
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 30
+         },
+         "op_id": "r0000_l30_register_to_smem",
+         "reads": [],
+         "source": "register",
+         "timing": null,
+         "type": "Store",
+         "writes": []
+        },
+        {
+         "body": {
+          "actor": "compute",
+          "effective_fraction": 1.0,
+          "engine": null,
+          "latency_extra_s": null,
+          "metadata": {
+           "policy": "c500.compiled-source-projection/1",
+           "source_line": 78
+          },
+          "op_id": "r0002_l78_scalar",
+          "reads": [],
+          "spec": {
+           "accumulation_dtype": "fp32",
+           "attrs": {},
+           "compute_dtype": "fp32",
+           "op_id": "compiled.scalar",
+           "operands": [
+            {
+             "access": "identity",
+             "index_map": {},
+             "name": "logical_inputs",
+             "shape": [
+              1
+             ],
+             "storage_dtype": "fp32"
+            }
+           ],
+           "operations": [
+            {
+             "attrs": {},
+             "count": 128.0,
+             "dtype": "fp32",
+             "engine": "cuda",
+             "issue_equivalent_flops_per_op": 1.0,
+             "op_class": "shuffle",
+             "semantic_flops_per_op": 0.0
+            },
+            {
+             "attrs": {},
+             "count": 128.0,
+             "dtype": "fp32",
+             "engine": "cuda",
+             "issue_equivalent_flops_per_op": 1.0,
+             "op_class": "max",
+             "semantic_flops_per_op": 1.0
+            }
+           ],
+           "result": {
+            "name": "logical_results",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           },
+           "type": "ElementwiseOpSpec"
+          },
+          "timing": null,
+          "type": "Compute",
+          "writes": []
+         },
+         "boundary_anchor_op": null,
+         "epilogue": null,
+         "ii_mode": "inherit",
+         "loop_id": "r0001_l77",
+         "prologue": null,
+         "trip_count": 5,
+         "type": "Loop"
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 16.0,
+         "destination": "smem",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "destination_ports": [
+           "warp_max"
+          ],
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 79
+         },
+         "op_id": "r0003_l79_register_to_smem",
+         "reads": [],
+         "source": "register",
+         "timing": null,
+         "type": "Store",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "latency_extra_s": null,
+         "metadata": {},
+         "op_id": "r0003_l79_barrier_0",
+         "participants": [],
+         "reads": [],
+         "sync_kind": "barrier",
+         "timing": null,
+         "type": "Sync",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 2048.0,
+         "destination": "register",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 82,
+          "source_ports": [
+           "warp_max"
+          ]
+         },
+         "op_id": "r0004_l82_smem_to_register",
+         "reads": [],
+         "source": "smem",
+         "timing": null,
+         "type": "Load",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "effective_fraction": 1.0,
+         "engine": null,
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 82
+         },
+         "op_id": "r0004_l82_scalar",
+         "reads": [],
+         "spec": {
+          "accumulation_dtype": "fp32",
+          "attrs": {},
+          "compute_dtype": "fp32",
+          "op_id": "compiled.scalar",
+          "operands": [
+           {
+            "access": "identity",
+            "index_map": {},
+            "name": "logical_inputs",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           }
+          ],
+          "operations": [
+           {
+            "attrs": {},
+            "count": 384.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "max",
+            "semantic_flops_per_op": 1.0
+           }
+          ],
+          "result": {
+           "name": "logical_results",
+           "shape": [
+            1
+           ],
+           "storage_dtype": "fp32"
+          },
+          "type": "ElementwiseOpSpec"
+         },
+         "timing": null,
+         "type": "Compute",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 4.0,
+         "destination": "global",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "destination_ports": [
+           "partial"
+          ],
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 82
+         },
+         "op_id": "r0004_l82_register_to_global",
+         "reads": [],
+         "source": "register",
+         "timing": null,
+         "type": "Store",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "latency_extra_s": null,
+         "metadata": {},
+         "op_id": "r0004_l82_barrier_0",
+         "participants": [],
+         "reads": [],
+         "sync_kind": "barrier",
+         "timing": null,
+         "type": "Sync",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "latency_extra_s": null,
+         "metadata": {},
+         "op_id": "r0004_l82_barrier_1",
+         "participants": [],
+         "reads": [],
+         "sync_kind": "barrier",
+         "timing": null,
+         "type": "Sync",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 188.0,
+         "destination": "register",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 90,
+          "source_ports": [
+           "partial"
+          ]
+         },
+         "op_id": "r0005_l90_global_to_register",
+         "reads": [],
+         "source": "global",
+         "timing": null,
+         "type": "Load",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "effective_fraction": 1.0,
+         "engine": null,
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 90
+         },
+         "op_id": "r0005_l90_scalar",
+         "reads": [],
+         "spec": {
+          "accumulation_dtype": "fp32",
+          "attrs": {},
+          "compute_dtype": "fp32",
+          "op_id": "compiled.scalar",
+          "operands": [
+           {
+            "access": "identity",
+            "index_map": {},
+            "name": "logical_inputs",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           }
+          ],
+          "operations": [
+           {
+            "attrs": {},
+            "count": 47.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "max",
+            "semantic_flops_per_op": 1.0
+           }
+          ],
+          "result": {
+           "name": "logical_results",
+           "shape": [
+            1
+           ],
+           "storage_dtype": "fp32"
+          },
+          "type": "ElementwiseOpSpec"
+         },
+         "timing": null,
+         "type": "Compute",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "latency_extra_s": null,
+         "metadata": {},
+         "op_id": "r0005_l90_barrier_0",
+         "participants": [],
+         "reads": [],
+         "sync_kind": "barrier",
+         "timing": null,
+         "type": "Sync",
+         "writes": []
+        },
+        {
+         "body": {
+          "actor": "compute",
+          "effective_fraction": 1.0,
+          "engine": null,
+          "latency_extra_s": null,
+          "metadata": {
+           "policy": "c500.compiled-source-projection/1",
+           "source_line": 94
+          },
+          "op_id": "r0007_l94_scalar",
+          "reads": [],
+          "spec": {
+           "accumulation_dtype": "fp32",
+           "attrs": {},
+           "compute_dtype": "fp32",
+           "op_id": "compiled.scalar",
+           "operands": [
+            {
+             "access": "identity",
+             "index_map": {},
+             "name": "logical_inputs",
+             "shape": [
+              1
+             ],
+             "storage_dtype": "fp32"
+            }
+           ],
+           "operations": [
+            {
+             "attrs": {},
+             "count": 128.0,
+             "dtype": "fp32",
+             "engine": "cuda",
+             "issue_equivalent_flops_per_op": 1.0,
+             "op_class": "shuffle",
+             "semantic_flops_per_op": 0.0
+            },
+            {
+             "attrs": {},
+             "count": 128.0,
+             "dtype": "fp32",
+             "engine": "cuda",
+             "issue_equivalent_flops_per_op": 1.0,
+             "op_class": "max",
+             "semantic_flops_per_op": 1.0
+            }
+           ],
+           "result": {
+            "name": "logical_results",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           },
+           "type": "ElementwiseOpSpec"
+          },
+          "timing": null,
+          "type": "Compute",
+          "writes": []
+         },
+         "boundary_anchor_op": null,
+         "epilogue": null,
+         "ii_mode": "inherit",
+         "loop_id": "r0006_l93",
+         "prologue": null,
+         "trip_count": 5,
+         "type": "Loop"
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 16.0,
+         "destination": "smem",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "destination_ports": [
+           "warp_max"
+          ],
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 95
+         },
+         "op_id": "r0008_l95_register_to_smem",
+         "reads": [],
+         "source": "register",
+         "timing": null,
+         "type": "Store",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "latency_extra_s": null,
+         "metadata": {},
+         "op_id": "r0008_l95_barrier_0",
+         "participants": [],
+         "reads": [],
+         "sync_kind": "barrier",
+         "timing": null,
+         "type": "Sync",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 2048.0,
+         "destination": "register",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 98,
+          "source_ports": [
+           "warp_max"
+          ]
+         },
+         "op_id": "r0009_l98_smem_to_register",
+         "reads": [],
+         "source": "smem",
+         "timing": null,
+         "type": "Load",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "effective_fraction": 1.0,
+         "engine": null,
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 98
+         },
+         "op_id": "r0009_l98_scalar",
+         "reads": [],
+         "spec": {
+          "accumulation_dtype": "fp32",
+          "attrs": {},
+          "compute_dtype": "fp32",
+          "op_id": "compiled.scalar",
+          "operands": [
+           {
+            "access": "identity",
+            "index_map": {},
+            "name": "logical_inputs",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           }
+          ],
+          "operations": [
+           {
+            "attrs": {},
+            "count": 384.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "max",
+            "semantic_flops_per_op": 1.0
+           },
+           {
+            "attrs": {},
+            "count": 256.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "div",
+            "semantic_flops_per_op": 1.0
+           }
+          ],
+          "result": {
+           "name": "logical_results",
+           "shape": [
+            1
+           ],
+           "storage_dtype": "fp32"
+          },
+          "type": "ElementwiseOpSpec"
+         },
+         "timing": null,
+         "type": "Compute",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 4.0,
+         "destination": "global",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "destination_ports": [
+           "scale"
+          ],
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 98
+         },
+         "op_id": "r0009_l98_register_to_global",
+         "reads": [],
+         "source": "register",
+         "timing": null,
+         "type": "Store",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 2048.0,
+         "destination": "register",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 140,
+          "source_ports": [
+           "tile"
+          ]
+         },
+         "op_id": "r0010_l140_smem_to_register",
+         "reads": [],
+         "source": "smem",
+         "timing": null,
+         "type": "Load",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "effective_fraction": 1.0,
+         "engine": null,
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 140
+         },
+         "op_id": "r0010_l140_scalar",
+         "reads": [],
+         "spec": {
+          "accumulation_dtype": "fp32",
+          "attrs": {},
+          "compute_dtype": "fp32",
+          "op_id": "compiled.scalar",
+          "operands": [
+           {
+            "access": "identity",
+            "index_map": {},
+            "name": "logical_inputs",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           }
+          ],
+          "operations": [
+           {
+            "attrs": {},
+            "count": 1024.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "convert",
+            "semantic_flops_per_op": 0.0
+           },
+           {
+            "attrs": {},
+            "count": 1024.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "mul",
+            "semantic_flops_per_op": 1.0
+           },
+           {
+            "attrs": {},
+            "count": 1024.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "round",
+            "semantic_flops_per_op": 0.0
+           }
+          ],
+          "result": {
+           "name": "logical_results",
+           "shape": [
+            1
+           ],
+           "storage_dtype": "fp32"
+          },
+          "type": "ElementwiseOpSpec"
+         },
+         "timing": null,
+         "type": "Compute",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 1024.0,
+         "destination": "global",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "destination_ports": [
+           "q"
+          ],
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 140
+         },
+         "op_id": "r0010_l140_register_to_global",
+         "reads": [],
+         "source": "register",
+         "timing": null,
+         "type": "Store",
+         "writes": []
+        }
+       ],
+       "name": null,
+       "type": "Sequence"
+      },
+      "boundary_anchor_op": null,
+      "epilogue": null,
+      "ii_mode": "inherit",
+      "loop_id": "path_0",
+      "prologue": null,
+      "trip_count": {
+       "kind": "from_work_group"
+      },
+      "type": "Loop"
+     },
+     {
+      "body": {
+       "children": [
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 2048.0,
+         "destination": "register",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 30,
+          "source_ports": [
+           "x"
+          ]
+         },
+         "op_id": "r0011_l30_global_to_register",
+         "reads": [],
+         "source": "global",
+         "timing": null,
+         "type": "Load",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "effective_fraction": 1.0,
+         "engine": null,
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 30
+         },
+         "op_id": "r0011_l30_scalar",
+         "reads": [],
+         "spec": {
+          "accumulation_dtype": "fp32",
+          "attrs": {},
+          "compute_dtype": "fp32",
+          "op_id": "compiled.scalar",
+          "operands": [
+           {
+            "access": "identity",
+            "index_map": {},
+            "name": "logical_inputs",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           }
+          ],
+          "operations": [
+           {
+            "attrs": {},
+            "count": 1024.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "abs",
+            "semantic_flops_per_op": 1.0
+           },
+           {
+            "attrs": {},
+            "count": 1024.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "max",
+            "semantic_flops_per_op": 1.0
+           }
+          ],
+          "result": {
+           "name": "logical_results",
+           "shape": [
+            1
+           ],
+           "storage_dtype": "fp32"
+          },
+          "type": "ElementwiseOpSpec"
+         },
+         "timing": null,
+         "type": "Compute",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 2048.0,
+         "destination": "smem",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "destination_ports": [
+           "tile"
+          ],
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 30
+         },
+         "op_id": "r0011_l30_register_to_smem",
+         "reads": [],
+         "source": "register",
+         "timing": null,
+         "type": "Store",
+         "writes": []
+        },
+        {
+         "body": {
+          "actor": "compute",
+          "effective_fraction": 1.0,
+          "engine": null,
+          "latency_extra_s": null,
+          "metadata": {
+           "policy": "c500.compiled-source-projection/1",
+           "source_line": 78
+          },
+          "op_id": "r0013_l78_scalar",
+          "reads": [],
+          "spec": {
+           "accumulation_dtype": "fp32",
+           "attrs": {},
+           "compute_dtype": "fp32",
+           "op_id": "compiled.scalar",
+           "operands": [
+            {
+             "access": "identity",
+             "index_map": {},
+             "name": "logical_inputs",
+             "shape": [
+              1
+             ],
+             "storage_dtype": "fp32"
+            }
+           ],
+           "operations": [
+            {
+             "attrs": {},
+             "count": 128.0,
+             "dtype": "fp32",
+             "engine": "cuda",
+             "issue_equivalent_flops_per_op": 1.0,
+             "op_class": "shuffle",
+             "semantic_flops_per_op": 0.0
+            },
+            {
+             "attrs": {},
+             "count": 128.0,
+             "dtype": "fp32",
+             "engine": "cuda",
+             "issue_equivalent_flops_per_op": 1.0,
+             "op_class": "max",
+             "semantic_flops_per_op": 1.0
+            }
+           ],
+           "result": {
+            "name": "logical_results",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           },
+           "type": "ElementwiseOpSpec"
+          },
+          "timing": null,
+          "type": "Compute",
+          "writes": []
+         },
+         "boundary_anchor_op": null,
+         "epilogue": null,
+         "ii_mode": "inherit",
+         "loop_id": "r0012_l77",
+         "prologue": null,
+         "trip_count": 5,
+         "type": "Loop"
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 16.0,
+         "destination": "smem",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "destination_ports": [
+           "warp_max"
+          ],
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 79
+         },
+         "op_id": "r0014_l79_register_to_smem",
+         "reads": [],
+         "source": "register",
+         "timing": null,
+         "type": "Store",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "latency_extra_s": null,
+         "metadata": {},
+         "op_id": "r0014_l79_barrier_0",
+         "participants": [],
+         "reads": [],
+         "sync_kind": "barrier",
+         "timing": null,
+         "type": "Sync",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 2048.0,
+         "destination": "register",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 82,
+          "source_ports": [
+           "warp_max"
+          ]
+         },
+         "op_id": "r0015_l82_smem_to_register",
+         "reads": [],
+         "source": "smem",
+         "timing": null,
+         "type": "Load",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "effective_fraction": 1.0,
+         "engine": null,
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 82
+         },
+         "op_id": "r0015_l82_scalar",
+         "reads": [],
+         "spec": {
+          "accumulation_dtype": "fp32",
+          "attrs": {},
+          "compute_dtype": "fp32",
+          "op_id": "compiled.scalar",
+          "operands": [
+           {
+            "access": "identity",
+            "index_map": {},
+            "name": "logical_inputs",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           }
+          ],
+          "operations": [
+           {
+            "attrs": {},
+            "count": 384.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "max",
+            "semantic_flops_per_op": 1.0
+           }
+          ],
+          "result": {
+           "name": "logical_results",
+           "shape": [
+            1
+           ],
+           "storage_dtype": "fp32"
+          },
+          "type": "ElementwiseOpSpec"
+         },
+         "timing": null,
+         "type": "Compute",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 4.0,
+         "destination": "global",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "destination_ports": [
+           "partial"
+          ],
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 82
+         },
+         "op_id": "r0015_l82_register_to_global",
+         "reads": [],
+         "source": "register",
+         "timing": null,
+         "type": "Store",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "latency_extra_s": null,
+         "metadata": {},
+         "op_id": "r0015_l82_barrier_0",
+         "participants": [],
+         "reads": [],
+         "sync_kind": "barrier",
+         "timing": null,
+         "type": "Sync",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "latency_extra_s": null,
+         "metadata": {},
+         "op_id": "r0015_l82_barrier_1",
+         "participants": [],
+         "reads": [],
+         "sync_kind": "barrier",
+         "timing": null,
+         "type": "Sync",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 188.0,
+         "destination": "register",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 90,
+          "source_ports": [
+           "partial"
+          ]
+         },
+         "op_id": "r0016_l90_global_to_register",
+         "reads": [],
+         "source": "global",
+         "timing": null,
+         "type": "Load",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "effective_fraction": 1.0,
+         "engine": null,
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 90
+         },
+         "op_id": "r0016_l90_scalar",
+         "reads": [],
+         "spec": {
+          "accumulation_dtype": "fp32",
+          "attrs": {},
+          "compute_dtype": "fp32",
+          "op_id": "compiled.scalar",
+          "operands": [
+           {
+            "access": "identity",
+            "index_map": {},
+            "name": "logical_inputs",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           }
+          ],
+          "operations": [
+           {
+            "attrs": {},
+            "count": 47.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "max",
+            "semantic_flops_per_op": 1.0
+           }
+          ],
+          "result": {
+           "name": "logical_results",
+           "shape": [
+            1
+           ],
+           "storage_dtype": "fp32"
+          },
+          "type": "ElementwiseOpSpec"
+         },
+         "timing": null,
+         "type": "Compute",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "latency_extra_s": null,
+         "metadata": {},
+         "op_id": "r0016_l90_barrier_0",
+         "participants": [],
+         "reads": [],
+         "sync_kind": "barrier",
+         "timing": null,
+         "type": "Sync",
+         "writes": []
+        },
+        {
+         "body": {
+          "actor": "compute",
+          "effective_fraction": 1.0,
+          "engine": null,
+          "latency_extra_s": null,
+          "metadata": {
+           "policy": "c500.compiled-source-projection/1",
+           "source_line": 94
+          },
+          "op_id": "r0018_l94_scalar",
+          "reads": [],
+          "spec": {
+           "accumulation_dtype": "fp32",
+           "attrs": {},
+           "compute_dtype": "fp32",
+           "op_id": "compiled.scalar",
+           "operands": [
+            {
+             "access": "identity",
+             "index_map": {},
+             "name": "logical_inputs",
+             "shape": [
+              1
+             ],
+             "storage_dtype": "fp32"
+            }
+           ],
+           "operations": [
+            {
+             "attrs": {},
+             "count": 128.0,
+             "dtype": "fp32",
+             "engine": "cuda",
+             "issue_equivalent_flops_per_op": 1.0,
+             "op_class": "shuffle",
+             "semantic_flops_per_op": 0.0
+            },
+            {
+             "attrs": {},
+             "count": 128.0,
+             "dtype": "fp32",
+             "engine": "cuda",
+             "issue_equivalent_flops_per_op": 1.0,
+             "op_class": "max",
+             "semantic_flops_per_op": 1.0
+            }
+           ],
+           "result": {
+            "name": "logical_results",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           },
+           "type": "ElementwiseOpSpec"
+          },
+          "timing": null,
+          "type": "Compute",
+          "writes": []
+         },
+         "boundary_anchor_op": null,
+         "epilogue": null,
+         "ii_mode": "inherit",
+         "loop_id": "r0017_l93",
+         "prologue": null,
+         "trip_count": 5,
+         "type": "Loop"
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 16.0,
+         "destination": "smem",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "destination_ports": [
+           "warp_max"
+          ],
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 95
+         },
+         "op_id": "r0019_l95_register_to_smem",
+         "reads": [],
+         "source": "register",
+         "timing": null,
+         "type": "Store",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "latency_extra_s": null,
+         "metadata": {},
+         "op_id": "r0019_l95_barrier_0",
+         "participants": [],
+         "reads": [],
+         "sync_kind": "barrier",
+         "timing": null,
+         "type": "Sync",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 2048.0,
+         "destination": "register",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 98,
+          "source_ports": [
+           "warp_max"
+          ]
+         },
+         "op_id": "r0020_l98_smem_to_register",
+         "reads": [],
+         "source": "smem",
+         "timing": null,
+         "type": "Load",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "effective_fraction": 1.0,
+         "engine": null,
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 98
+         },
+         "op_id": "r0020_l98_scalar",
+         "reads": [],
+         "spec": {
+          "accumulation_dtype": "fp32",
+          "attrs": {},
+          "compute_dtype": "fp32",
+          "op_id": "compiled.scalar",
+          "operands": [
+           {
+            "access": "identity",
+            "index_map": {},
+            "name": "logical_inputs",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           }
+          ],
+          "operations": [
+           {
+            "attrs": {},
+            "count": 384.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "max",
+            "semantic_flops_per_op": 1.0
+           },
+           {
+            "attrs": {},
+            "count": 256.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "div",
+            "semantic_flops_per_op": 1.0
+           }
+          ],
+          "result": {
+           "name": "logical_results",
+           "shape": [
+            1
+           ],
+           "storage_dtype": "fp32"
+          },
+          "type": "ElementwiseOpSpec"
+         },
+         "timing": null,
+         "type": "Compute",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 2048.0,
+         "destination": "register",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 140,
+          "source_ports": [
+           "tile"
+          ]
+         },
+         "op_id": "r0021_l140_smem_to_register",
+         "reads": [],
+         "source": "smem",
+         "timing": null,
+         "type": "Load",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "effective_fraction": 1.0,
+         "engine": null,
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 140
+         },
+         "op_id": "r0021_l140_scalar",
+         "reads": [],
+         "spec": {
+          "accumulation_dtype": "fp32",
+          "attrs": {},
+          "compute_dtype": "fp32",
+          "op_id": "compiled.scalar",
+          "operands": [
+           {
+            "access": "identity",
+            "index_map": {},
+            "name": "logical_inputs",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           }
+          ],
+          "operations": [
+           {
+            "attrs": {},
+            "count": 1024.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "convert",
+            "semantic_flops_per_op": 0.0
+           },
+           {
+            "attrs": {},
+            "count": 1024.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "mul",
+            "semantic_flops_per_op": 1.0
+           },
+           {
+            "attrs": {},
+            "count": 1024.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "round",
+            "semantic_flops_per_op": 0.0
+           }
+          ],
+          "result": {
+           "name": "logical_results",
+           "shape": [
+            1
+           ],
+           "storage_dtype": "fp32"
+          },
+          "type": "ElementwiseOpSpec"
+         },
+         "timing": null,
+         "type": "Compute",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 1024.0,
+         "destination": "global",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "destination_ports": [
+           "q"
+          ],
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 140
+         },
+         "op_id": "r0021_l140_register_to_global",
+         "reads": [],
+         "source": "register",
+         "timing": null,
+         "type": "Store",
+         "writes": []
+        }
+       ],
+       "name": null,
+       "type": "Sequence"
+      },
+      "boundary_anchor_op": null,
+      "epilogue": null,
+      "ii_mode": "inherit",
+      "loop_id": "path_1",
+      "prologue": null,
+      "trip_count": {
+       "kind": "from_work_group"
+      },
+      "type": "Loop"
+     },
+     {
+      "body": {
+       "children": [
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 3712.0,
+         "destination": "register",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 30,
+          "source_ports": [
+           "x"
+          ]
+         },
+         "op_id": "r0022_l30_global_to_register",
+         "reads": [],
+         "source": "global",
+         "timing": null,
+         "type": "Load",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "effective_fraction": 1.0,
+         "engine": null,
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 30
+         },
+         "op_id": "r0022_l30_scalar",
+         "reads": [],
+         "spec": {
+          "accumulation_dtype": "fp32",
+          "attrs": {},
+          "compute_dtype": "fp32",
+          "op_id": "compiled.scalar",
+          "operands": [
+           {
+            "access": "identity",
+            "index_map": {},
+            "name": "logical_inputs",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           }
+          ],
+          "operations": [
+           {
+            "attrs": {},
+            "count": 1856.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "abs",
+            "semantic_flops_per_op": 1.0
+           },
+           {
+            "attrs": {},
+            "count": 1856.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "max",
+            "semantic_flops_per_op": 1.0
+           }
+          ],
+          "result": {
+           "name": "logical_results",
+           "shape": [
+            1
+           ],
+           "storage_dtype": "fp32"
+          },
+          "type": "ElementwiseOpSpec"
+         },
+         "timing": null,
+         "type": "Compute",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 2048.0,
+         "destination": "smem",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "destination_ports": [
+           "tile"
+          ],
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 30
+         },
+         "op_id": "r0022_l30_register_to_smem",
+         "reads": [],
+         "source": "register",
+         "timing": null,
+         "type": "Store",
+         "writes": []
+        },
+        {
+         "body": {
+          "actor": "compute",
+          "effective_fraction": 1.0,
+          "engine": null,
+          "latency_extra_s": null,
+          "metadata": {
+           "policy": "c500.compiled-source-projection/1",
+           "source_line": 78
+          },
+          "op_id": "r0024_l78_scalar",
+          "reads": [],
+          "spec": {
+           "accumulation_dtype": "fp32",
+           "attrs": {},
+           "compute_dtype": "fp32",
+           "op_id": "compiled.scalar",
+           "operands": [
+            {
+             "access": "identity",
+             "index_map": {},
+             "name": "logical_inputs",
+             "shape": [
+              1
+             ],
+             "storage_dtype": "fp32"
+            }
+           ],
+           "operations": [
+            {
+             "attrs": {},
+             "count": 128.0,
+             "dtype": "fp32",
+             "engine": "cuda",
+             "issue_equivalent_flops_per_op": 1.0,
+             "op_class": "shuffle",
+             "semantic_flops_per_op": 0.0
+            },
+            {
+             "attrs": {},
+             "count": 128.0,
+             "dtype": "fp32",
+             "engine": "cuda",
+             "issue_equivalent_flops_per_op": 1.0,
+             "op_class": "max",
+             "semantic_flops_per_op": 1.0
+            }
+           ],
+           "result": {
+            "name": "logical_results",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           },
+           "type": "ElementwiseOpSpec"
+          },
+          "timing": null,
+          "type": "Compute",
+          "writes": []
+         },
+         "boundary_anchor_op": null,
+         "epilogue": null,
+         "ii_mode": "inherit",
+         "loop_id": "r0023_l77",
+         "prologue": null,
+         "trip_count": 5,
+         "type": "Loop"
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 16.0,
+         "destination": "smem",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "destination_ports": [
+           "warp_max"
+          ],
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 79
+         },
+         "op_id": "r0025_l79_register_to_smem",
+         "reads": [],
+         "source": "register",
+         "timing": null,
+         "type": "Store",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "latency_extra_s": null,
+         "metadata": {},
+         "op_id": "r0025_l79_barrier_0",
+         "participants": [],
+         "reads": [],
+         "sync_kind": "barrier",
+         "timing": null,
+         "type": "Sync",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 2048.0,
+         "destination": "register",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 82,
+          "source_ports": [
+           "warp_max"
+          ]
+         },
+         "op_id": "r0026_l82_smem_to_register",
+         "reads": [],
+         "source": "smem",
+         "timing": null,
+         "type": "Load",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "effective_fraction": 1.0,
+         "engine": null,
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 82
+         },
+         "op_id": "r0026_l82_scalar",
+         "reads": [],
+         "spec": {
+          "accumulation_dtype": "fp32",
+          "attrs": {},
+          "compute_dtype": "fp32",
+          "op_id": "compiled.scalar",
+          "operands": [
+           {
+            "access": "identity",
+            "index_map": {},
+            "name": "logical_inputs",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           }
+          ],
+          "operations": [
+           {
+            "attrs": {},
+            "count": 384.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "max",
+            "semantic_flops_per_op": 1.0
+           }
+          ],
+          "result": {
+           "name": "logical_results",
+           "shape": [
+            1
+           ],
+           "storage_dtype": "fp32"
+          },
+          "type": "ElementwiseOpSpec"
+         },
+         "timing": null,
+         "type": "Compute",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 4.0,
+         "destination": "global",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "destination_ports": [
+           "partial"
+          ],
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 82
+         },
+         "op_id": "r0026_l82_register_to_global",
+         "reads": [],
+         "source": "register",
+         "timing": null,
+         "type": "Store",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "latency_extra_s": null,
+         "metadata": {},
+         "op_id": "r0026_l82_barrier_0",
+         "participants": [],
+         "reads": [],
+         "sync_kind": "barrier",
+         "timing": null,
+         "type": "Sync",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "latency_extra_s": null,
+         "metadata": {},
+         "op_id": "r0026_l82_barrier_1",
+         "participants": [],
+         "reads": [],
+         "sync_kind": "barrier",
+         "timing": null,
+         "type": "Sync",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 188.0,
+         "destination": "register",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 90,
+          "source_ports": [
+           "partial"
+          ]
+         },
+         "op_id": "r0027_l90_global_to_register",
+         "reads": [],
+         "source": "global",
+         "timing": null,
+         "type": "Load",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "effective_fraction": 1.0,
+         "engine": null,
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 90
+         },
+         "op_id": "r0027_l90_scalar",
+         "reads": [],
+         "spec": {
+          "accumulation_dtype": "fp32",
+          "attrs": {},
+          "compute_dtype": "fp32",
+          "op_id": "compiled.scalar",
+          "operands": [
+           {
+            "access": "identity",
+            "index_map": {},
+            "name": "logical_inputs",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           }
+          ],
+          "operations": [
+           {
+            "attrs": {},
+            "count": 47.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "max",
+            "semantic_flops_per_op": 1.0
+           }
+          ],
+          "result": {
+           "name": "logical_results",
+           "shape": [
+            1
+           ],
+           "storage_dtype": "fp32"
+          },
+          "type": "ElementwiseOpSpec"
+         },
+         "timing": null,
+         "type": "Compute",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "latency_extra_s": null,
+         "metadata": {},
+         "op_id": "r0027_l90_barrier_0",
+         "participants": [],
+         "reads": [],
+         "sync_kind": "barrier",
+         "timing": null,
+         "type": "Sync",
+         "writes": []
+        },
+        {
+         "body": {
+          "actor": "compute",
+          "effective_fraction": 1.0,
+          "engine": null,
+          "latency_extra_s": null,
+          "metadata": {
+           "policy": "c500.compiled-source-projection/1",
+           "source_line": 94
+          },
+          "op_id": "r0029_l94_scalar",
+          "reads": [],
+          "spec": {
+           "accumulation_dtype": "fp32",
+           "attrs": {},
+           "compute_dtype": "fp32",
+           "op_id": "compiled.scalar",
+           "operands": [
+            {
+             "access": "identity",
+             "index_map": {},
+             "name": "logical_inputs",
+             "shape": [
+              1
+             ],
+             "storage_dtype": "fp32"
+            }
+           ],
+           "operations": [
+            {
+             "attrs": {},
+             "count": 128.0,
+             "dtype": "fp32",
+             "engine": "cuda",
+             "issue_equivalent_flops_per_op": 1.0,
+             "op_class": "shuffle",
+             "semantic_flops_per_op": 0.0
+            },
+            {
+             "attrs": {},
+             "count": 128.0,
+             "dtype": "fp32",
+             "engine": "cuda",
+             "issue_equivalent_flops_per_op": 1.0,
+             "op_class": "max",
+             "semantic_flops_per_op": 1.0
+            }
+           ],
+           "result": {
+            "name": "logical_results",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           },
+           "type": "ElementwiseOpSpec"
+          },
+          "timing": null,
+          "type": "Compute",
+          "writes": []
+         },
+         "boundary_anchor_op": null,
+         "epilogue": null,
+         "ii_mode": "inherit",
+         "loop_id": "r0028_l93",
+         "prologue": null,
+         "trip_count": 5,
+         "type": "Loop"
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 16.0,
+         "destination": "smem",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "destination_ports": [
+           "warp_max"
+          ],
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 95
+         },
+         "op_id": "r0030_l95_register_to_smem",
+         "reads": [],
+         "source": "register",
+         "timing": null,
+         "type": "Store",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "latency_extra_s": null,
+         "metadata": {},
+         "op_id": "r0030_l95_barrier_0",
+         "participants": [],
+         "reads": [],
+         "sync_kind": "barrier",
+         "timing": null,
+         "type": "Sync",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 2048.0,
+         "destination": "register",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 98,
+          "source_ports": [
+           "warp_max"
+          ]
+         },
+         "op_id": "r0031_l98_smem_to_register",
+         "reads": [],
+         "source": "smem",
+         "timing": null,
+         "type": "Load",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "effective_fraction": 1.0,
+         "engine": null,
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 98
+         },
+         "op_id": "r0031_l98_scalar",
+         "reads": [],
+         "spec": {
+          "accumulation_dtype": "fp32",
+          "attrs": {},
+          "compute_dtype": "fp32",
+          "op_id": "compiled.scalar",
+          "operands": [
+           {
+            "access": "identity",
+            "index_map": {},
+            "name": "logical_inputs",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           }
+          ],
+          "operations": [
+           {
+            "attrs": {},
+            "count": 384.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "max",
+            "semantic_flops_per_op": 1.0
+           },
+           {
+            "attrs": {},
+            "count": 256.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "div",
+            "semantic_flops_per_op": 1.0
+           }
+          ],
+          "result": {
+           "name": "logical_results",
+           "shape": [
+            1
+           ],
+           "storage_dtype": "fp32"
+          },
+          "type": "ElementwiseOpSpec"
+         },
+         "timing": null,
+         "type": "Compute",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 2048.0,
+         "destination": "register",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 140,
+          "source_ports": [
+           "tile"
+          ]
+         },
+         "op_id": "r0032_l140_smem_to_register",
+         "reads": [],
+         "source": "smem",
+         "timing": null,
+         "type": "Load",
+         "writes": []
+        },
+        {
+         "actor": "compute",
+         "effective_fraction": 1.0,
+         "engine": null,
+         "latency_extra_s": null,
+         "metadata": {
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 140
+         },
+         "op_id": "r0032_l140_scalar",
+         "reads": [],
+         "spec": {
+          "accumulation_dtype": "fp32",
+          "attrs": {},
+          "compute_dtype": "fp32",
+          "op_id": "compiled.scalar",
+          "operands": [
+           {
+            "access": "identity",
+            "index_map": {},
+            "name": "logical_inputs",
+            "shape": [
+             1
+            ],
+            "storage_dtype": "fp32"
+           }
+          ],
+          "operations": [
+           {
+            "attrs": {},
+            "count": 1856.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "convert",
+            "semantic_flops_per_op": 0.0
+           },
+           {
+            "attrs": {},
+            "count": 1856.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "mul",
+            "semantic_flops_per_op": 1.0
+           },
+           {
+            "attrs": {},
+            "count": 1856.0,
+            "dtype": "fp32",
+            "engine": "cuda",
+            "issue_equivalent_flops_per_op": 1.0,
+            "op_class": "round",
+            "semantic_flops_per_op": 0.0
+           }
+          ],
+          "result": {
+           "name": "logical_results",
+           "shape": [
+            1
+           ],
+           "storage_dtype": "fp32"
+          },
+          "type": "ElementwiseOpSpec"
+         },
+         "timing": null,
+         "type": "Compute",
+         "writes": []
+        },
+        {
+         "access": null,
+         "actor": "compute",
+         "bytes": 1856.0,
+         "destination": "global",
+         "engine": "ldst",
+         "latency_extra_s": null,
+         "metadata": {
+          "destination_ports": [
+           "q"
+          ],
+          "policy": "c500.compiled-source-projection/1",
+          "source_line": 140
+         },
+         "op_id": "r0032_l140_register_to_global",
+         "reads": [],
+         "source": "register",
+         "timing": null,
+         "type": "Store",
+         "writes": []
+        }
+       ],
+       "name": null,
+       "type": "Sequence"
+      },
+      "boundary_anchor_op": null,
+      "epilogue": null,
+      "ii_mode": "inherit",
+      "loop_id": "path_2",
+      "prologue": null,
+      "trip_count": {
+       "kind": "from_work_group"
+      },
+      "type": "Loop"
+     }
+    ],
+    "name": null,
+    "type": "Sequence"
+   },
+   "buffers": [
+    {
+     "dtype": "uint8",
+     "execution_scope": "cta",
+     "name": "native_shared",
+     "shape": [
+      2064
+     ],
+     "slots": 1,
+     "storage": "smem"
+    }
+   ],
+   "cluster": [
+    1,
+    1,
+    1
+   ],
+   "dispatch_order": "linear_block_id",
+   "grid": [
+    47,
+    1,
+    1
+   ],
+   "metadata": {
+    "block_xyz": [
+     128,
+     1,
+     1
+    ],
+    "policy": "c500.compiled-source-projection/1",
+    "source": "_int8_quant_per_tensor_main_kernel"
+   },
+   "name": "launch_00",
+   "requires_arch": [],
+   "residency": 1,
+   "scheduler": "static_dispatch",
+   "storage_groups": [],
+   "threads": 128,
+   "work_axes": [
+    {
+     "extent": 1,
+     "name": "z"
+    },
+    {
+     "extent": 1,
+     "name": "y"
+    },
+    {
+     "extent": 47,
+     "name": "x"
+    }
+   ],
+   "work_units": {
+    "groups": [
+     {
+      "effective_fractions": [],
+      "group_id": "group_0",
+      "loop_trip_counts": [
+       [
+        "path_0",
+        1
+       ],
+       [
+        "path_1",
+        0
+       ],
+       [
+        "path_2",
+        0
+       ]
+      ],
+      "region_variant": null
+     },
+     {
+      "effective_fractions": [],
+      "group_id": "group_1",
+      "loop_trip_counts": [
+       [
+        "path_0",
+        0
+       ],
+       [
+        "path_1",
+        1
+       ],
+       [
+        "path_2",
+        0
+       ]
+      ],
+      "region_variant": null
+     },
+     {
+      "effective_fractions": [],
+      "group_id": "group_2",
+      "loop_trip_counts": [
+       [
+        "path_0",
+        0
+       ],
+       [
+        "path_1",
+        0
+       ],
+       [
+        "path_2",
+        1
+       ]
+      ],
+      "region_variant": null
+     }
+    ],
+    "order": [
+     {
+      "count": 1,
+      "group_id": "group_0"
+     },
+     {
+      "count": 45,
+      "group_id": "group_1"
+     },
+     {
+      "count": 1,
+      "group_id": "group_2"
+     }
+    ]
+   }
+  }
+ ],
+ "metadata": {},
+ "name": "case_172",
+ "schema": "tilesight.program/1"
+}

@@ -1,0 +1,1965 @@
+{
+  "budget": "logical bytes divided by pooled P50 of two confirmation batches, independent fresh processes",
+  "cold": "64 MiB evict before each sample; one pass; nominal DDR sizes aligned down to a full 32-way CTA tile",
+  "confirmation_batches": 2,
+  "confirmation_samples": 100,
+  "confirmation_warmups": 500,
+  "device_uuid": "5a564945-9f1f-956d-beca-53271999d71f",
+  "group_order": [
+    "ap04_t128",
+    "ap04_t256",
+    "ap08_t128",
+    "ap15_t128",
+    "ap16_t256",
+    "ap28_t128",
+    "ap32_t256",
+    "ap36_t256",
+    "ap49_t128",
+    "ap49_t256",
+    "ap56_t128",
+    "ap60_t128",
+    "ap64_t128",
+    "ap64_t256",
+    "ap98_t256"
+  ],
+  "groups": {
+    "ap04_t128": {
+      "case_count": 4,
+      "ctas": 4,
+      "points": [
+        {
+          "bytes": 1744830464,
+          "ctas": 4,
+          "id": "ddr_1664MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 4,
+          "id": "ddr_1664MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 4,
+          "id": "ddr_1664MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 4,
+          "id": "ddr_1664MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 32
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 4,
+          "id": "ddr_3328MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 4,
+          "id": "ddr_3328MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 4,
+          "id": "ddr_3328MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 4,
+          "id": "ddr_3328MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 32
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 4,
+          "id": "hot_4MiB_u4",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 4,
+          "id": "hot_4MiB_u8",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 4,
+          "id": "hot_4MiB_u16",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 4,
+          "id": "hot_4MiB_u32",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 32
+        }
+      ],
+      "skipped": [],
+      "threads": 128
+    },
+    "ap04_t256": {
+      "case_count": 6,
+      "ctas": 4,
+      "points": [
+        {
+          "bytes": 1744830464,
+          "ctas": 4,
+          "id": "ddr_1664MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 4,
+          "id": "ddr_1664MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 8
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 4,
+          "id": "ddr_1664MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 16
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 4,
+          "id": "ddr_1664MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 32
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 4,
+          "id": "ddr_3328MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 4,
+          "id": "ddr_3328MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 8
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 4,
+          "id": "ddr_3328MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 16
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 4,
+          "id": "ddr_3328MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 32
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 4,
+          "id": "hot_4MiB_u4",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 4,
+          "id": "hot_4MiB_u8",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 8
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 4,
+          "id": "hot_4MiB_u16",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 16
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 4,
+          "id": "hot_4MiB_u32",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 32
+        }
+      ],
+      "skipped": [],
+      "threads": 256
+    },
+    "ap08_t128": {
+      "case_count": 3,
+      "ctas": 8,
+      "points": [
+        {
+          "bytes": 1744830464,
+          "ctas": 8,
+          "id": "ddr_1664MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 8,
+          "id": "ddr_1664MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 8,
+          "id": "ddr_1664MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 8,
+          "id": "ddr_1664MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 32
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 8,
+          "id": "ddr_3328MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 8,
+          "id": "ddr_3328MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 8,
+          "id": "ddr_3328MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 8,
+          "id": "ddr_3328MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 32
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 8,
+          "id": "hot_4MiB_u4",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 8,
+          "id": "hot_4MiB_u8",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 8,
+          "id": "hot_4MiB_u16",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 8,
+          "id": "hot_4MiB_u32",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 32
+        }
+      ],
+      "skipped": [],
+      "threads": 128
+    },
+    "ap15_t128": {
+      "case_count": 2,
+      "ctas": 15,
+      "points": [
+        {
+          "bytes": 1743912960,
+          "ctas": 15,
+          "id": "ddr_1664MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 1743912960,
+          "ctas": 15,
+          "id": "ddr_1664MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 1743912960,
+          "ctas": 15,
+          "id": "ddr_1664MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 1743912960,
+          "ctas": 15,
+          "id": "ddr_1664MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 32
+        },
+        {
+          "bytes": 3488808960,
+          "ctas": 15,
+          "id": "ddr_3328MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 3488808960,
+          "ctas": 15,
+          "id": "ddr_3328MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 3488808960,
+          "ctas": 15,
+          "id": "ddr_3328MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 3488808960,
+          "ctas": 15,
+          "id": "ddr_3328MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 32
+        },
+        {
+          "bytes": 4177920,
+          "ctas": 15,
+          "id": "hot_4MiB_u4",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 4177920,
+          "ctas": 15,
+          "id": "hot_4MiB_u8",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 4177920,
+          "ctas": 15,
+          "id": "hot_4MiB_u16",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 4177920,
+          "ctas": 15,
+          "id": "hot_4MiB_u32",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 32
+        }
+      ],
+      "skipped": [],
+      "threads": 128
+    },
+    "ap16_t256": {
+      "case_count": 4,
+      "ctas": 16,
+      "points": [
+        {
+          "bytes": 1744830464,
+          "ctas": 16,
+          "id": "ddr_1664MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 16,
+          "id": "ddr_1664MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 8
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 16,
+          "id": "ddr_1664MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 16
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 16,
+          "id": "ddr_1664MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 32
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 16,
+          "id": "ddr_3328MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 16,
+          "id": "ddr_3328MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 8
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 16,
+          "id": "ddr_3328MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 16
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 16,
+          "id": "ddr_3328MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 32
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 16,
+          "id": "hot_4MiB_u4",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 16,
+          "id": "hot_4MiB_u8",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 8
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 16,
+          "id": "hot_4MiB_u16",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 16
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 16,
+          "id": "hot_4MiB_u32",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 32
+        }
+      ],
+      "skipped": [],
+      "threads": 256
+    },
+    "ap28_t128": {
+      "case_count": 4,
+      "ctas": 28,
+      "points": [
+        {
+          "bytes": 1743257600,
+          "ctas": 28,
+          "id": "ddr_1664MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 1743257600,
+          "ctas": 28,
+          "id": "ddr_1664MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 1743257600,
+          "ctas": 28,
+          "id": "ddr_1664MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 1743257600,
+          "ctas": 28,
+          "id": "ddr_1664MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 32
+        },
+        {
+          "bytes": 3488350208,
+          "ctas": 28,
+          "id": "ddr_3328MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 3488350208,
+          "ctas": 28,
+          "id": "ddr_3328MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 3488350208,
+          "ctas": 28,
+          "id": "ddr_3328MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 3488350208,
+          "ctas": 28,
+          "id": "ddr_3328MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 32
+        },
+        {
+          "bytes": 4186112,
+          "ctas": 28,
+          "id": "hot_4MiB_u4",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 4186112,
+          "ctas": 28,
+          "id": "hot_4MiB_u8",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 4186112,
+          "ctas": 28,
+          "id": "hot_4MiB_u16",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 4186112,
+          "ctas": 28,
+          "id": "hot_4MiB_u32",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 32
+        }
+      ],
+      "skipped": [],
+      "threads": 128
+    },
+    "ap32_t256": {
+      "case_count": 10,
+      "ctas": 32,
+      "points": [
+        {
+          "bytes": 1744830464,
+          "ctas": 32,
+          "id": "ddr_1664MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 32,
+          "id": "ddr_1664MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 8
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 32,
+          "id": "ddr_1664MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 16
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 32,
+          "id": "ddr_1664MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 32
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 32,
+          "id": "ddr_3328MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 32,
+          "id": "ddr_3328MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 8
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 32,
+          "id": "ddr_3328MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 16
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 32,
+          "id": "ddr_3328MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 32
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 32,
+          "id": "hot_4MiB_u4",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 32,
+          "id": "hot_4MiB_u8",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 8
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 32,
+          "id": "hot_4MiB_u16",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 16
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 32,
+          "id": "hot_4MiB_u32",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 32
+        }
+      ],
+      "skipped": [],
+      "threads": 256
+    },
+    "ap36_t256": {
+      "case_count": 2,
+      "ctas": 36,
+      "points": [
+        {
+          "bytes": 1741160448,
+          "ctas": 36,
+          "id": "ddr_1664MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 1741160448,
+          "ctas": 36,
+          "id": "ddr_1664MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 8
+        },
+        {
+          "bytes": 1741160448,
+          "ctas": 36,
+          "id": "ddr_1664MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 16
+        },
+        {
+          "bytes": 1741160448,
+          "ctas": 36,
+          "id": "ddr_1664MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 32
+        },
+        {
+          "bytes": 3487039488,
+          "ctas": 36,
+          "id": "ddr_3328MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 3487039488,
+          "ctas": 36,
+          "id": "ddr_3328MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 8
+        },
+        {
+          "bytes": 3487039488,
+          "ctas": 36,
+          "id": "ddr_3328MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 16
+        },
+        {
+          "bytes": 3487039488,
+          "ctas": 36,
+          "id": "ddr_3328MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 32
+        },
+        {
+          "bytes": 4128768,
+          "ctas": 36,
+          "id": "hot_4MiB_u4",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 4128768,
+          "ctas": 36,
+          "id": "hot_4MiB_u8",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 8
+        },
+        {
+          "bytes": 4128768,
+          "ctas": 36,
+          "id": "hot_4MiB_u16",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 16
+        }
+      ],
+      "skipped": [
+        {
+          "bytes": 4128768,
+          "ctas": 36,
+          "id": "hot_4MiB_u32",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "reason": "workset has fewer independent offsets per thread than requested unroll",
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 32
+        }
+      ],
+      "threads": 256
+    },
+    "ap49_t128": {
+      "case_count": 2,
+      "ctas": 49,
+      "points": [
+        {
+          "bytes": 1743716352,
+          "ctas": 49,
+          "id": "ddr_1664MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 1743716352,
+          "ctas": 49,
+          "id": "ddr_1664MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 1743716352,
+          "ctas": 49,
+          "id": "ddr_1664MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 1743716352,
+          "ctas": 49,
+          "id": "ddr_1664MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 32
+        },
+        {
+          "bytes": 3487432704,
+          "ctas": 49,
+          "id": "ddr_3328MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 3487432704,
+          "ctas": 49,
+          "id": "ddr_3328MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 3487432704,
+          "ctas": 49,
+          "id": "ddr_3328MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 3487432704,
+          "ctas": 49,
+          "id": "ddr_3328MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 32
+        },
+        {
+          "bytes": 4114432,
+          "ctas": 49,
+          "id": "hot_4MiB_u4",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 4114432,
+          "ctas": 49,
+          "id": "hot_4MiB_u8",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 4114432,
+          "ctas": 49,
+          "id": "hot_4MiB_u16",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 4114432,
+          "ctas": 49,
+          "id": "hot_4MiB_u32",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 32
+        }
+      ],
+      "skipped": [],
+      "threads": 128
+    },
+    "ap49_t256": {
+      "case_count": 2,
+      "ctas": 49,
+      "points": [
+        {
+          "bytes": 1740505088,
+          "ctas": 49,
+          "id": "ddr_1664MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 1740505088,
+          "ctas": 49,
+          "id": "ddr_1664MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 8
+        },
+        {
+          "bytes": 1740505088,
+          "ctas": 49,
+          "id": "ddr_1664MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 16
+        },
+        {
+          "bytes": 1740505088,
+          "ctas": 49,
+          "id": "ddr_1664MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 32
+        },
+        {
+          "bytes": 3487432704,
+          "ctas": 49,
+          "id": "ddr_3328MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 3487432704,
+          "ctas": 49,
+          "id": "ddr_3328MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 8
+        },
+        {
+          "bytes": 3487432704,
+          "ctas": 49,
+          "id": "ddr_3328MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 16
+        },
+        {
+          "bytes": 3487432704,
+          "ctas": 49,
+          "id": "ddr_3328MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 32
+        },
+        {
+          "bytes": 4014080,
+          "ctas": 49,
+          "id": "hot_4MiB_u4",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 4014080,
+          "ctas": 49,
+          "id": "hot_4MiB_u8",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 8
+        },
+        {
+          "bytes": 4014080,
+          "ctas": 49,
+          "id": "hot_4MiB_u16",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 16
+        }
+      ],
+      "skipped": [
+        {
+          "bytes": 4014080,
+          "ctas": 49,
+          "id": "hot_4MiB_u32",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "reason": "workset has fewer independent offsets per thread than requested unroll",
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 32
+        }
+      ],
+      "threads": 256
+    },
+    "ap56_t128": {
+      "case_count": 6,
+      "ctas": 56,
+      "points": [
+        {
+          "bytes": 1743257600,
+          "ctas": 56,
+          "id": "ddr_1664MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 1743257600,
+          "ctas": 56,
+          "id": "ddr_1664MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 1743257600,
+          "ctas": 56,
+          "id": "ddr_1664MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 1743257600,
+          "ctas": 56,
+          "id": "ddr_1664MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 32
+        },
+        {
+          "bytes": 3486515200,
+          "ctas": 56,
+          "id": "ddr_3328MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 3486515200,
+          "ctas": 56,
+          "id": "ddr_3328MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 3486515200,
+          "ctas": 56,
+          "id": "ddr_3328MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 3486515200,
+          "ctas": 56,
+          "id": "ddr_3328MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 32
+        },
+        {
+          "bytes": 4128768,
+          "ctas": 56,
+          "id": "hot_4MiB_u4",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 4128768,
+          "ctas": 56,
+          "id": "hot_4MiB_u8",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 4128768,
+          "ctas": 56,
+          "id": "hot_4MiB_u16",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 4128768,
+          "ctas": 56,
+          "id": "hot_4MiB_u32",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 32
+        }
+      ],
+      "skipped": [],
+      "threads": 128
+    },
+    "ap60_t128": {
+      "case_count": 2,
+      "ctas": 60,
+      "points": [
+        {
+          "bytes": 1741946880,
+          "ctas": 60,
+          "id": "ddr_1664MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 1741946880,
+          "ctas": 60,
+          "id": "ddr_1664MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 1741946880,
+          "ctas": 60,
+          "id": "ddr_1664MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 1741946880,
+          "ctas": 60,
+          "id": "ddr_1664MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 32
+        },
+        {
+          "bytes": 3487825920,
+          "ctas": 60,
+          "id": "ddr_3328MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 3487825920,
+          "ctas": 60,
+          "id": "ddr_3328MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 3487825920,
+          "ctas": 60,
+          "id": "ddr_3328MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 3487825920,
+          "ctas": 60,
+          "id": "ddr_3328MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 32
+        },
+        {
+          "bytes": 4177920,
+          "ctas": 60,
+          "id": "hot_4MiB_u4",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 4177920,
+          "ctas": 60,
+          "id": "hot_4MiB_u8",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 4177920,
+          "ctas": 60,
+          "id": "hot_4MiB_u16",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 4177920,
+          "ctas": 60,
+          "id": "hot_4MiB_u32",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 32
+        }
+      ],
+      "skipped": [],
+      "threads": 128
+    },
+    "ap64_t128": {
+      "case_count": 13,
+      "ctas": 64,
+      "points": [
+        {
+          "bytes": 1744830464,
+          "ctas": 64,
+          "id": "ddr_1664MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 64,
+          "id": "ddr_1664MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 64,
+          "id": "ddr_1664MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 64,
+          "id": "ddr_1664MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 32
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 64,
+          "id": "ddr_3328MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 64,
+          "id": "ddr_3328MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 64,
+          "id": "ddr_3328MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 64,
+          "id": "ddr_3328MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 128,
+          "unroll": 32
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 64,
+          "id": "hot_4MiB_u4",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 4
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 64,
+          "id": "hot_4MiB_u8",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 8
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 64,
+          "id": "hot_4MiB_u16",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 16
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 64,
+          "id": "hot_4MiB_u32",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 128,
+          "unroll": 32
+        }
+      ],
+      "skipped": [],
+      "threads": 128
+    },
+    "ap64_t256": {
+      "case_count": 20,
+      "ctas": 64,
+      "points": [
+        {
+          "bytes": 1744830464,
+          "ctas": 64,
+          "id": "ddr_1664MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 64,
+          "id": "ddr_1664MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 8
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 64,
+          "id": "ddr_1664MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 16
+        },
+        {
+          "bytes": 1744830464,
+          "ctas": 64,
+          "id": "ddr_1664MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 32
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 64,
+          "id": "ddr_3328MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 64,
+          "id": "ddr_3328MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 8
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 64,
+          "id": "ddr_3328MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 16
+        },
+        {
+          "bytes": 3489660928,
+          "ctas": 64,
+          "id": "ddr_3328MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 32
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 64,
+          "id": "hot_4MiB_u4",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 64,
+          "id": "hot_4MiB_u8",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 8
+        },
+        {
+          "bytes": 4194304,
+          "ctas": 64,
+          "id": "hot_4MiB_u16",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 16
+        }
+      ],
+      "skipped": [
+        {
+          "bytes": 4194304,
+          "ctas": 64,
+          "id": "hot_4MiB_u32",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "reason": "workset has fewer independent offsets per thread than requested unroll",
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 32
+        }
+      ],
+      "threads": 256
+    },
+    "ap98_t256": {
+      "case_count": 2,
+      "ctas": 98,
+      "points": [
+        {
+          "bytes": 1734082560,
+          "ctas": 98,
+          "id": "ddr_1664MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 1734082560,
+          "ctas": 98,
+          "id": "ddr_1664MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 8
+        },
+        {
+          "bytes": 1734082560,
+          "ctas": 98,
+          "id": "ddr_1664MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 16
+        },
+        {
+          "bytes": 1734082560,
+          "ctas": 98,
+          "id": "ddr_1664MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 1744830464,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 32
+        },
+        {
+          "bytes": 3481010176,
+          "ctas": 98,
+          "id": "ddr_3328MiB_u4",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 3481010176,
+          "ctas": 98,
+          "id": "ddr_3328MiB_u8",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 8
+        },
+        {
+          "bytes": 3481010176,
+          "ctas": 98,
+          "id": "ddr_3328MiB_u16",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 16
+        },
+        {
+          "bytes": 3481010176,
+          "ctas": 98,
+          "id": "ddr_3328MiB_u32",
+          "kind": "ddr",
+          "nominal_bytes": 3489660928,
+          "repeats": 1,
+          "threads": 256,
+          "unroll": 32
+        },
+        {
+          "bytes": 4014080,
+          "ctas": 98,
+          "id": "hot_4MiB_u4",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 4
+        },
+        {
+          "bytes": 4014080,
+          "ctas": 98,
+          "id": "hot_4MiB_u8",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 8
+        }
+      ],
+      "skipped": [
+        {
+          "bytes": 4014080,
+          "ctas": 98,
+          "id": "hot_4MiB_u16",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "reason": "workset has fewer independent offsets per thread than requested unroll",
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 16
+        },
+        {
+          "bytes": 4014080,
+          "ctas": 98,
+          "id": "hot_4MiB_u32",
+          "kind": "hot",
+          "nominal_bytes": 4194304,
+          "reason": "workset has fewer independent offsets per thread than requested unroll",
+          "repeats": 512,
+          "threads": 256,
+          "unroll": 32
+        }
+      ],
+      "threads": 256
+    }
+  },
+  "hot": "largest thread-group aligned workset <= 4 MiB; then prewarm and repeat 512 passes; L1 bypass unverified",
+  "placement": "same compiled target, exact grid/block, address shape and resources; more repeats and diagnostic-only CTA counters; three+ stable AP-ID readings",
+  "read_shape": "contiguous aligned 16 B per thread; exclusive CTA slice; full checksum of every output lane",
+  "recovery": "after process exit, three consecutive snapshots with idle process/utilization/frequency, no active thermal/power limit, VRAM within 64 MiB of baseline, hotspot within 3 C accounting for inlet drift",
+  "scan_samples": 25,
+  "scan_warmups": 32,
+  "selection": "descending scan GB/s, zero local bytes, matching AP/overlap evidence, retain first certified point for each kind",
+  "source_data": "launch geometry and frozen architecture budgets; target operator latencies excluded from peak selection",
+  "units": "GB/s = logical bytes / MCPTI integer elapsed ns"
+}

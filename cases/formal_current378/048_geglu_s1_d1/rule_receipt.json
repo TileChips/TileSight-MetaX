@@ -1,0 +1,1057 @@
+{
+  "coverage_policy": [
+    "all complete spatial residues plus proved translations; no fixed-coordinate bypass",
+    "actual C and LLVM values checked independently against TIR before Program",
+    "private logical native views are not physical register allocation",
+    "source math and native cost not charged twice",
+    "no loops/shared/unknown helper or target latency inputs"
+  ],
+  "family": {
+    "candidates": [
+      "m2.direct_public_map@1"
+    ],
+    "reasons": [
+      "m2.direct_public_map@1: target/version/signature/type/participation and structural features matched; implemented"
+    ],
+    "schema": "ts-c500.rule-registry/1.0",
+    "status": "matched"
+  },
+  "family_rules": [
+    {
+      "count_formula": "source lane and thread domains once; native primitive site/lane count normalized; held input loaded once",
+      "count_unit": "existing fixed M2 scalar/SFU native instruction proxy",
+      "evidence": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "PrimFunc",
+          "origin": "static_parse",
+          "sha256": "fbb70cf581ecb6de76e1e6002ab9df522ac2a582f79cad415f02111a17aae615"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "kernel main_kernel",
+          "origin": "static_parse",
+          "sha256": "3510d981f69514837aa1b3077c5486dbabe30a3cbbf6d7ec70722c4173d82040"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "define @main_kernel",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "id": "m2.direct_public_map",
+      "implementation_status": "implemented",
+      "input_types": [
+        "fp16"
+      ],
+      "kind": "family",
+      "macro_group": null,
+      "mathematical_semantics": "source typed scalar expression, explicit held broadcasts or multiple views of one public root",
+      "memory_semantics": "complete output bijection, independent quasi-affine source/C/native public byte proof, explicit unique native issued input traffic",
+      "output_types": [
+        "fp16"
+      ],
+      "representation": null,
+      "support": {
+        "compiler_versions": [
+          "LLVM19.1.3/TileLang0.1.13+maca.gitee99db66"
+        ],
+        "dtypes": [
+          "fp16"
+        ],
+        "forbidden_features": [],
+        "participation": [
+          "cta"
+        ],
+        "required_features": [
+          "one_compiled_core",
+          "direct_public_map",
+          "one_scalar_store",
+          "thread_lane_bijection",
+          "exact_public_address_domain",
+          "unique_native_work",
+          "actual_launch"
+        ],
+        "signatures": [
+          "direct-public:1inputs:2views"
+        ],
+        "target": "mxc-metax-macahca"
+      },
+      "synchronization_semantics": "no source synchronization or serial domains; acyclic native paths only",
+      "version": "1"
+    }
+  ],
+  "intrinsic_rules": [
+    {
+      "count_formula": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "count_unit": "native instruction equivalents, no target fitting",
+      "evidence": [
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "213",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "215",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "id": "m2.direct.llvm.convert.from.fp16.f32",
+      "implementation_status": "implemented",
+      "input_types": [
+        "i16"
+      ],
+      "kind": "intrinsic",
+      "macro_group": "llvm.convert.from.fp16.f32",
+      "mathematical_semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "memory_semantics": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "output_types": [
+        "float"
+      ],
+      "representation": "expanded",
+      "support": {
+        "compiler_versions": [
+          "LLVM19.1.3/TileLang0.1.13+maca.gitee99db66"
+        ],
+        "dtypes": [
+          "fp16"
+        ],
+        "forbidden_features": [],
+        "participation": [
+          "cta"
+        ],
+        "required_features": [
+          "typed_signature",
+          "closed_direct_map"
+        ],
+        "signatures": [
+          "llvm.convert.from.fp16.f32"
+        ],
+        "target": "mxc-metax-macahca"
+      },
+      "synchronization_semantics": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "version": "1"
+    },
+    {
+      "count_formula": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "count_unit": "native instruction equivalents, no target fitting",
+      "evidence": [
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "218",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "219",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "270",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "271",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "id": "m2.direct.llvm.maxnum.f32",
+      "implementation_status": "implemented",
+      "input_types": [
+        "float",
+        "float"
+      ],
+      "kind": "intrinsic",
+      "macro_group": "llvm.maxnum.f32",
+      "mathematical_semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "memory_semantics": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "output_types": [
+        "float"
+      ],
+      "representation": "expanded",
+      "support": {
+        "compiler_versions": [
+          "LLVM19.1.3/TileLang0.1.13+maca.gitee99db66"
+        ],
+        "dtypes": [
+          "fp16"
+        ],
+        "forbidden_features": [],
+        "participation": [
+          "cta"
+        ],
+        "required_features": [
+          "typed_signature",
+          "closed_direct_map"
+        ],
+        "signatures": [
+          "llvm.maxnum.f32"
+        ],
+        "target": "mxc-metax-macahca"
+      },
+      "synchronization_semantics": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "version": "1"
+    },
+    {
+      "count_formula": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "count_unit": "native instruction equivalents, no target fitting",
+      "evidence": [
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "220",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "221",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "272",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "273",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "id": "m2.direct.llvm.minnum.f32",
+      "implementation_status": "implemented",
+      "input_types": [
+        "float",
+        "float"
+      ],
+      "kind": "intrinsic",
+      "macro_group": "llvm.minnum.f32",
+      "mathematical_semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "memory_semantics": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "output_types": [
+        "float"
+      ],
+      "representation": "expanded",
+      "support": {
+        "compiler_versions": [
+          "LLVM19.1.3/TileLang0.1.13+maca.gitee99db66"
+        ],
+        "dtypes": [
+          "fp16"
+        ],
+        "forbidden_features": [],
+        "participation": [
+          "cta"
+        ],
+        "required_features": [
+          "typed_signature",
+          "closed_direct_map"
+        ],
+        "signatures": [
+          "llvm.minnum.f32"
+        ],
+        "target": "mxc-metax-macahca"
+      },
+      "synchronization_semantics": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "version": "1"
+    },
+    {
+      "count_formula": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "count_unit": "native instruction equivalents, no target fitting",
+      "evidence": [
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "184",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "id": "m2.direct.llvm.mxc.block.id.x",
+      "implementation_status": "implemented",
+      "input_types": [
+        "void"
+      ],
+      "kind": "intrinsic",
+      "macro_group": "llvm.mxc.block.id.x",
+      "mathematical_semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "memory_semantics": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "output_types": [
+        "i32"
+      ],
+      "representation": "expanded",
+      "support": {
+        "compiler_versions": [
+          "LLVM19.1.3/TileLang0.1.13+maca.gitee99db66"
+        ],
+        "dtypes": [
+          "fp16"
+        ],
+        "forbidden_features": [],
+        "participation": [
+          "cta"
+        ],
+        "required_features": [
+          "typed_signature",
+          "closed_direct_map"
+        ],
+        "signatures": [
+          "llvm.mxc.block.id.x"
+        ],
+        "target": "mxc-metax-macahca"
+      },
+      "synchronization_semantics": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "version": "1"
+    },
+    {
+      "count_formula": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "count_unit": "native instruction equivalents, no target fitting",
+      "evidence": [
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "182",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "id": "m2.direct.llvm.mxc.block.id.y",
+      "implementation_status": "implemented",
+      "input_types": [
+        "void"
+      ],
+      "kind": "intrinsic",
+      "macro_group": "llvm.mxc.block.id.y",
+      "mathematical_semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "memory_semantics": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "output_types": [
+        "i32"
+      ],
+      "representation": "expanded",
+      "support": {
+        "compiler_versions": [
+          "LLVM19.1.3/TileLang0.1.13+maca.gitee99db66"
+        ],
+        "dtypes": [
+          "fp16"
+        ],
+        "forbidden_features": [],
+        "participation": [
+          "cta"
+        ],
+        "required_features": [
+          "typed_signature",
+          "closed_direct_map"
+        ],
+        "signatures": [
+          "llvm.mxc.block.id.y"
+        ],
+        "target": "mxc-metax-macahca"
+      },
+      "synchronization_semantics": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "version": "1"
+    },
+    {
+      "count_formula": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "count_unit": "native instruction equivalents, no target fitting",
+      "evidence": [
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "196",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "199",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "id": "m2.direct.llvm.mxc.gethwreg",
+      "implementation_status": "implemented",
+      "input_types": [
+        "i32"
+      ],
+      "kind": "intrinsic",
+      "macro_group": "llvm.mxc.gethwreg",
+      "mathematical_semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "memory_semantics": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "output_types": [
+        "i32"
+      ],
+      "representation": "expanded",
+      "support": {
+        "compiler_versions": [
+          "LLVM19.1.3/TileLang0.1.13+maca.gitee99db66"
+        ],
+        "dtypes": [
+          "fp16"
+        ],
+        "forbidden_features": [],
+        "participation": [
+          "cta"
+        ],
+        "required_features": [
+          "typed_signature",
+          "closed_direct_map"
+        ],
+        "signatures": [
+          "llvm.mxc.gethwreg"
+        ],
+        "target": "mxc-metax-macahca"
+      },
+      "synchronization_semantics": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "version": "1"
+    },
+    {
+      "count_formula": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "count_unit": "native instruction equivalents, no target fitting",
+      "evidence": [
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "197",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "198",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "200",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "201",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "id": "m2.direct.llvm.mxc.sethwreg",
+      "implementation_status": "implemented",
+      "input_types": [
+        "i32",
+        "i32"
+      ],
+      "kind": "intrinsic",
+      "macro_group": "llvm.mxc.sethwreg",
+      "mathematical_semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "memory_semantics": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "output_types": [
+        "void"
+      ],
+      "representation": "expanded",
+      "support": {
+        "compiler_versions": [
+          "LLVM19.1.3/TileLang0.1.13+maca.gitee99db66"
+        ],
+        "dtypes": [
+          "fp16"
+        ],
+        "forbidden_features": [],
+        "participation": [
+          "cta"
+        ],
+        "required_features": [
+          "typed_signature",
+          "closed_direct_map"
+        ],
+        "signatures": [
+          "llvm.mxc.sethwreg"
+        ],
+        "target": "mxc-metax-macahca"
+      },
+      "synchronization_semantics": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "version": "1"
+    },
+    {
+      "count_formula": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "count_unit": "native instruction equivalents, no target fitting",
+      "evidence": [
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "186",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "id": "m2.direct.llvm.mxc.thread.id.x",
+      "implementation_status": "implemented",
+      "input_types": [
+        "void"
+      ],
+      "kind": "intrinsic",
+      "macro_group": "llvm.mxc.thread.id.x",
+      "mathematical_semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "memory_semantics": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "output_types": [
+        "i32"
+      ],
+      "representation": "expanded",
+      "support": {
+        "compiler_versions": [
+          "LLVM19.1.3/TileLang0.1.13+maca.gitee99db66"
+        ],
+        "dtypes": [
+          "fp16"
+        ],
+        "forbidden_features": [],
+        "participation": [
+          "cta"
+        ],
+        "required_features": [
+          "typed_signature",
+          "closed_direct_map"
+        ],
+        "signatures": [
+          "llvm.mxc.thread.id.x"
+        ],
+        "target": "mxc-metax-macahca"
+      },
+      "synchronization_semantics": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "version": "1"
+    },
+    {
+      "count_formula": "source description only; native unique work owns billing",
+      "count_unit": "no extra macro work",
+      "evidence": [
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "pure constructor __pack_half2",
+          "origin": "static_parse",
+          "sha256": "3510d981f69514837aa1b3077c5486dbabe30a3cbbf6d7ec70722c4173d82040"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "actual native word/value dataflow",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "id": "m2.direct.C.__pack_half2",
+      "implementation_status": "implemented",
+      "input_types": [
+        "fp16",
+        "fp16"
+      ],
+      "kind": "intrinsic",
+      "macro_group": "direct.C.__pack_half2",
+      "mathematical_semantics": "typed aggregate construction or low/high 16-bit packing per rule_references/direct_packing.json; exact source/native values independently audited",
+      "memory_semantics": "none",
+      "output_types": [
+        "i32"
+      ],
+      "representation": "expanded",
+      "support": {
+        "compiler_versions": [
+          "LLVM19.1.3/TileLang0.1.13+maca.gitee99db66"
+        ],
+        "dtypes": [
+          "fp16"
+        ],
+        "forbidden_features": [],
+        "participation": [
+          "cta"
+        ],
+        "required_features": [
+          "typed_arity",
+          "pure_bit_aggregate"
+        ],
+        "signatures": [
+          "__pack_half2"
+        ],
+        "target": "mxc-metax-macahca"
+      },
+      "synchronization_semantics": "none",
+      "version": "1"
+    },
+    {
+      "count_formula": "source description only; native unique work owns billing",
+      "count_unit": "no extra macro work",
+      "evidence": [
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "pure constructor make_uint1",
+          "origin": "static_parse",
+          "sha256": "3510d981f69514837aa1b3077c5486dbabe30a3cbbf6d7ec70722c4173d82040"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "actual native word/value dataflow",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "id": "m2.direct.C.make_uint1",
+      "implementation_status": "implemented",
+      "input_types": [
+        "i32"
+      ],
+      "kind": "intrinsic",
+      "macro_group": "direct.C.make_uint1",
+      "mathematical_semantics": "typed aggregate construction or low/high 16-bit packing per rule_references/direct_packing.json; exact source/native values independently audited",
+      "memory_semantics": "none",
+      "output_types": [
+        "<1 x i32>"
+      ],
+      "representation": "expanded",
+      "support": {
+        "compiler_versions": [
+          "LLVM19.1.3/TileLang0.1.13+maca.gitee99db66"
+        ],
+        "dtypes": [
+          "fp16"
+        ],
+        "forbidden_features": [],
+        "participation": [
+          "cta"
+        ],
+        "required_features": [
+          "typed_arity",
+          "pure_bit_aggregate"
+        ],
+        "signatures": [
+          "make_uint1"
+        ],
+        "target": "mxc-metax-macahca"
+      },
+      "synchronization_semantics": "none",
+      "version": "1"
+    }
+  ],
+  "intrinsics": [
+    {
+      "call_sites": [
+        "11",
+        "13"
+      ],
+      "count_basis": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "mathematical_semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "memory_sync_side_effects": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "parameters": [
+        "i16"
+      ],
+      "return_type": "float",
+      "sources": [
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "213",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "215",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "symbol": "llvm.convert.from.fp16.f32"
+    },
+    {
+      "call_sites": [
+        "14",
+        "15",
+        "18",
+        "19"
+      ],
+      "count_basis": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "mathematical_semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "memory_sync_side_effects": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "parameters": [
+        "float",
+        "float"
+      ],
+      "return_type": "float",
+      "sources": [
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "218",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "219",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "270",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "271",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "symbol": "llvm.maxnum.f32"
+    },
+    {
+      "call_sites": [
+        "16",
+        "17",
+        "20",
+        "21"
+      ],
+      "count_basis": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "mathematical_semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "memory_sync_side_effects": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "parameters": [
+        "float",
+        "float"
+      ],
+      "return_type": "float",
+      "sources": [
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "220",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "221",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "272",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "273",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "symbol": "llvm.minnum.f32"
+    },
+    {
+      "call_sites": [
+        "1"
+      ],
+      "count_basis": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "mathematical_semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "memory_sync_side_effects": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "parameters": [],
+      "return_type": "i32",
+      "sources": [
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "184",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "symbol": "llvm.mxc.block.id.x"
+    },
+    {
+      "call_sites": [
+        "0"
+      ],
+      "count_basis": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "mathematical_semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "memory_sync_side_effects": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "parameters": [],
+      "return_type": "i32",
+      "sources": [
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "182",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "symbol": "llvm.mxc.block.id.y"
+    },
+    {
+      "call_sites": [
+        "3",
+        "4"
+      ],
+      "count_basis": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "mathematical_semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "memory_sync_side_effects": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "parameters": [
+        "i32"
+      ],
+      "return_type": "i32",
+      "sources": [
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "196",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "199",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "symbol": "llvm.mxc.gethwreg"
+    },
+    {
+      "call_sites": [
+        "site_197",
+        "site_198",
+        "site_200",
+        "site_201"
+      ],
+      "count_basis": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "mathematical_semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "memory_sync_side_effects": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "parameters": [
+        "i32",
+        "i32"
+      ],
+      "return_type": "void",
+      "sources": [
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "197",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "198",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "200",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "201",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "symbol": "llvm.mxc.sethwreg"
+    },
+    {
+      "call_sites": [
+        "2"
+      ],
+      "count_basis": "nominal lane/scalar target instruction equivalent per participating thread; CSE/vector normalization explicit",
+      "coverage": "one value-demand owner, no duplicate source expression count",
+      "mathematical_semantics": "source-known scalar value/math or codec primitive; internal bit helper not advertised as standalone mathematical function",
+      "memory_sync_side_effects": "no global/SMEM side effects for value rules; CSR get/set ordered support; copy/lifetime/address excluded from value demand",
+      "parameters": [],
+      "return_type": "i32",
+      "sources": [
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "186",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "symbol": "llvm.mxc.thread.id.x"
+    },
+    {
+      "call_sites": [
+        "actual C AST calls"
+      ],
+      "count_basis": "native expansion/CSE counted only in the native primitive ledger",
+      "coverage": "C helper macro excluded from additional compute charge",
+      "mathematical_semantics": "typed aggregate construction or low/high 16-bit packing per rule_references/direct_packing.json; exact source/native values independently audited",
+      "memory_sync_side_effects": "pure register value/view, no memory/synchronization side effect",
+      "parameters": [
+        "fp16",
+        "fp16"
+      ],
+      "return_type": "i32",
+      "sources": [
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "pure constructor __pack_half2",
+          "origin": "static_parse",
+          "sha256": "3510d981f69514837aa1b3077c5486dbabe30a3cbbf6d7ec70722c4173d82040"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "actual native word/value dataflow",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "symbol": "C::__pack_half2"
+    },
+    {
+      "call_sites": [
+        "actual C AST calls"
+      ],
+      "count_basis": "native expansion/CSE counted only in the native primitive ledger",
+      "coverage": "C helper macro excluded from additional compute charge",
+      "mathematical_semantics": "typed aggregate construction or low/high 16-bit packing per rule_references/direct_packing.json; exact source/native values independently audited",
+      "memory_sync_side_effects": "pure register value/view, no memory/synchronization side effect",
+      "parameters": [
+        "i32"
+      ],
+      "return_type": "<1 x i32>",
+      "sources": [
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "pure constructor make_uint1",
+          "origin": "static_parse",
+          "sha256": "3510d981f69514837aa1b3077c5486dbabe30a3cbbf6d7ec70722c4173d82040"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "actual native word/value dataflow",
+          "origin": "static_parse",
+          "sha256": "fda1142bf65de3014918c100df4244b330f3a7f32d6e4975a0263e95b38e089c"
+        }
+      ],
+      "symbol": "C::make_uint1"
+    }
+  ],
+  "schema": "ts-c500.production-rules/3",
+  "selected_plugin": "direct_public_map",
+  "structural_features": [
+    "one_compiled_core",
+    "direct_public_map",
+    "one_scalar_store",
+    "thread_lane_bijection",
+    "exact_public_address_domain",
+    "unique_native_work",
+    "actual_launch"
+  ]
+}

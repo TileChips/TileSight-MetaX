@@ -1,0 +1,579 @@
+{
+  "elapsed_s": 11.877652957104146,
+  "initial_idle": {
+    "hotspot_C": 37.75,
+    "inlet_C": 29.25,
+    "mc_MHz": 1800.0,
+    "vram_used_KB": 881084.0,
+    "xcore_MHz": 428.0
+  },
+  "observations": [
+    {
+      "gpu_percent": 0.0,
+      "hotspot_C": 41.5,
+      "hotspot_limit_C": 41.75,
+      "idle_process": true,
+      "inlet_C": 30.25,
+      "mc_MHz": 1800.0,
+      "qualifies": false,
+      "raw": {
+        "clock": {
+          "argv": [
+            "mx-smi",
+            "--show-clock"
+          ],
+          "end_monotonic_ns": 3362254396734007,
+          "returncode": 0,
+          "start_monotonic_ns": 3362254347113560,
+          "started_UTC": "2026-11-20T04:19:37.527838+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:37 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Clock\n        XCORE                                     : 428 MHz\n        MC                                        : 1800 MHz\n        VPUE                                      : 535 MHz\n        VPUD                                      : 525 MHz\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "memory": {
+          "argv": [
+            "mx-smi",
+            "--show-memory"
+          ],
+          "end_monotonic_ns": 3362254537982448,
+          "returncode": 0,
+          "start_monotonic_ns": 3362254490672885,
+          "started_UTC": "2026-11-20T04:19:37.671397+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:37 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Memory\n        vis_vram total                            : 67108864 KB\n        vis_vram used                             : 881084 KB\n        vis_vram usage                            : 1.3 %\n        vram total                                : 67108864 KB\n        vram used                                 : 881084 KB\n        vram usage                                : 1.3 %\n        xtt total                                 : 395961921 KB\n        xtt used                                  : 11800712 KB\n        xtt usage                                 : 2.9 %\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "process": {
+          "argv": [
+            "mx-smi",
+            "--show-process"
+          ],
+          "end_monotonic_ns": 3362254271803203,
+          "returncode": 0,
+          "start_monotonic_ns": 3362254225026394,
+          "started_UTC": "2026-11-20T04:19:37.405752+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:37 2026\n\nAttached GPUs                                     : 1\n\n+---------------------------------------------------------------------------------+\n| Process:                                                                        |\n|  GPU                    PID         Process Name                 GPU Memory     |\n|                                                                  Usage(MiB)     |\n|=================================================================================|\n|  no process found                                                               |\n+---------------------------------------------------------------------------------+\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "temperature": {
+          "argv": [
+            "mx-smi",
+            "--show-temperature"
+          ],
+          "end_monotonic_ns": 3362254445700256,
+          "returncode": 0,
+          "start_monotonic_ns": 3362254396740493,
+          "started_UTC": "2026-11-20T04:19:37.577465+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:37 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Chip Temperature\n        hotspot(sensor1)                          :  41.50 C\n    Board Temperature\n        DrMOS_soc                                 :  32.00 C\n        DrMOS_core                                :  33.00 C\n        tdiode                                    :  36.37 C\n        air-inlet                                 :  30.25 C\n        air-outlet                                :  36.00 C\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "throttle": {
+          "argv": [
+            "mx-smi",
+            "--show-clk-tr"
+          ],
+          "end_monotonic_ns": 3362254490667447,
+          "returncode": 0,
+          "start_monotonic_ns": 3362254445706120,
+          "started_UTC": "2026-11-20T04:19:37.626430+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:37 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Xcore Clocks Throttle Reason\n        Idle                                      : Not Active \n        Applications Limit                        : Not Active \n        Over Power                                : Not Active \n        Chip Over Temperature                     : Not Active \n        VR Over Temperature                       : Not Active \n        Hbm Over Temperature                      : Not Active \n        Thermal Over Temperature                  : Not Active \n        Pcc                                       : Not Active \n        Power Brake                               : Not Active \n        Didt                                      : Not Active \n        Low Usage                                 : Not Active \n        Other                                     : Not Active \n\nEnd of Log\n",
+          "timeout": false
+        },
+        "usage": {
+          "argv": [
+            "mx-smi",
+            "--show-usage"
+          ],
+          "end_monotonic_ns": 3362254347105718,
+          "returncode": 0,
+          "start_monotonic_ns": 3362254271811765,
+          "started_UTC": "2026-11-20T04:19:37.452537+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:37 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Utilization\n        GPU                                       : 0 %\n        VPUE                                      : 0 %\n        VPUD                                      : 0 %\n\nEnd of Log\n",
+          "timeout": false
+        }
+      },
+      "throttle_active": [],
+      "utc": "2026-11-20T04:19:37.718726+00:00",
+      "vram_used_KB": 881084.0,
+      "xcore_MHz": 428.0
+    },
+    {
+      "gpu_percent": 0.0,
+      "hotspot_C": 41.0,
+      "hotspot_limit_C": 41.620000000000005,
+      "idle_process": true,
+      "inlet_C": 30.12,
+      "mc_MHz": 1800.0,
+      "qualifies": true,
+      "raw": {
+        "clock": {
+          "argv": [
+            "mx-smi",
+            "--show-clock"
+          ],
+          "end_monotonic_ns": 3362256704578511,
+          "returncode": 0,
+          "start_monotonic_ns": 3362256654157528,
+          "started_UTC": "2026-11-20T04:19:39.834882+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:39 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Clock\n        XCORE                                     : 428 MHz\n        MC                                        : 1800 MHz\n        VPUE                                      : 535 MHz\n        VPUD                                      : 525 MHz\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "memory": {
+          "argv": [
+            "mx-smi",
+            "--show-memory"
+          ],
+          "end_monotonic_ns": 3362256844849718,
+          "returncode": 0,
+          "start_monotonic_ns": 3362256800116207,
+          "started_UTC": "2026-11-20T04:19:39.980840+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:40 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Memory\n        vis_vram total                            : 67108864 KB\n        vis_vram used                             : 881084 KB\n        vis_vram usage                            : 1.3 %\n        vram total                                : 67108864 KB\n        vram used                                 : 881084 KB\n        vram usage                                : 1.3 %\n        xtt total                                 : 395961921 KB\n        xtt used                                  : 11800712 KB\n        xtt usage                                 : 2.9 %\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "process": {
+          "argv": [
+            "mx-smi",
+            "--show-process"
+          ],
+          "end_monotonic_ns": 3362256587266721,
+          "returncode": 0,
+          "start_monotonic_ns": 3362256539798869,
+          "started_UTC": "2026-11-20T04:19:39.720525+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:39 2026\n\nAttached GPUs                                     : 1\n\n+---------------------------------------------------------------------------------+\n| Process:                                                                        |\n|  GPU                    PID         Process Name                 GPU Memory     |\n|                                                                  Usage(MiB)     |\n|=================================================================================|\n|  no process found                                                               |\n+---------------------------------------------------------------------------------+\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "temperature": {
+          "argv": [
+            "mx-smi",
+            "--show-temperature"
+          ],
+          "end_monotonic_ns": 3362256753763834,
+          "returncode": 0,
+          "start_monotonic_ns": 3362256704585140,
+          "started_UTC": "2026-11-20T04:19:39.885309+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:39 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Chip Temperature\n        hotspot(sensor1)                          :  41.00 C\n    Board Temperature\n        DrMOS_soc                                 :  32.00 C\n        DrMOS_core                                :  33.00 C\n        tdiode                                    :  36.25 C\n        air-inlet                                 :  30.12 C\n        air-outlet                                :  36.00 C\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "throttle": {
+          "argv": [
+            "mx-smi",
+            "--show-clk-tr"
+          ],
+          "end_monotonic_ns": 3362256800110194,
+          "returncode": 0,
+          "start_monotonic_ns": 3362256753770526,
+          "started_UTC": "2026-11-20T04:19:39.934495+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:39 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Xcore Clocks Throttle Reason\n        Idle                                      : Active \n        Applications Limit                        : Not Active \n        Over Power                                : Not Active \n        Chip Over Temperature                     : Not Active \n        VR Over Temperature                       : Not Active \n        Hbm Over Temperature                      : Not Active \n        Thermal Over Temperature                  : Not Active \n        Pcc                                       : Not Active \n        Power Brake                               : Not Active \n        Didt                                      : Not Active \n        Low Usage                                 : Not Active \n        Other                                     : Not Active \n\nEnd of Log\n",
+          "timeout": false
+        },
+        "usage": {
+          "argv": [
+            "mx-smi",
+            "--show-usage"
+          ],
+          "end_monotonic_ns": 3362256654149968,
+          "returncode": 0,
+          "start_monotonic_ns": 3362256587275273,
+          "started_UTC": "2026-11-20T04:19:39.768000+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:39 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Utilization\n        GPU                                       : 0 %\n        VPUE                                      : 0 %\n        VPUD                                      : 0 %\n\nEnd of Log\n",
+          "timeout": false
+        }
+      },
+      "throttle_active": [
+        "Idle"
+      ],
+      "utc": "2026-11-20T04:19:40.025593+00:00",
+      "vram_used_KB": 881084.0,
+      "xcore_MHz": 428.0
+    },
+    {
+      "gpu_percent": 0.0,
+      "hotspot_C": 41.0,
+      "hotspot_limit_C": 41.620000000000005,
+      "idle_process": true,
+      "inlet_C": 30.12,
+      "mc_MHz": 1800.0,
+      "qualifies": false,
+      "raw": {
+        "clock": {
+          "argv": [
+            "mx-smi",
+            "--show-clock"
+          ],
+          "end_monotonic_ns": 3362259020392675,
+          "returncode": 0,
+          "start_monotonic_ns": 3362258969468276,
+          "started_UTC": "2026-11-20T04:19:42.150192+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:42 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Clock\n        XCORE                                     : 428 MHz\n        MC                                        : 1800 MHz\n        VPUE                                      : 535 MHz\n        VPUD                                      : 525 MHz\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "memory": {
+          "argv": [
+            "mx-smi",
+            "--show-memory"
+          ],
+          "end_monotonic_ns": 3362259161386106,
+          "returncode": 0,
+          "start_monotonic_ns": 3362259114494450,
+          "started_UTC": "2026-11-20T04:19:42.295219+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:42 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Memory\n        vis_vram total                            : 67108864 KB\n        vis_vram used                             : 881084 KB\n        vis_vram usage                            : 1.3 %\n        vram total                                : 67108864 KB\n        vram used                                 : 881084 KB\n        vram usage                                : 1.3 %\n        xtt total                                 : 395961921 KB\n        xtt used                                  : 11800712 KB\n        xtt usage                                 : 2.9 %\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "process": {
+          "argv": [
+            "mx-smi",
+            "--show-process"
+          ],
+          "end_monotonic_ns": 3362258893909334,
+          "returncode": 0,
+          "start_monotonic_ns": 3362258846948153,
+          "started_UTC": "2026-11-20T04:19:42.027674+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:42 2026\n\nAttached GPUs                                     : 1\n\n+---------------------------------------------------------------------------------+\n| Process:                                                                        |\n|  GPU                    PID         Process Name                 GPU Memory     |\n|                                                                  Usage(MiB)     |\n|=================================================================================|\n|  no process found                                                               |\n+---------------------------------------------------------------------------------+\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "temperature": {
+          "argv": [
+            "mx-smi",
+            "--show-temperature"
+          ],
+          "end_monotonic_ns": 3362259069285323,
+          "returncode": 0,
+          "start_monotonic_ns": 3362259020398754,
+          "started_UTC": "2026-11-20T04:19:42.201123+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:42 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Chip Temperature\n        hotspot(sensor1)                          :  41.00 C\n    Board Temperature\n        DrMOS_soc                                 :  32.00 C\n        DrMOS_core                                :  33.00 C\n        tdiode                                    :  36.12 C\n        air-inlet                                 :  30.12 C\n        air-outlet                                :  37.00 C\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "throttle": {
+          "argv": [
+            "mx-smi",
+            "--show-clk-tr"
+          ],
+          "end_monotonic_ns": 3362259114487885,
+          "returncode": 0,
+          "start_monotonic_ns": 3362259069291317,
+          "started_UTC": "2026-11-20T04:19:42.250015+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:42 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Xcore Clocks Throttle Reason\n        Idle                                      : Not Active \n        Applications Limit                        : Not Active \n        Over Power                                : Not Active \n        Chip Over Temperature                     : Not Active \n        VR Over Temperature                       : Not Active \n        Hbm Over Temperature                      : Not Active \n        Thermal Over Temperature                  : Not Active \n        Pcc                                       : Not Active \n        Power Brake                               : Not Active \n        Didt                                      : Not Active \n        Low Usage                                 : Not Active \n        Other                                     : Not Active \n\nEnd of Log\n",
+          "timeout": false
+        },
+        "usage": {
+          "argv": [
+            "mx-smi",
+            "--show-usage"
+          ],
+          "end_monotonic_ns": 3362258969461488,
+          "returncode": 0,
+          "start_monotonic_ns": 3362258893917880,
+          "started_UTC": "2026-11-20T04:19:42.074642+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:42 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Utilization\n        GPU                                       : 0 %\n        VPUE                                      : 0 %\n        VPUD                                      : 0 %\n\nEnd of Log\n",
+          "timeout": false
+        }
+      },
+      "throttle_active": [],
+      "utc": "2026-11-20T04:19:42.342130+00:00",
+      "vram_used_KB": 881084.0,
+      "xcore_MHz": 428.0
+    },
+    {
+      "gpu_percent": 0.0,
+      "hotspot_C": 41.25,
+      "hotspot_limit_C": 41.75,
+      "idle_process": true,
+      "inlet_C": 30.25,
+      "mc_MHz": 1800.0,
+      "qualifies": true,
+      "raw": {
+        "clock": {
+          "argv": [
+            "mx-smi",
+            "--show-clock"
+          ],
+          "end_monotonic_ns": 3362261340737217,
+          "returncode": 0,
+          "start_monotonic_ns": 3362261290204975,
+          "started_UTC": "2026-11-20T04:19:44.470929+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:44 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Clock\n        XCORE                                     : 428 MHz\n        MC                                        : 1800 MHz\n        VPUE                                      : 535 MHz\n        VPUD                                      : 525 MHz\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "memory": {
+          "argv": [
+            "mx-smi",
+            "--show-memory"
+          ],
+          "end_monotonic_ns": 3362261454904471,
+          "returncode": 0,
+          "start_monotonic_ns": 3362261409716034,
+          "started_UTC": "2026-11-20T04:19:44.590441+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:44 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Memory\n        vis_vram total                            : 67108864 KB\n        vis_vram used                             : 881084 KB\n        vis_vram usage                            : 1.3 %\n        vram total                                : 67108864 KB\n        vram used                                 : 881084 KB\n        vram usage                                : 1.3 %\n        xtt total                                 : 395961921 KB\n        xtt used                                  : 11800680 KB\n        xtt usage                                 : 2.9 %\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "process": {
+          "argv": [
+            "mx-smi",
+            "--show-process"
+          ],
+          "end_monotonic_ns": 3362261213733348,
+          "returncode": 0,
+          "start_monotonic_ns": 3362261163954265,
+          "started_UTC": "2026-11-20T04:19:44.344683+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:44 2026\n\nAttached GPUs                                     : 1\n\n+---------------------------------------------------------------------------------+\n| Process:                                                                        |\n|  GPU                    PID         Process Name                 GPU Memory     |\n|                                                                  Usage(MiB)     |\n|=================================================================================|\n|  no process found                                                               |\n+---------------------------------------------------------------------------------+\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "temperature": {
+          "argv": [
+            "mx-smi",
+            "--show-temperature"
+          ],
+          "end_monotonic_ns": 3362261363738279,
+          "returncode": 0,
+          "start_monotonic_ns": 3362261340744351,
+          "started_UTC": "2026-11-20T04:19:44.521469+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:44 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Chip Temperature\n        hotspot(sensor1)                          :  41.25 C\n    Board Temperature\n        DrMOS_soc                                 :  32.00 C\n        DrMOS_core                                :  33.00 C\n        tdiode                                    :  36.12 C\n        air-inlet                                 :  30.25 C\n        air-outlet                                :  36.00 C\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "throttle": {
+          "argv": [
+            "mx-smi",
+            "--show-clk-tr"
+          ],
+          "end_monotonic_ns": 3362261409708612,
+          "returncode": 0,
+          "start_monotonic_ns": 3362261363744668,
+          "started_UTC": "2026-11-20T04:19:44.544469+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:44 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Xcore Clocks Throttle Reason\n        Idle                                      : Active \n        Applications Limit                        : Not Active \n        Over Power                                : Not Active \n        Chip Over Temperature                     : Not Active \n        VR Over Temperature                       : Not Active \n        Hbm Over Temperature                      : Not Active \n        Thermal Over Temperature                  : Not Active \n        Pcc                                       : Not Active \n        Power Brake                               : Not Active \n        Didt                                      : Not Active \n        Low Usage                                 : Not Active \n        Other                                     : Not Active \n\nEnd of Log\n",
+          "timeout": false
+        },
+        "usage": {
+          "argv": [
+            "mx-smi",
+            "--show-usage"
+          ],
+          "end_monotonic_ns": 3362261290197775,
+          "returncode": 0,
+          "start_monotonic_ns": 3362261213742312,
+          "started_UTC": "2026-11-20T04:19:44.394467+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:44 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Utilization\n        GPU                                       : 0 %\n        VPUE                                      : 0 %\n        VPUD                                      : 0 %\n\nEnd of Log\n",
+          "timeout": false
+        }
+      },
+      "throttle_active": [
+        "Idle"
+      ],
+      "utc": "2026-11-20T04:19:44.635651+00:00",
+      "vram_used_KB": 881084.0,
+      "xcore_MHz": 428.0
+    },
+    {
+      "gpu_percent": 0.0,
+      "hotspot_C": 41.0,
+      "hotspot_limit_C": 41.75,
+      "idle_process": true,
+      "inlet_C": 30.25,
+      "mc_MHz": 1800.0,
+      "qualifies": true,
+      "raw": {
+        "clock": {
+          "argv": [
+            "mx-smi",
+            "--show-clock"
+          ],
+          "end_monotonic_ns": 3362263634894112,
+          "returncode": 0,
+          "start_monotonic_ns": 3362263583655411,
+          "started_UTC": "2026-11-20T04:19:46.764379+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:46 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Clock\n        XCORE                                     : 428 MHz\n        MC                                        : 1800 MHz\n        VPUE                                      : 535 MHz\n        VPUD                                      : 525 MHz\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "memory": {
+          "argv": [
+            "mx-smi",
+            "--show-memory"
+          ],
+          "end_monotonic_ns": 3362263777707698,
+          "returncode": 0,
+          "start_monotonic_ns": 3362263730874010,
+          "started_UTC": "2026-11-20T04:19:46.911598+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:46 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Memory\n        vis_vram total                            : 67108864 KB\n        vis_vram used                             : 881084 KB\n        vis_vram usage                            : 1.3 %\n        vram total                                : 67108864 KB\n        vram used                                 : 881084 KB\n        vram usage                                : 1.3 %\n        xtt total                                 : 395961921 KB\n        xtt used                                  : 11800680 KB\n        xtt usage                                 : 2.9 %\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "process": {
+          "argv": [
+            "mx-smi",
+            "--show-process"
+          ],
+          "end_monotonic_ns": 3362263507789704,
+          "returncode": 0,
+          "start_monotonic_ns": 3362263457927736,
+          "started_UTC": "2026-11-20T04:19:46.638654+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:46 2026\n\nAttached GPUs                                     : 1\n\n+---------------------------------------------------------------------------------+\n| Process:                                                                        |\n|  GPU                    PID         Process Name                 GPU Memory     |\n|                                                                  Usage(MiB)     |\n|=================================================================================|\n|  no process found                                                               |\n+---------------------------------------------------------------------------------+\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "temperature": {
+          "argv": [
+            "mx-smi",
+            "--show-temperature"
+          ],
+          "end_monotonic_ns": 3362263683721579,
+          "returncode": 0,
+          "start_monotonic_ns": 3362263634900935,
+          "started_UTC": "2026-11-20T04:19:46.815625+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:46 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Chip Temperature\n        hotspot(sensor1)                          :  41.00 C\n    Board Temperature\n        DrMOS_soc                                 :  32.00 C\n        DrMOS_core                                :  33.00 C\n        tdiode                                    :  36.00 C\n        air-inlet                                 :  30.25 C\n        air-outlet                                :  36.00 C\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "throttle": {
+          "argv": [
+            "mx-smi",
+            "--show-clk-tr"
+          ],
+          "end_monotonic_ns": 3362263730868594,
+          "returncode": 0,
+          "start_monotonic_ns": 3362263683727192,
+          "started_UTC": "2026-11-20T04:19:46.864451+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:46 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Xcore Clocks Throttle Reason\n        Idle                                      : Active \n        Applications Limit                        : Not Active \n        Over Power                                : Not Active \n        Chip Over Temperature                     : Not Active \n        VR Over Temperature                       : Not Active \n        Hbm Over Temperature                      : Not Active \n        Thermal Over Temperature                  : Not Active \n        Pcc                                       : Not Active \n        Power Brake                               : Not Active \n        Didt                                      : Not Active \n        Low Usage                                 : Not Active \n        Other                                     : Not Active \n\nEnd of Log\n",
+          "timeout": false
+        },
+        "usage": {
+          "argv": [
+            "mx-smi",
+            "--show-usage"
+          ],
+          "end_monotonic_ns": 3362263583648809,
+          "returncode": 0,
+          "start_monotonic_ns": 3362263507798028,
+          "started_UTC": "2026-11-20T04:19:46.688522+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:46 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Utilization\n        GPU                                       : 0 %\n        VPUE                                      : 0 %\n        VPUD                                      : 0 %\n\nEnd of Log\n",
+          "timeout": false
+        }
+      },
+      "throttle_active": [
+        "Idle"
+      ],
+      "utc": "2026-11-20T04:19:46.958451+00:00",
+      "vram_used_KB": 881084.0,
+      "xcore_MHz": 428.0
+    },
+    {
+      "gpu_percent": 0.0,
+      "hotspot_C": 41.0,
+      "hotspot_limit_C": 41.620000000000005,
+      "idle_process": true,
+      "inlet_C": 30.12,
+      "mc_MHz": 1800.0,
+      "qualifies": true,
+      "raw": {
+        "clock": {
+          "argv": [
+            "mx-smi",
+            "--show-clock"
+          ],
+          "end_monotonic_ns": 3362265958743328,
+          "returncode": 0,
+          "start_monotonic_ns": 3362265906401638,
+          "started_UTC": "2026-11-20T04:19:49.087126+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:49 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Clock\n        XCORE                                     : 428 MHz\n        MC                                        : 1800 MHz\n        VPUE                                      : 535 MHz\n        VPUD                                      : 525 MHz\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "memory": {
+          "argv": [
+            "mx-smi",
+            "--show-memory"
+          ],
+          "end_monotonic_ns": 3362266101969263,
+          "returncode": 0,
+          "start_monotonic_ns": 3362266055725941,
+          "started_UTC": "2026-11-20T04:19:49.236450+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:49 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Memory\n        vis_vram total                            : 67108864 KB\n        vis_vram used                             : 881084 KB\n        vis_vram usage                            : 1.3 %\n        vram total                                : 67108864 KB\n        vram used                                 : 881084 KB\n        vram usage                                : 1.3 %\n        xtt total                                 : 395961921 KB\n        xtt used                                  : 11800680 KB\n        xtt usage                                 : 2.9 %\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "process": {
+          "argv": [
+            "mx-smi",
+            "--show-process"
+          ],
+          "end_monotonic_ns": 3362265830549703,
+          "returncode": 0,
+          "start_monotonic_ns": 3362265781118474,
+          "started_UTC": "2026-11-20T04:19:48.961847+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:49 2026\n\nAttached GPUs                                     : 1\n\n+---------------------------------------------------------------------------------+\n| Process:                                                                        |\n|  GPU                    PID         Process Name                 GPU Memory     |\n|                                                                  Usage(MiB)     |\n|=================================================================================|\n|  no process found                                                               |\n+---------------------------------------------------------------------------------+\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "temperature": {
+          "argv": [
+            "mx-smi",
+            "--show-temperature"
+          ],
+          "end_monotonic_ns": 3362266007763812,
+          "returncode": 0,
+          "start_monotonic_ns": 3362265958749516,
+          "started_UTC": "2026-11-20T04:19:49.139474+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:49 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Chip Temperature\n        hotspot(sensor1)                          :  41.00 C\n    Board Temperature\n        DrMOS_soc                                 :  32.00 C\n        DrMOS_core                                :  33.00 C\n        tdiode                                    :  35.87 C\n        air-inlet                                 :  30.12 C\n        air-outlet                                :  36.00 C\n\nEnd of Log\n",
+          "timeout": false
+        },
+        "throttle": {
+          "argv": [
+            "mx-smi",
+            "--show-clk-tr"
+          ],
+          "end_monotonic_ns": 3362266055719093,
+          "returncode": 0,
+          "start_monotonic_ns": 3362266007770017,
+          "started_UTC": "2026-11-20T04:19:49.188494+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:49 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Xcore Clocks Throttle Reason\n        Idle                                      : Active \n        Applications Limit                        : Not Active \n        Over Power                                : Not Active \n        Chip Over Temperature                     : Not Active \n        VR Over Temperature                       : Not Active \n        Hbm Over Temperature                      : Not Active \n        Thermal Over Temperature                  : Not Active \n        Pcc                                       : Not Active \n        Power Brake                               : Not Active \n        Didt                                      : Not Active \n        Low Usage                                 : Not Active \n        Other                                     : Not Active \n\nEnd of Log\n",
+          "timeout": false
+        },
+        "usage": {
+          "argv": [
+            "mx-smi",
+            "--show-usage"
+          ],
+          "end_monotonic_ns": 3362265906395039,
+          "returncode": 0,
+          "start_monotonic_ns": 3362265830557455,
+          "started_UTC": "2026-11-20T04:19:49.011282+00:00",
+          "stderr": "",
+          "stdout": "mx-smi  version: 2.2.12\n\n=================== MetaX System Management Interface Log ===================\nTimestamp                                         : Fri Nov 20 12:19:49 2026\n\nAttached GPUs                                     : 1\nGPU#0  MXC500  0000:32:00.0\n    Utilization\n        GPU                                       : 0 %\n        VPUE                                      : 0 %\n        VPUD                                      : 0 %\n\nEnd of Log\n",
+          "timeout": false
+        }
+      },
+      "throttle_active": [
+        "Idle"
+      ],
+      "utc": "2026-11-20T04:19:49.282714+00:00",
+      "vram_used_KB": 881084.0,
+      "xcore_MHz": 428.0
+    }
+  ],
+  "recovered": true
+}

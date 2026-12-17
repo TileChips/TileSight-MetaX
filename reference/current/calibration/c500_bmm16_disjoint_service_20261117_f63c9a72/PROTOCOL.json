@@ -1,0 +1,22 @@
+{
+  "HOT_used_as_L2_by_accepted_model_assumption": true,
+  "L1_bypass_verified": false,
+  "TS_model_source_default_current_changes": false,
+  "aux": "16B checksum/CTA=256B timed write, excluded from requested READ bytes",
+  "cold": "64MiB eviction outside timed single pass",
+  "confirmation": "independent500warmup/100sample cold and hot; not selected by best rate or APE",
+  "diagnostic": "same compiled function hold/atomic/AP witness; formal hold=0, no formal barriers/spin",
+  "formal_steps_per_sample": 1,
+  "hardware_transaction_counter_claim": false,
+  "hot": "identical prewarm outside timed single pass",
+  "long_controls": "same-session old independent260MiB DDR and3.25MiB x512 HOT at16CTA",
+  "no_target_reuse_or_de_duplication_in_microbenchmark": true,
+  "primary": "first disjoint cold P50 => DDR total service budget; first disjoint hot P50 => L2 total service budget; same393216B numerator",
+  "requested_bytes": 393216,
+  "samples": 100,
+  "source_contract": "16CTA x256thread, A8KiB+B16KiB/CTA/step; independent nonoverlapping A/B regions",
+  "status": "pre_registered_before_sampling",
+  "target_addresses_and_TS_cache_traffic_unchanged": true,
+  "unique_read_bytes": 393216,
+  "warmup": 500
+}

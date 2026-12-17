@@ -1,0 +1,120 @@
+{
+  "cache_assumption": "cold aligned 128 B first-touch, shared across CTAs, CTA-major, no conflict evictions; hot may include L1",
+  "excluded": [
+    "nontransferable guard rate",
+    "hot-row incremental rate",
+    "single add latency",
+    "per-CTA completion rate",
+    "measured target latency as input"
+  ],
+  "global_service": {
+    "batches": [
+      {
+        "gate": true,
+        "gbps": [
+          701.1493449781659,
+          1658.710743801653
+        ],
+        "held": [
+          0.0035545023696681444,
+          0.003289473684210509
+        ],
+        "p50_us": [
+          89.344,
+          162.048,
+          235.904,
+          46.592,
+          77.824,
+          108.544,
+          18.048000000000002,
+          21.632,
+          24.96
+        ],
+        "slopes": [
+          1.145,
+          0.484,
+          0.05399999999999999
+        ]
+      },
+      {
+        "gate": true,
+        "gbps": [
+          701.7622377622378,
+          1672.5333333333335
+        ],
+        "held": [
+          0.0007880220646179215,
+          0.003289473684210509
+        ],
+        "p50_us": [
+          89.088,
+          162.43200000000002,
+          235.52,
+          46.848,
+          77.824,
+          108.288,
+          18.048000000000002,
+          21.248,
+          24.832
+        ],
+        "slopes": [
+          1.1440000000000001,
+          0.48,
+          0.05299999999999999
+        ]
+      },
+      {
+        "gate": true,
+        "gbps": [
+          699.3170731707316,
+          1658.710743801653
+        ],
+        "held": [
+          0.001577287066246047,
+          0.0
+        ],
+        "p50_us": [
+          89.088,
+          162.304,
+          236.032,
+          46.592,
+          77.568,
+          108.544,
+          17.92,
+          20.992,
+          24.832
+        ],
+        "slopes": [
+          1.1480000000000001,
+          0.484,
+          0.05399999999999999
+        ]
+      }
+    ],
+    "budgets_GBps": [
+      701.1493449781659,
+      1658.710743801653
+    ],
+    "gate": true
+  },
+  "register_liveness": "native load value, promotion and carried sum named at launch scope",
+  "scheduler": {
+    "active_AP": 104,
+    "origin": "frozen TS scheduling assumption, not measured occupancy",
+    "residency": 1,
+    "waves": 16
+  },
+  "selection": "calibrated",
+  "source_facts_and_costs": "See execution_ir and audit under source_reference; full budgets in frozen configuration.",
+  "source_sha256": {
+    "static_evidence/evidence/compilation/compile_00/compile_input.maca": "2a492cc0daea02f205b6604ebb6d0a9a4b423e44495cbd2498238a736300dede",
+    "static_evidence/evidence/compilation/compile_00/kernel.mcbin": "538c9e488d4e7630162f6031e067c29ae3d1fbcc60b9a90148ac8ab1ef6313da",
+    "static_evidence/ir/compile_00/kernel.ll": "b539b3ca2e73aef5b2d62ad9fc60c6c156825420c0c04f96dfd9cefae4105d52",
+    "static_evidence/ir/compile_00/kernel.llvmbc": "5edae914df534e02d0d96aed11fd7b553df309be67a528699c45376c0fa10e87"
+  },
+  "unresolved": [
+    "in-situ memory transactions/hit rates",
+    "control transitions and per-position response under native concurrency",
+    "BF16 output rounding sequence effective cost"
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "displayTimeUnit": "ns",
+  "metadata": {
+    "input_digest": "4645fb3ad81199daf8d090729bcffa2f1d7aeb8b2d5d2b8e92aa9196570a41c7",
+    "model_version": "generic_analyze_v2_rw_split",
+    "program_total_s": 3.511488152861948e-05,
+    "scenario": "conservative",
+    "tilesight_model": "calibrated_model",
+    "units": "ts/dur in microseconds; args in seconds",
+    "work_unit_timelines": "relative to the work unit's own start (ts=0)"
+  },
+  "traceEvents": [
+    {
+      "args": {
+        "name": "main_kernel spatial"
+      },
+      "name": "process_name",
+      "ph": "M",
+      "pid": 1
+    },
+    {
+      "args": {
+        "kernel_body_s": 3.511488152861948e-05,
+        "slots": 104,
+        "spatial_scope": "list_schedule_full_wave_costs",
+        "total_s": 3.511488152861948e-05,
+        "unit_timeline_drawn": false,
+        "waves": 79,
+        "work_units": 8192
+      },
+      "name": "launch summary",
+      "ph": "i",
+      "pid": 1,
+      "s": "t",
+      "tid": 0,
+      "ts": 0.0
+    },
+    {
+      "args": {
+        "name": "launch"
+      },
+      "name": "thread_name",
+      "ph": "M",
+      "pid": 1,
+      "tid": 0
+    },
+    {
+      "args": {
+        "name": "main_kernel work unit [default]"
+      },
+      "name": "process_name",
+      "ph": "M",
+      "pid": 2
+    },
+    {
+      "args": {
+        "kind": "resource_service",
+        "path": "seq1/copy_0"
+      },
+      "cat": "service",
+      "dur": 0.13403124086139945,
+      "name": "copy_0",
+      "ph": "X",
+      "pid": 2,
+      "tid": 1,
+      "ts": 0.0
+    },
+    {
+      "args": {
+        "kind": "resource_service",
+        "path": "seq1/copy_0"
+      },
+      "cat": "service",
+      "dur": 0.05777657096463642,
+      "name": "copy_0",
+      "ph": "X",
+      "pid": 2,
+      "tid": 2,
+      "ts": 0.0
+    },
+    {
+      "args": {
+        "kind": "resource_service",
+        "path": "seq1/copy_0"
+      },
+      "cat": "service",
+      "dur": 0.0017777777777777776,
+      "name": "copy_0",
+      "ph": "X",
+      "pid": 2,
+      "tid": 3,
+      "ts": 0.0
+    },
+    {
+      "args": {
+        "kind": "resource_service",
+        "path": "seq1/copy_0"
+      },
+      "cat": "service",
+      "dur": 0.0017777777777777776,
+      "name": "copy_0",
+      "ph": "X",
+      "pid": 2,
+      "tid": 4,
+      "ts": 0.0
+    },
+    {
+      "args": {
+        "kind": "resource_service",
+        "path": "seq1/scalar_value"
+      },
+      "cat": "service",
+      "dur": 0.17642968952554897,
+      "name": "scalar_value",
+      "ph": "X",
+      "pid": 2,
+      "tid": 5,
+      "ts": 0.13403124086139945
+    },
+    {
+      "args": {
+        "kind": "resource_service",
+        "path": "seq1/copy_1"
+      },
+      "cat": "service",
+      "dur": 0.13403124086139945,
+      "name": "copy_1",
+      "ph": "X",
+      "pid": 2,
+      "tid": 1,
+      "ts": 0.31046093038694844
+    },
+    {
+      "args": {
+        "kind": "resource_service",
+        "path": "seq1/copy_1"
+      },
+      "cat": "service",
+      "dur": 0.05777657096463642,
+      "name": "copy_1",
+      "ph": "X",
+      "pid": 2,
+      "tid": 2,
+      "ts": 0.31046093038694844
+    },
+    {
+      "args": {
+        "kind": "resource_service",
+        "path": "seq1/copy_1"
+      },
+      "cat": "service",
+      "dur": 0.0017777777777777776,
+      "name": "copy_1",
+      "ph": "X",
+      "pid": 2,
+      "tid": 3,
+      "ts": 0.31046093038694844
+    },
+    {
+      "args": {
+        "kind": "resource_service",
+        "path": "seq1/copy_1"
+      },
+      "cat": "service",
+      "dur": 0.0017777777777777776,
+      "name": "copy_1",
+      "ph": "X",
+      "pid": 2,
+      "tid": 4,
+      "ts": 0.31046093038694844
+    },
+    {
+      "args": {
+        "kind": "completion",
+        "path": "main_kernel/copy_0"
+      },
+      "cat": "completion",
+      "dur": 0.13403124086139945,
+      "name": "copy_0",
+      "ph": "X",
+      "pid": 2,
+      "tid": 6,
+      "ts": 0.0
+    },
+    {
+      "args": {
+        "kind": "completion",
+        "path": "main_kernel/scalar_value"
+      },
+      "cat": "completion",
+      "dur": 0.17642968952554897,
+      "name": "scalar_value",
+      "ph": "X",
+      "pid": 2,
+      "tid": 6,
+      "ts": 0.13403124086139945
+    },
+    {
+      "args": {
+        "kind": "completion",
+        "path": "main_kernel/copy_1"
+      },
+      "cat": "completion",
+      "dur": 0.13403124086139945,
+      "name": "copy_1",
+      "ph": "X",
+      "pid": 2,
+      "tid": 6,
+      "ts": 0.31046093038694844
+    },
+    {
+      "args": {
+        "cumulative_service_s": {
+          "cuda": 1.7642968952554896e-07,
+          "ddr": 2.680624817227989e-07,
+          "l2": 1.1555314192927284e-07,
+          "ldst": 3.5555555555555554e-09,
+          "register": 3.5555555555555554e-09
+        },
+        "drain_s": 0.0,
+        "estimate_scope": "composed",
+        "first_s": 4.4449217124834786e-07,
+        "ii": null,
+        "steady_s": 0.0,
+        "strategy": "serial_sequence",
+        "timed_bars": "only intervals with a known start are drawn",
+        "total_s": 4.4449217124834786e-07
+      },
+      "name": "summary",
+      "ph": "i",
+      "pid": 2,
+      "s": "t",
+      "tid": 7,
+      "ts": 0.0
+    },
+    {
+      "args": {
+        "name": "res:ddr"
+      },
+      "name": "thread_name",
+      "ph": "M",
+      "pid": 2,
+      "tid": 1
+    },
+    {
+      "args": {
+        "name": "res:l2"
+      },
+      "name": "thread_name",
+      "ph": "M",
+      "pid": 2,
+      "tid": 2
+    },
+    {
+      "args": {
+        "name": "res:ldst"
+      },
+      "name": "thread_name",
+      "ph": "M",
+      "pid": 2,
+      "tid": 3
+    },
+    {
+      "args": {
+        "name": "res:register"
+      },
+      "name": "thread_name",
+      "ph": "M",
+      "pid": 2,
+      "tid": 4
+    },
+    {
+      "args": {
+        "name": "res:cuda"
+      },
+      "name": "thread_name",
+      "ph": "M",
+      "pid": 2,
+      "tid": 5
+    },
+    {
+      "args": {
+        "name": "actor:compute"
+      },
+      "name": "thread_name",
+      "ph": "M",
+      "pid": 2,
+      "tid": 6
+    },
+    {
+      "args": {
+        "name": "summary"
+      },
+      "name": "thread_name",
+      "ph": "M",
+      "pid": 2,
+      "tid": 7
+    }
+  ]
+}

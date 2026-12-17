@@ -1,0 +1,210 @@
+#include <mcr/mc_runtime.h>
+#include <cstdint>
+#include <cstdio>
+#include <cstdlib>
+#include <dlfcn.h>
+#include <fstream>
+#include <iomanip>
+#include <sstream>
+#include <string>
+#include <vector>
+#include <ctime>
+
+using V16 = unsigned __attribute__((ext_vector_type(4)));
+constexpr uint64_t EVICT_BYTES = 64ULL << 20;
+#define CHECK(x) do { auto e=(x); if(e!=mcSuccess){fprintf(stderr,"runtime_error line=%d %s: %s\n",__LINE__,#x,mcGetErrorString(e));exit(2);} }while(0)
+
+static void stage(const char* text) {
+  timespec ts{}; clock_gettime(CLOCK_MONOTONIC,&ts);
+  fprintf(stderr,"stage=%s monotonic_ns=%llu\n",text,
+    (unsigned long long)ts.tv_sec*1000000000ULL+ts.tv_nsec); fflush(stderr);
+}
+
+__host__ __device__ V16 pattern(uint32_t i) {
+  // Nonuniform deterministic payload. No target operator input or latency.
+  uint32_t a=i*1664525U+1013904223U;
+  uint32_t b=(i^0x9e3779b9U)*2246822519U;
+  return V16{a,b,a^(b>>7),b+(a<<3)};
+}
+
+__global__ void initialize_region(V16* data,uint32_t count) {
+  for(uint32_t i=blockIdx.x*blockDim.x+threadIdx.x;i<count;i+=gridDim.x*blockDim.x)
+    data[i]=pattern(i);
+}
+
+__global__ void evict_region(volatile V16* data,uint32_t count) {
+  for(uint32_t i=blockIdx.x*blockDim.x+threadIdx.x;i<count;i+=gridDim.x*blockDim.x) {
+    V16 v=data[i]; data[i]=v^V16{1U,3U,7U,15U};
+  }
+}
+
+template<int T,int U>
+__device__ __forceinline__ void read_body(const volatile V16* input,V16* output,
+                                         uint32_t per_cta,uint32_t repeats) {
+  const uint32_t cta_base=blockIdx.x*per_cta;
+  V16 last[U];
+  #pragma unroll
+  for(int j=0;j<U;j++) last[j]=V16{0,0,0,0};
+  for(uint32_t r=0;r<repeats;r++) {
+    for(uint32_t base=0;base<per_cta;base+=T*U) {
+      #pragma unroll
+      for(int j=0;j<U;j++) {
+        const uint32_t offset=base+threadIdx.x+j*T;
+        if(offset<per_cta) last[j]=input[cta_base+offset];
+      }
+    }
+  }
+  // All reads are volatile; only the final value per stream is reduced.
+  // This removes load->integer-accumulator dependency from the hot loop.
+  V16 result={0,0,0,0};
+  #pragma unroll
+  for(int j=0;j<U;j++) result^=last[j];
+  output[blockIdx.x*T+threadIdx.x]=result;
+}
+
+template<int T,int U>
+__global__ __launch_bounds__(T)
+void ceiling_read(const volatile V16* input, V16* output, uint32_t per_cta,
+                      uint32_t repeats, unsigned* overlap) {
+  if (overlap != nullptr) {
+    if (threadIdx.x == 0) {
+      unsigned concurrent = atomicAdd(overlap, 1U) + 1;
+      atomicMax(overlap + 1, concurrent);
+      atomicAdd(overlap + 2, 1U);
+    }
+    __syncthreads();
+  }
+  read_body<T,U>(input,output,per_cta,repeats);
+  if (overlap != nullptr) {
+    __syncthreads();
+    if (threadIdx.x == 0) {
+      atomicAdd(overlap + 3, 1U);
+      atomicSub(overlap, 1U);
+    }
+  }
+}
+
+template<int T,int U>
+__global__ __launch_bounds__(T)
+void prewarm_read(const volatile V16* input,V16* output,uint32_t per_cta) {
+  read_body<T,U>(input,output,per_cta,1);
+}
+
+struct Args {
+  std::string kind,mode,trace,metadata;
+  int ctas,threads,unroll,warmup,samples;
+  uint64_t bytes;
+  uint32_t repeats;
+};
+
+static std::string uuid_text(const mcUuid_t& u) {
+  std::ostringstream s; s<<std::hex<<std::setfill('0');
+  for(int i=0;i<16;i++){if(i==4||i==6||i==8||i==10)s<<'-';s<<std::setw(2)<<(unsigned)(unsigned char)u.bytes[i];}return s.str();
+}
+
+static int info() {
+  mcDeviceProp_t p{};mcUuid_t u{};CHECK(mcGetDeviceProperties(&p,0));CHECK(mcDeviceGetUuid(&u,0));
+  printf("{\"name\":\"%s\",\"uuid\":\"%s\",\"ap_count\":%d,\"warp_size\":%d,\"l2_bytes\":%d,\"VRAM_bytes\":%llu,\"max_threads_per_block\":%d,\"max_threads_per_AP\":%d,\"registers_per_AP\":%d,\"nominal_clock_kHz\":%d,\"memory_clock_kHz\":%d,\"memory_bus_width_bits\":%d}\n",p.name,uuid_text(u).c_str(),p.multiProcessorCount,p.warpSize,p.l2CacheSize,(unsigned long long)p.totalGlobalMem,p.maxThreadsPerBlock,p.maxThreadsPerMultiProcessor,p.regsPerMultiprocessor,p.clockRate,p.memoryClockRate,p.memoryBusWidth);
+  return 0;
+}
+
+template<int T,int U> int run(const Args& a) {
+  mcDeviceProp_t p{};mcUuid_t uuid{};CHECK(mcGetDeviceProperties(&p,0));CHECK(mcDeviceGetUuid(&uuid,0));
+  if(p.multiProcessorCount!=104||p.warpSize!=64||T>p.maxThreadsPerBlock) return 11;
+  if(a.bytes%(16ULL*a.ctas*T)||a.bytes/16>UINT32_MAX||!a.repeats) return 12;
+  const uint32_t n=a.bytes/16,per_cta=n/a.ctas;
+  V16 *input=nullptr,*output=nullptr,*eviction=nullptr;
+  stage("allocation:begin");CHECK(mcMalloc(&input,a.bytes));
+  CHECK(mcMalloc(&output,(size_t)a.ctas*T*16));CHECK(mcMalloc(&eviction,EVICT_BYTES));
+  if (reinterpret_cast<uintptr_t>(input) % 16 != 0) return 19;
+  unsigned* overlap = nullptr;
+  if (a.mode == "diagnostic") {
+    CHECK(mcMalloc(&overlap, 4 * sizeof(unsigned)));
+    CHECK(mcMemset(overlap, 0, 4 * sizeof(unsigned)));
+  }
+  stage("allocation:end");
+  initialize_region<<<416,256>>>(input,n);initialize_region<<<416,256>>>(eviction,EVICT_BYTES/16);
+  CHECK(mcDeviceSynchronize());stage("initialization:complete");
+  auto clear=(int(*)())dlsym(RTLD_DEFAULT,"tilesight_mcpti_flush_and_clear");
+  auto flush=(int(*)(const char*))dlsym(RTLD_DEFAULT,"tilesight_mcpti_flush_to_json");
+  auto error=(const char*(*)())dlsym(RTLD_DEFAULT,"tilesight_mcpti_last_error");
+  if(!clear||!flush||!error) return 13;
+  auto preamble=[&](){
+    if(a.kind=="ddr")evict_region<<<104,256>>>(eviction,EVICT_BYTES/16);
+    else prewarm_read<T,U><<<a.ctas,T>>>(input,output,per_cta);
+  };
+  auto target=[&](){ceiling_read<T,U><<<a.ctas,T>>>(input,output,per_cta,a.repeats,overlap);};
+  for(int i=0;i<a.warmup;i++){preamble();target();}
+  CHECK(mcDeviceSynchronize());stage("warmup:complete");
+  if(clear()!=0||std::string(error())!="") return 14;
+  stage("target_batch:begin");
+  for(int i=0;i<a.samples;i++){
+    if(a.mode!="diagnostic")preamble();
+    if(a.mode=="diagnostic")stage("diagnostic_target:begin");
+    target();
+    if(a.mode=="diagnostic")stage("diagnostic_target:enqueued");
+  }
+  CHECK(mcGetLastError());CHECK(mcDeviceSynchronize());
+  stage(a.mode=="diagnostic"?"diagnostic_target:complete":"target_batch:complete");
+  if(flush(a.trace.c_str())!=0||std::string(error())!="")return 15;
+  std::vector<V16> host((size_t)a.ctas*T);CHECK(mcMemcpy(host.data(),output,host.size()*16,mcMemcpyDeviceToHost));
+  // Full output validation against independently calculated last offsets.
+  bool valid=true;uint64_t checked=0;
+  for(int b=0;b<a.ctas;b++)for(int t=0;t<T;t++){
+    V16 expected={0,0,0,0};
+    for(int j=0;j<U;j++){
+      uint32_t first=t+j*T;
+      if(first<per_cta){uint32_t final_offset=first+((per_cta-1-first)/(T*U))*(T*U);expected^=pattern(b*per_cta+final_offset);}
+    }
+    V16 actual=host[b*T+t];
+    for(int j=0;j<4;j++)valid=valid&&(actual[j]==expected[j]);checked++;
+  }
+  mcFuncAttributes f{};CHECK(mcFuncGetAttributes(&f,(const void*)ceiling_read<T,U>));
+  int occupancy_blocks=-1;auto occupancy_status=mcOccupancyMaxActiveBlocksPerMultiprocessor(&occupancy_blocks,ceiling_read<T,U>,T,0);
+  unsigned counts[4]{};
+  if (overlap != nullptr) {
+    CHECK(mcMemcpy(counts, overlap, sizeof(counts), mcMemcpyDeviceToHost));
+    CHECK(mcFree(overlap));
+  }
+  std::ofstream out(a.metadata);out<<"{\n"
+    <<"\"kind\":\""<<a.kind<<"\",\"mode\":\""<<a.mode<<"\",\"uuid\":\""<<uuid_text(uuid)<<"\",\n"
+    <<"\"launch_ctas\":"<<a.ctas<<",\"threads_per_cta\":"<<T<<",\"source_unroll\":"<<U<<",\n"
+    <<"\"working_set_bytes\":"<<a.bytes<<",\"repeats\":"<<a.repeats<<",\"logical_read_bytes\":"<<a.bytes*a.repeats<<",\n"
+    <<"\"warmup\":"<<a.warmup<<",\"samples\":"<<a.samples<<",\"registers_per_thread\":"<<f.numRegs<<",\n"
+    <<"\"shared_bytes\":"<<f.sharedSizeBytes<<",\"local_bytes\":"<<f.localSizeBytes<<",\n"
+    <<"\"occupancy_API_status\":"<<occupancy_status<<",\"occupancy_API_max_blocks_per_AP\":"<<occupancy_blocks<<",\n"
+    <<"\"occupancy_API_is_actual_residency\":false,\"L1_bypass_verified\":false,\"full_output_vectors_checked\":"<<checked<<",\n"
+    <<"\"placement_live_at_end\":"<<counts[0]<<",\"placement_peak_CTAs\":"<<counts[1]<<",\n"
+    <<"\"placement_entered_CTAs\":"<<counts[2]<<",\"placement_exited_CTAs\":"<<counts[3]<<",\n"
+    <<"\"numerical_valid\":"<<(valid?"true":"false")<<"}\n";
+  CHECK(mcFree(input));CHECK(mcFree(output));CHECK(mcFree(eviction));
+  printf("{\"numerical_valid\":%s,\"checked\":%llu}\n",valid?"true":"false",(unsigned long long)checked);fflush(stdout);
+  return valid?0:16;
+}
+
+int main(int argc,char**argv){
+  stage("main:begin");CHECK(mcSetDevice(0));
+  if(argc==2&&std::string(argv[1])=="info")return info();
+  if(argc!=12){fprintf(stderr,"MODE KIND CTAS THREADS UNROLL BYTES REPEATS WARMUP SAMPLES TRACE META\n");return 10;}
+  Args a{argv[2],argv[1],argv[10],argv[11],atoi(argv[3]),atoi(argv[4]),atoi(argv[5]),atoi(argv[8]),atoi(argv[9]),strtoull(argv[6],nullptr,10),(uint32_t)strtoul(argv[7],nullptr,10)};
+  if (a.ctas < 1 || a.ctas > 104 || (a.kind != "ddr" && a.kind != "hot") ||
+      (a.mode != "formal" && a.mode != "diagnostic") || a.warmup < 0 || a.samples < 1)
+    return 17;
+  if (a.threads == 128) {
+    switch (a.unroll) {
+      case 4: return run<128,4>(a);
+      case 8: return run<128,8>(a);
+      case 16: return run<128,16>(a);
+      case 32: return run<128,32>(a);
+    }
+  }
+  if (a.threads == 256) {
+    switch (a.unroll) {
+      case 4: return run<256,4>(a);
+      case 8: return run<256,8>(a);
+      case 16: return run<256,16>(a);
+      case 32: return run<256,32>(a);
+    }
+  }
+  return 18;
+}

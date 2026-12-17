@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "/opt/maca/mxgpu_llvm/bin/mxcc",
+    "-x",
+    "maca",
+    "--offload-arch=xcore1000",
+    "-O3",
+    "-std=c++17",
+    "/data/c500/c500_learning/run/c500_bandwidth15_peak_20261120_6a58f1d2/source/bandwidth15_peak.maca",
+    "-ldl",
+    "-Wl,-rpath,/opt/maca/lib",
+    "-o",
+    "/data/c500/c500_learning/run/c500_bandwidth15_peak_20261120_6a58f1d2/build/bandwidth15_peak"
+  ],
+  "end_monotonic_ns": 3361200477667492,
+  "returncode": 0,
+  "start_monotonic_ns": 3361196613353667,
+  "started_UTC": "2026-11-20T04:01:59.794079+00:00",
+  "stderr": "",
+  "stdout": "",
+  "timeout": false
+}

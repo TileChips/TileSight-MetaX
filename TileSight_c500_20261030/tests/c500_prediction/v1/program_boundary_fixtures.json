@@ -1,0 +1,94 @@
+{
+  "schema": "ts-c500.frozen-ir-program-boundary-fixtures/1",
+  "scope": "Program-only regression inputs: exact hashverified frozen IR and explicit cost-policy; NOT frontend extraction, source-semantic acceptance, analyze, newscience or targettiming. Original161accepted; later representative candidates remain pendingcontroller. No oldProgram/prediction/targetlatency payload read.",
+  "records": [
+    {
+      "case": "001_add_s1_d1",
+      "path": "run/150Test_TS_predict_20261030/001_add/001_add_s1_d1/runs/v1_m2_spatial_repair_20261103_4bdd6f45/attempts/a03",
+      "input_freeze_sha256": "e19b789d247aadf2d98bd4eba9884154a8c22736b31972e6bca40b72ddfbb171",
+      "files": {
+        "execution_ir.json": "07e9370d0111130dacf27f66d8047277528273eefe61a79f29e46a4834d19e91",
+        "cost_policy.json": "59f4c8cf9db7f101ff0cf41b3b913e3699d2a6441210b7dfdcbd82d1a5961f5f"
+      },
+      "candidate_status": "accepted_historical_candidate",
+      "source_revision": "481e7b1f082fa2a9090d9f3a963b8f6fb4815e9a88604dc2e598323bb9e437f0"
+    },
+    {
+      "case": "074_cumsum_s1_d1",
+      "path": "run/150Test_TS_predict_20261030/074_cumsum/074_cumsum_s1_d1/runs/v1_m2_spatial_repair_20261103_4bdd6f45/attempts/a03",
+      "input_freeze_sha256": "1d36747229d11bcf484641b0969f6c7391979992f669a284c20f83de349bde10",
+      "files": {
+        "execution_ir.json": "6600a294cf96e15b5bd57883726668285afb9f505de87180d94b36a4948f366a",
+        "cost_policy.json": "435bc245ed289d035d765d72378721904f3efbe945dc32f03605728bc28d0647"
+      },
+      "candidate_status": "accepted_historical_candidate",
+      "source_revision": "481e7b1f082fa2a9090d9f3a963b8f6fb4815e9a88604dc2e598323bb9e437f0"
+    },
+    {
+      "case": "066_argmax_s2_d1",
+      "path": "run/150Test_TS_predict_20261030/066_argmax/066_argmax_s2_d1/runs/v1_m2_spatial_repair_20261103_4bdd6f45/attempts/a03",
+      "input_freeze_sha256": "d8d9d2c34b26222421eece40a2cd75b222ea087e550d52a469fd30a0f43b0dc7",
+      "files": {
+        "execution_ir.json": "bef5040dc64edd45f930df8f652fc172177d2a7724c2681979a22d091a245fda",
+        "cost_policy.json": "435bc245ed289d035d765d72378721904f3efbe945dc32f03605728bc28d0647"
+      },
+      "candidate_status": "accepted_historical_candidate",
+      "source_revision": "481e7b1f082fa2a9090d9f3a963b8f6fb4815e9a88604dc2e598323bb9e437f0"
+    },
+    {
+      "case": "109_gemm_s1_d1",
+      "path": "run/150Test_TS_predict_20261030/109_gemm/109_gemm_s1_d1/runs/v1_m2_spatial_repair_20261103_4bdd6f45/attempts/a03",
+      "input_freeze_sha256": "aa5c7208823116ef7b181e54de6c3099ba36035c8aa91c51956ddc43e15fd154",
+      "files": {
+        "execution_ir.json": "16d2b0dfeb579280904e131c87613aaef1bad0de0f571709f8771cf7e1d213e9",
+        "cost_policy.json": "435bc245ed289d035d765d72378721904f3efbe945dc32f03605728bc28d0647"
+      },
+      "candidate_status": "accepted_historical_candidate",
+      "source_revision": "481e7b1f082fa2a9090d9f3a963b8f6fb4815e9a88604dc2e598323bb9e437f0"
+    },
+    {
+      "case": "143_max_pool1d_s1_d1",
+      "path": "run/150Test_TS_predict_20261030/143_max_pool1d/143_max_pool1d_s1_d1/runs/v1_m2_continuation_20261103_e3a1b908/attempts/a08",
+      "input_freeze_sha256": "ec4774967703460efb7b32870996c097615b4739fcd3574e8feac6ae768b7d32",
+      "files": {
+        "execution_ir.json": "e61b4ef18b123025954c0a961b94baf843deec16dc4e58d30df0899f23b2fe0b",
+        "cost_policy.json": "a8025e41512495dbde680a7b30a9443f6ea49b55b71ad8cfc97e1ae81088050f"
+      },
+      "candidate_status": "new_complete_candidate",
+      "source_revision": "59580edff97eff50481dd5a9165003a7bb7b93e29b238a19fd666ebb95568a49"
+    },
+    {
+      "case": "095_group_norm_fwd_s1_d1",
+      "path": "run/150Test_TS_predict_20261030/095_group_norm_fwd/095_group_norm_fwd_s1_d1/runs/v1_m2_full_20261104_04910626/attempts/shifted01",
+      "input_freeze_sha256": "61f05a8cb79b96a8283e906ed6b8c3e214a0ae630e275c19386bbeac8d5b723c",
+      "files": {
+        "execution_ir.json": "1bacf7229c40b522a4fd40f4e8997144d8d030889f70365c5d0ce2f27230dbe2",
+        "cost_policy.json": "435bc245ed289d035d765d72378721904f3efbe945dc32f03605728bc28d0647"
+      },
+      "candidate_status": "new_complete_candidate",
+      "source_revision": "bf0647b5de64dbd5365f1da52872218122dbccdd7769e08b3539c259222f2105"
+    },
+    {
+      "case": "087_layer_norm_fwd_s1_d1",
+      "path": "run/150Test_TS_predict_20261030/087_layer_norm_fwd/087_layer_norm_fwd_s1_d1/runs/v1_m2_full_20261104_04910626/attempts/layer01",
+      "input_freeze_sha256": "cfd57491036e3d31b5978267c95415cb94744ae855774416c5507b1a928c6fbb",
+      "files": {
+        "execution_ir.json": "a1ae4682dc208455605d9797acb8f839caf4726e513bc1880dc5f4e19a722852",
+        "cost_policy.json": "ebe686064eb18dbd3baaf53d2aec89c476d42324d1a5366996fee129ad07f5b8"
+      },
+      "candidate_status": "new_complete_candidate",
+      "source_revision": "6976ed44bb3a1f415a62db61292f9341e7530dfa95f192e9391d2288e3bdfc88"
+    },
+    {
+      "case": "087_layer_norm_fwd_s2_d1",
+      "path": "run/150Test_TS_predict_20261030/087_layer_norm_fwd/087_layer_norm_fwd_s2_d1/runs/v1_m2_full_20261104_04910626/attempts/layer01",
+      "input_freeze_sha256": "d6cb3885fa0f4d7e63c681b71af58d8c28d9097f88d328ecbe7f62821a44868c",
+      "files": {
+        "execution_ir.json": "5bb28495b856b851655612604edc8ba160fd020d1b83c7295feb32362ffe1be5",
+        "cost_policy.json": "ebe686064eb18dbd3baaf53d2aec89c476d42324d1a5366996fee129ad07f5b8"
+      },
+      "candidate_status": "new_complete_candidate",
+      "source_revision": "6976ed44bb3a1f415a62db61292f9341e7530dfa95f192e9391d2288e3bdfc88"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "scope": {
+    "LDST": "require each original LDST service equal its SMEM proxy; preserve original leaf/resource records but no fourth pipeline stage",
+    "baseline_index_sha256": "c94ea4bc4c5c1add2e4d0fef4aee715c920a6ffa64303ed52652ec5dcaf03788",
+    "evidence": "fresh hash-pinned multi-source reader/extract/audit; reconstruct source rasterization2DRow10 and uniform source operands; verify exact equality to prior stage3, never revert known corrections based on APE",
+    "forbidden": [
+      "GPU",
+      "new measurement/JIT/build/install",
+      "publish current/index",
+      "delete history/cache/old evidence",
+      "resume stopped new-shape or Pow/L2 work"
+    ],
+    "freeze": "all8 prepared and source/code/config frozen before first analyze; all8 outputs/replays frozen before compare; retain regressions",
+    "hypothesis": "reuse existing whole_tile_three_stage_pipeline engine, exactly initial A/B once plus next A/B per k_loop, no inter-K or barrier/compute overlap",
+    "no_assumption_is_compiler_fact": true,
+    "no_target_fit": true,
+    "recurrence": "C[i,r]=max(C[i-1,r],C[i,r-1])+S[i,r]; all boundary C=0; two tasks A/B, stages DDR,L2,SMEM",
+    "run_id": "bmm_three_stage4_20261114_50055654",
+    "schema": "c500.bmm-whole-tile-three-stage-policy/1",
+    "scope": "114 original4 only; original current comparison plus4 fresh evidence-corrected controls and4 pipeline candidates",
+    "unchanged": [
+      "all target-independent architecture numeric costs",
+      "all math/dtype/counts/bytes/loop/barrier and completion constraints",
+      "all original cache identities except source-justified mapping correction",
+      "Options/Context and cache rates between corrected/control and pipeline"
+    ],
+    "variants": [
+      "evidence_corrected",
+      "three_stage"
+    ]
+  },
+  "status": "source audited original-only candidate; physical pipeline explicitly hypothetical",
+  "variant": "three_stage"
+}

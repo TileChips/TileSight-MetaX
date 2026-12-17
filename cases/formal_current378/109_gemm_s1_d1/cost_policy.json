@@ -1,0 +1,22 @@
+{
+  "model_hypothesis": {
+    "LDST": "existing SMEM-port proxy must equal SMEM service per move; retain demand, no extra fourth stage",
+    "cases": 4,
+    "formula": "aDDR + max(aL2+aSMEM, aL2+bL2, bDDR+bL2) + bSMEM",
+    "guard": "reject unknown resource, negative/nonfinite service, independent LDST cost, or original completion bound not satisfied by own three-stage sum",
+    "model_hypothesis_not_compiler_fact": true,
+    "no_GPU_or_new_measurement": true,
+    "not_fixed_388ns": "derive from each case own original service values, no target fit",
+    "ordering": "whole tile finishes each stage before next stage; each stage A then B; no inter-k-loop overlap",
+    "publish": "user authorized after four new frozen inputs, actual CPU/replay and comparison; move old current to history and new payload to current, zero payload copying/deletion",
+    "schema": "c500.whole-tile-three-stage-policy/1",
+    "strict_blind": "FAIL_NOT_CERTIFIABLE/nonblind_engineering_hypothesis",
+    "unchanged": [
+      "full Options/Context/architecture",
+      "all op work/count/bytes/cost_groups and cache report",
+      "original IR, k112, barriers and all other costs"
+    ]
+  },
+  "original_cost_policy_unchanged": true,
+  "version": "c500.m2.fixed/1"
+}

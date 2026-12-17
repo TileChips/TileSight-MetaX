@@ -1,0 +1,290 @@
+{
+  "schema": "tilesight.program/1",
+  "name": "case_212",
+  "launches": [
+    {
+      "name": "launch_00",
+      "body": {
+        "type": "Sequence",
+        "name": null,
+        "children": [
+          {
+            "op_id": "r0000_l1_global_to_register",
+            "actor": "compute",
+            "reads": [],
+            "writes": [],
+            "timing": null,
+            "latency_extra_s": null,
+            "metadata": {
+              "policy": "c500.compiled-source-projection/1",
+              "source_line": 1,
+              "source_ports": [
+                "llvm_inputs"
+              ]
+            },
+            "type": "Load",
+            "source": "global",
+            "destination": "register",
+            "engine": "ldst",
+            "access": null,
+            "bytes": 2304.0
+          },
+          {
+            "op_id": "r0000_l1_scalar",
+            "actor": "compute",
+            "reads": [],
+            "writes": [],
+            "timing": null,
+            "latency_extra_s": null,
+            "metadata": {
+              "policy": "c500.compiled-source-projection/1",
+              "source_line": 1
+            },
+            "type": "Compute",
+            "spec": {
+              "type": "ElementwiseOpSpec",
+              "op_id": "compiled.scalar",
+              "operands": [
+                {
+                  "name": "logical_inputs",
+                  "shape": [
+                    1
+                  ],
+                  "storage_dtype": "fp32",
+                  "access": "identity",
+                  "index_map": {}
+                }
+              ],
+              "result": {
+                "name": "logical_results",
+                "shape": [
+                  1
+                ],
+                "storage_dtype": "fp32"
+              },
+              "operations": [
+                {
+                  "op_class": "add",
+                  "count": 256.0,
+                  "engine": "cuda",
+                  "dtype": "fp32",
+                  "semantic_flops_per_op": 1.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "fcmp",
+                  "count": 1024.0,
+                  "engine": "cuda",
+                  "dtype": "fp16",
+                  "semantic_flops_per_op": 0.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "fmul",
+                  "count": 1024.0,
+                  "engine": "cuda",
+                  "dtype": "fp16",
+                  "semantic_flops_per_op": 0.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "lshr",
+                  "count": 128.0,
+                  "engine": "cuda",
+                  "dtype": "fp32",
+                  "semantic_flops_per_op": 0.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "select",
+                  "count": 1024.0,
+                  "engine": "cuda",
+                  "dtype": "fp32",
+                  "semantic_flops_per_op": 0.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "shl",
+                  "count": 384.0,
+                  "engine": "cuda",
+                  "dtype": "fp32",
+                  "semantic_flops_per_op": 0.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "udiv",
+                  "count": 128.0,
+                  "engine": "cuda",
+                  "dtype": "fp32",
+                  "semantic_flops_per_op": 0.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "urem",
+                  "count": 128.0,
+                  "engine": "cuda",
+                  "dtype": "fp32",
+                  "semantic_flops_per_op": 0.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "zext",
+                  "count": 256.0,
+                  "engine": "cuda",
+                  "dtype": "fp32",
+                  "semantic_flops_per_op": 0.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                }
+              ],
+              "compute_dtype": "fp32",
+              "accumulation_dtype": "fp32",
+              "attrs": {}
+            },
+            "engine": null,
+            "effective_fraction": 1.0
+          },
+          {
+            "op_id": "r0000_l1_register_to_global",
+            "actor": "compute",
+            "reads": [],
+            "writes": [],
+            "timing": null,
+            "latency_extra_s": null,
+            "metadata": {
+              "destination_ports": [
+                "llvm_outputs"
+              ],
+              "policy": "c500.compiled-source-projection/1",
+              "source_line": 1
+            },
+            "type": "Store",
+            "source": "register",
+            "destination": "global",
+            "engine": "ldst",
+            "access": null,
+            "bytes": 2048.0
+          }
+        ]
+      },
+      "work_axes": [
+        {
+          "name": "z",
+          "extent": 1
+        },
+        {
+          "name": "y",
+          "extent": 1
+        },
+        {
+          "name": "x",
+          "extent": 784
+        }
+      ],
+      "threads": 128,
+      "grid": [
+        784,
+        1,
+        1
+      ],
+      "cluster": [
+        1,
+        1,
+        1
+      ],
+      "residency": 1,
+      "work_units": null,
+      "scheduler": "static_dispatch",
+      "dispatch_order": "linear_block_id",
+      "requires_arch": [],
+      "metadata": {
+        "block_xyz": [
+          128,
+          1,
+          1
+        ],
+        "policy": "c500.compiled-source-projection/1",
+        "source": "main_kernel"
+      },
+      "cta_schedule": {
+        "sm_count": 104,
+        "resident_limit": 16,
+        "phase_ids": [
+          "r0000_l1_global_to_register",
+          "r0000_l1_scalar",
+          "r0000_l1_register_to_global"
+        ],
+        "cache_ctas": [],
+        "stripe_orders": [
+          [
+            7,
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              2,
+              2,
+              3,
+              2,
+              3,
+              3,
+              4,
+              4,
+              5,
+              4,
+              5,
+              5,
+              6,
+              6,
+              6
+            ]
+          ],
+          [
+            8,
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              2,
+              2,
+              3,
+              2,
+              3,
+              3,
+              4,
+              4,
+              5,
+              4,
+              5,
+              5,
+              6,
+              6,
+              7,
+              6,
+              7,
+              7
+            ]
+          ]
+        ]
+      },
+      "buffers": [],
+      "storage_groups": []
+    }
+  ],
+  "edges": [],
+  "metadata": {}
+}

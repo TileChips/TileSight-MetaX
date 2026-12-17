@@ -1,0 +1,99 @@
+{
+  "coverage_policy": [
+    "original public shapes/dtypes only",
+    "hardware lane remap and actual scalar traffic independently audited",
+    "finite-input loop work policy is explicit, not original dynamic path"
+  ],
+  "family": {
+    "candidates": [
+      "m2.conditional_pow_public_helpers@1"
+    ],
+    "reasons": [
+      "m2.conditional_pow_public_helpers@1: target/version/signature/type/participation and structural features matched; implemented"
+    ],
+    "schema": "ts-c500.rule-registry/1.0",
+    "status": "matched"
+  },
+  "family_rules": [
+    {
+      "count_formula": "thread, unrolled lane and serial helper trip domains separate",
+      "count_unit": "fixed native instruction equivalents, no target timing",
+      "evidence": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "PrimFunc",
+          "origin": "static_parse",
+          "sha256": "2c50946307794f4447518c39481e03a5d1c806a759a252ac851eefc5dd56178f"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "kernel flat_main_kernel",
+          "origin": "static_parse",
+          "sha256": "af778e8c547188592715a5e7cbd7733d86ccd0fed42a6b85e50b422bf170644b"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "define @flat_main_kernel",
+          "origin": "static_parse",
+          "sha256": "d2b1f06b5115410ab4b0416ac73f6ccb41f456adab09dca42c18449479e2c3b4"
+        }
+      ],
+      "id": "m2.conditional_pow_public_helpers",
+      "implementation_status": "implemented",
+      "input_types": [
+        "bf16",
+        "bf16"
+      ],
+      "kind": "family",
+      "macro_group": null,
+      "mathematical_semantics": "original conditional Pow with source-to-hardware lane bijection; full native helper CFG/carry retained",
+      "memory_semantics": "one B scalar then conditional A scalar and one output scalar per hardware lane; no fictitious contiguous4 or held-B load",
+      "output_types": [
+        "bf16"
+      ],
+      "representation": null,
+      "support": {
+        "compiler_versions": [
+          "LLVM19.1.3/TileLang0.1.13+maca.gitee99db66"
+        ],
+        "dtypes": [
+          "bf16"
+        ],
+        "forbidden_features": [],
+        "participation": [
+          "cta"
+        ],
+        "required_features": [
+          "actual_scalar_stride128",
+          "source_lane_bijection",
+          "conditional_A_load",
+          "four_actual_exponent_loads",
+          "qualified_public_helper_CFG"
+        ],
+        "signatures": [
+          "conditional-pow-direct-broadcast"
+        ],
+        "target": "mxc-metax-macahca"
+      },
+      "synchronization_semantics": "no CTA sync; native while loops projected explicitly",
+      "version": "1"
+    }
+  ],
+  "intrinsic_rules": [],
+  "intrinsics": [],
+  "schema": "ts-c500.production-rules/3",
+  "selected_plugin": "conditional_pow_public_helpers",
+  "structural_features": [
+    "actual_scalar_stride128",
+    "source_lane_bijection",
+    "conditional_A_load",
+    "four_actual_exponent_loads",
+    "qualified_public_helper_CFG"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "kernels": [
+    {
+      "class": "TruncFwdKernel",
+      "config": {
+        "strategy": "register_copy",
+        "threads": 128,
+        "num_per_thread": 4
+      }
+    }
+  ],
+  "threads": 128,
+  "num_per_thread": 4,
+  "num_per_thread_source": "resolved official constructor config + archived compilation evidence,not an MCPTI field",
+  "resources": {
+    "grid_x": 32768,
+    "grid_y": 1,
+    "grid_z": 1,
+    "block_x": 128,
+    "block_y": 1,
+    "block_z": 1,
+    "registers_per_thread": 6,
+    "static_shared_memory_bytes": 0,
+    "dynamic_shared_memory_bytes": 0,
+    "threads": 128,
+    "source": "direct MCPTI ActivityKernel8 fields;threads=product(block dimensions)"
+  },
+  "default_dispatch": false,
+  "explicit_planned_config_verified": true,
+  "planned_configuration": {
+    "kernel": "TruncFwdKernel",
+    "stages": [
+      {
+        "stage": "core",
+        "threads": 128,
+        "num_per_thread": 4,
+        "parameters": {
+          "strategy": "register_copy",
+          "threads": 128,
+          "num_per_thread": 4
+        }
+      }
+    ],
+    "tune": false,
+    "mode": "explicit_fixed_experiment_config_not_library_default",
+    "enforcement": "实验侧已有Kernel构造/config或factory参数适配；不改数学源码；编译后核对实际launcher。若参数被忽略/分派漂移/拒绝则停止该case，不静默回退。",
+    "notes": []
+  },
+  "configuration_changed_from_plan": false
+}

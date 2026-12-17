@@ -1,0 +1,7 @@
+# 028_ceil_s1_d1 正式预测与新实测
+
+预测 68.329134129 μs；新正式核心kernel P50 68.352000000 μs；APE 0.033453%。
+
+实测批次measurement_l2_20261109_71d0ec89，来源协作者表格E列，MCPTI-backed Kineto Activity核心P50，逐轮32MiB容量驱逐在计时范围之外；样本100为来源声明，本地新raw样本0，不冒称原生ActivityKernel8独立复核。整次Op包络仅保存不用于本APE。
+
+预测Program/latency及全部原科学JSON/冻结不变，未重新analyze或调参。旧measurement_evidence和旧comparison保存为旧批次输入/重放证据；当前正式入口为measurement_current、comparison_current及全局current_prediction_index.json。

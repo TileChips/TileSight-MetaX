@@ -1,0 +1,119 @@
+{
+  "kernels": [
+    {
+      "class": "Conv3dNdhwcKernel",
+      "config": {
+        "block_m": 64,
+        "block_n": 256,
+        "block_k": 32,
+        "num_stages": 1,
+        "threads": 256,
+        "enable_rasterization": true
+      }
+    }
+  ],
+  "threads": 256,
+  "compiled_threads": 256,
+  "num_per_thread": null,
+  "num_per_thread_source": "resolved official constructor config;not an MCPTI field",
+  "resources": {
+    "grid_x": 1,
+    "grid_y": 49,
+    "grid_z": 1,
+    "block_x": 256,
+    "block_y": 1,
+    "block_z": 1,
+    "registers_per_thread": 128,
+    "static_shared_memory_bytes": 0,
+    "dynamic_shared_memory_bytes": 32768,
+    "threads": 256,
+    "source": "direct MCPTI ActivityKernel8 fields;threads=product(block dimensions)"
+  },
+  "observation_phase": "100_formal_MCPTI_samples_verified",
+  "default_dispatch": true,
+  "explicit_planned_config_verified": false,
+  "approved_effective_config_verified": true,
+  "approved_group": "E",
+  "planned_configuration": {
+    "kernel": "Conv3dKernel",
+    "stages": [
+      {
+        "stage": "core",
+        "threads": 128,
+        "num_per_thread": null,
+        "parameters": {
+          "block_m": 64,
+          "block_n": 64,
+          "block_k": 64,
+          "num_stages": 1,
+          "threads": 128,
+          "enable_rasterization": true
+        }
+      }
+    ],
+    "tune": false,
+    "mode": "explicit_fixed_experiment_config_not_library_default",
+    "enforcement": "实验侧已有Kernel构造/config或factory参数适配；不改数学源码；编译后核对实际launcher。若参数被忽略/分派漂移/拒绝则停止该case，不静默回退。",
+    "notes": []
+  },
+  "configuration_changed_from_plan": true,
+  "configuration_differences": {
+    "kernel_class": {
+      "planned": "Conv3dKernel",
+      "actual": "Conv3dNdhwcKernel"
+    },
+    "block_k": {
+      "planned": 64,
+      "actual": 32
+    },
+    "block_n": {
+      "planned": 64,
+      "actual": 256
+    },
+    "threads": {
+      "planned": 128,
+      "actual": 256
+    }
+  },
+  "tile_configuration": {
+    "block_m": 64,
+    "block_n": 256,
+    "block_k": 32,
+    "num_stages": 1
+  },
+  "core_symbol": "_conv3d_ndhwc_bias_main_kernel_2",
+  "compiled_activity_roles": [
+    {
+      "symbol": "_conv3d_ndhwc_bias_main_kernel",
+      "compiled_threads": 256,
+      "source": "/data/c500_10/c500_64gb/c500_learning/run/150TestCASES_C500_20261029/131_conv3d/131_conv3d_s2_d2/runs/supplement_AE_20261029/compilation/compile_00/compile_input.maca",
+      "definition_line": 12,
+      "matrix_arithmetic": false,
+      "role": "auxiliary_layout"
+    },
+    {
+      "symbol": "_conv3d_ndhwc_bias_main_kernel_1",
+      "compiled_threads": 256,
+      "source": "/data/c500_10/c500_64gb/c500_learning/run/150TestCASES_C500_20261029/131_conv3d/131_conv3d_s2_d2/runs/supplement_AE_20261029/compilation/compile_00/compile_input.maca",
+      "definition_line": 18,
+      "matrix_arithmetic": false,
+      "role": "auxiliary_layout"
+    },
+    {
+      "symbol": "_conv3d_ndhwc_bias_main_kernel_2",
+      "compiled_threads": 256,
+      "source": "/data/c500_10/c500_64gb/c500_learning/run/150TestCASES_C500_20261029/131_conv3d/131_conv3d_s2_d2/runs/supplement_AE_20261029/compilation/compile_00/compile_input.maca",
+      "definition_line": 26,
+      "matrix_arithmetic": true,
+      "role": "core"
+    },
+    {
+      "symbol": "_conv3d_ndhwc_bias_main_kernel_3",
+      "compiled_threads": 256,
+      "source": "/data/c500_10/c500_64gb/c500_learning/run/150TestCASES_C500_20261029/131_conv3d/131_conv3d_s2_d2/runs/supplement_AE_20261029/compilation/compile_00/compile_input.maca",
+      "definition_line": 168,
+      "matrix_arithmetic": false,
+      "role": "auxiliary_layout"
+    }
+  ]
+}

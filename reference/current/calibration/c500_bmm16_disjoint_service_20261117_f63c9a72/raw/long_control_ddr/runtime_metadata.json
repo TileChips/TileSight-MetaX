@@ -1,0 +1,20 @@
+{
+  "kind": "ddr",
+  "launch_ctas": 16,
+  "threads_per_cta": 256,
+  "bytes_per_thread_load": 16,
+  "independent_load_unroll": 4,
+  "warmup": 500,
+  "samples": 100,
+  "l2_repeats": 512,
+  "logical_read_bytes_per_sample": 272629760,
+  "device_name": "MetaX C500",
+  "device_uuid": "5a564945-9f1f-956d-beca-53271999d71f",
+  "multiprocessor_count": 104,
+  "warp_size": 64,
+  "l2_bytes": 8388608,
+  "registers_per_thread_runtime": 44,
+  "static_shared_bytes_runtime": 0,
+  "local_bytes_runtime": 0,
+  "numerical_valid": true
+}

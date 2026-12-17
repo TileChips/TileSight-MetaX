@@ -1,0 +1,78 @@
+[
+  {
+    "actual_active_AP": 8,
+    "batch_P50_us": [
+      3.584,
+      3.584,
+      3.584
+    ],
+    "cache": "cold",
+    "effective_GBps": 14.071428571428571,
+    "launch_CTAs": 8,
+    "p10_us": 3.584,
+    "p50_us": 3.584,
+    "p90_us": 3.84,
+    "requested_bytes": 50432,
+    "samples": 300,
+    "shape": 1,
+    "threads": 128,
+    "unique_read_bytes": 50432
+  },
+  {
+    "actual_active_AP": 8,
+    "batch_P50_us": [
+      3.328,
+      3.328,
+      2.816
+    ],
+    "cache": "hot",
+    "effective_GBps": 16.416666666666668,
+    "launch_CTAs": 8,
+    "p10_us": 2.56,
+    "p50_us": 3.072,
+    "p90_us": 3.328,
+    "requested_bytes": 50432,
+    "samples": 300,
+    "shape": 1,
+    "threads": 128,
+    "unique_read_bytes": 50432
+  },
+  {
+    "actual_active_AP": 64,
+    "batch_P50_us": [
+      4.096,
+      4.096,
+      4.096
+    ],
+    "cache": "cold",
+    "effective_GBps": 98.5,
+    "launch_CTAs": 64,
+    "p10_us": 3.84,
+    "p50_us": 4.096,
+    "p90_us": 4.352,
+    "requested_bytes": 403456,
+    "samples": 300,
+    "shape": 2,
+    "threads": 128,
+    "unique_read_bytes": 403456
+  },
+  {
+    "actual_active_AP": 64,
+    "batch_P50_us": [
+      3.328,
+      3.328,
+      3.328
+    ],
+    "cache": "hot",
+    "effective_GBps": 121.23076923076923,
+    "launch_CTAs": 64,
+    "p10_us": 3.072,
+    "p50_us": 3.328,
+    "p90_us": 3.328,
+    "requested_bytes": 403456,
+    "samples": 300,
+    "shape": 2,
+    "threads": 128,
+    "unique_read_bytes": 403456
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "by_family": {
+    "All": {
+      "candidate": {
+        "MAPE_percent": 15.062036181373458,
+        "cases": 50,
+        "geomean_APE_percent": 6.814620620078528,
+        "median_APE_percent": 7.2324835635249904
+      },
+      "collaborator": {
+        "MAPE_percent": 15.062036181373456,
+        "cases": 50,
+        "geomean_APE_percent": 6.814620620078522,
+        "median_APE_percent": 7.23248356352499
+      }
+    },
+    "Elementwise": {
+      "candidate": {
+        "MAPE_percent": 4.904094414178596,
+        "cases": 16,
+        "geomean_APE_percent": 3.4505699696333165,
+        "median_APE_percent": 2.7030226105732957
+      },
+      "collaborator": {
+        "MAPE_percent": 4.904094414178596,
+        "cases": 16,
+        "geomean_APE_percent": 3.4505699696333125,
+        "median_APE_percent": 2.7030226105732957
+      }
+    },
+    "Reduction": {
+      "candidate": {
+        "MAPE_percent": 19.842244071818097,
+        "cases": 34,
+        "geomean_APE_percent": 9.38694846322955,
+        "median_APE_percent": 9.431442453829906
+      },
+      "collaborator": {
+        "MAPE_percent": 19.842244071818097,
+        "cases": 34,
+        "geomean_APE_percent": 9.386948463229542,
+        "median_APE_percent": 9.431442453829906
+      }
+    }
+  },
+  "candidate_378_on_local_baseline": {
+    "MAPE_percent": 29.84580143887693,
+    "cases": 378,
+    "geomean_APE_percent": 16.513249826052732,
+    "median_APE_percent": 22.1279887416056
+  },
+  "candidate_cases": 50,
+  "identical_replay_pairs": 150,
+  "launch_delta_us": 2.5590829749474158,
+  "max_APE_difference_pp": 2.1760371282653068e-14,
+  "max_prediction_difference_us": 3.552713678800501e-15,
+  "published_378": {
+    "MAPE_percent": 33.43799301651442,
+    "cases": 378,
+    "geomean_APE_percent": 19.692673339044806,
+    "median_APE_percent": 26.48787969459181
+  },
+  "published_index_sha256": "41d7d87021e1feaa99e64352d370475a1dde135b652913467a8cd58453eaf04a"
+}

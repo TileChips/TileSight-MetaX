@@ -1,0 +1,54 @@
+{
+  "assumptions": {
+    "address": "byte-flow projection; address-generation issue and final ISA unknown",
+    "control": "full source finite-bound searches; one first-hit assignment amortized per full search; absent-hit and actual trips unknown",
+    "global": "cold miss/no RFO/no transaction amplification",
+    "initialization": "positive FP32-equivalent logical value materialization proxy; source constants not claimed as retained LLVM instruction counts",
+    "residency": "official auto default1; logical registers not physical occupancy",
+    "rounding": "native LLVM packing/CSR support grouped; not final machine instruction timing"
+  },
+  "explicit_capacities": [],
+  "frozen_before_analyze": true,
+  "latency_entries": [
+    {
+      "arch": "*",
+      "clock_domain": "sm",
+      "condition": "",
+      "destination": "*",
+      "dtype": "*",
+      "engine": "*",
+      "kind": "sync",
+      "latency": 16.000488,
+      "measured_quantity": "completion_latency",
+      "op_class": "*",
+      "size_class": "*",
+      "source": "*",
+      "source_file": "unchanged official C500.barrier_latency_cycles; barrier-only validated domain",
+      "unit": "cycle"
+    },
+    {
+      "arch": "*",
+      "clock_domain": "sm",
+      "condition": "",
+      "destination": "register",
+      "dtype": "*",
+      "engine": "ldst",
+      "kind": "load",
+      "latency": 60.0,
+      "measured_quantity": "completion_latency",
+      "op_class": "*",
+      "size_class": "*",
+      "source": "smem",
+      "source_file": "unchanged official C500.shared_memory_latency_cycles; logical SMEM read proxy",
+      "unit": "cycle"
+    }
+  ],
+  "native": {
+    "matrix": "official GemmOpSpec tensor compute-only; explicit source shared Loads own memory service",
+    "memory": "issued logical bytes at unchanged independent canonical C500 native capacities",
+    "scalar": "native cuda FP16/FP32 throughput with generic FMA-peak /2 exactly once; integer/control/copy/codec positive FP32 issue proxy"
+  },
+  "support": "current original configuration after three independent audits; typed native scalar/SFU demands where present; actual barrier/SMEM rows only; no fixed all-Compute issue floor",
+  "target_timing_used": false,
+  "version": "c500.m2.fixed/1"
+}

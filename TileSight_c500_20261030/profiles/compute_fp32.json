@@ -1,0 +1,79 @@
+{
+  "clock_hz": 1125000000,
+  "domain": "xcore1000 FP32, full warps, equal length independent register chains, native basic instructions, default rounding, normal operands. Slope excludes loop control and dependencies outside the priced operation.",
+  "evidence": {
+    "ISSUE.md": "6120f633d1e7259188a22f4c6b335083d0ae44f2fea1c074c7642a4ebae816f1",
+    "code.csv": "8d04514292a64d4aac0211d32772d8529514b03fc53203eead50bcf49685050e",
+    "long_contention.csv": "6a7dbf1e260581d8d4426779c821973d324479242c344d0b6ded6cdf46d8805f",
+    "overlap/PROTOCOL.md": "dd9a070c3f3aa19c6d02adddda01dc56c429c9fd874b2c72bc00b461a3231793",
+    "overlap/build01/kernels.mcbin": "371244ba639a89283a3cebe4003231ca8eb533b3690d7ae76c24a9258c2f6d23",
+    "overlap/interactions.csv": "90b9953621a2a377c32d188e68311971018e768dde8be7f81895fff6209b1ecd",
+    "overlap/measure01/readings.sha256": "426d6996812bc2788155df24d8036e30a9a1a210930dd87dd758b12a43af55ad",
+    "probe/PROTOCOL.md": "e72fedcd929207f3aef79e2413a6b4ff85f4084f24c59364a8166fd00548d0a9",
+    "probe/build01/kernels.mcbin": "79a31085c2d333e974b45a40e87a024e6405470fcea7a01ed51144021d3e3875",
+    "probe/build01/kernels.mir": "889b52ba56ec902cac3374c15fdce3f0d27216a7dabda0f6a2a906ca684bc4bb",
+    "probe/measure01/readings.sha256": "28d3d1caf03895c87ca4d73f91dd716774d1c2ccdfdaf058cd5e4bc3bd0ef651",
+    "reverse/measure01/readings.sha256": "2e977062c6aaeb34679497b475b18c519d6b6914d0deede366dec930b84f3764",
+    "reverse/predictions.sha256": "3007ba3824f805a22e21a9ac80d73003f9636e7a8684fc877b0c22810dd9805a",
+    "reverse_match.csv": "5230f0fd41a0b4237d7a5d03363aaa6924fdf08bef3cfa906a11cf44c00d693a",
+    "samples.csv": "7632a0bfea7f91edc053bce896554c851245eea34550c4c394a491a49b2e954d",
+    "sfu/PROTOCOL.md": "6e5c0a038cbec22db7aa311a50f3b8a07209852566245f109e704571ba98e7ee",
+    "sfu/build01/kernels.mcbin": "32558557601ab9097e84fdcfd96b26c6d4f5b856a94a80028c09db411923c4ca",
+    "sfu/build01/kernels.mir": "7cfaacde29e9ee25efbaf713fdba6a3798be75081d606a5ab53285fc008cdeed",
+    "sfu/measure01/readings.sha256": "c2b2162ca1857b1e19723fdac27b8f505b87c3197db51770ae61c1efdd4e8d5d",
+    "shared_summary.csv": "5640c8d876368fa2185cee20119355b69ffb1b5c155a17e5096cfbf8f5f9f5fd",
+    "slopes.csv": "bcce554361fd88618a9d450ff6880ee1d218916127e13e83dcdc57b5447e415e"
+  },
+  "instructions_per_lane": [
+    16,
+    64
+  ],
+  "method": "MCPTI Kernel8 median time at N=176 minus N=48 per CTA iteration. Slope from K=64 minus 16 divided by 48. Chain and warp issue cycles per lane instruction at 104 CTAs, 64/128 threads, width 1 and 8 respectively. Service per warp instruction at 1664 CTAs, 128/256/512 threads and width 4/8. Median across shapes.",
+  "model": "c500-fp32-register/1",
+  "parameters": {
+    "ADD_F32": {
+      "chain_cycles": 4.0546875,
+      "warp_issue_cycles": 3.9609375,
+      "warp_service_cycles": 1.00048828125
+    },
+    "FMA_F32": {
+      "chain_cycles": 4.0078125,
+      "warp_issue_cycles": 4.03125,
+      "warp_service_cycles": 0.999847412109375
+    },
+    "MUL_F32": {
+      "chain_cycles": 3.984375,
+      "warp_issue_cycles": 4.0078125,
+      "warp_service_cycles": 1.00048828125
+    },
+    "RCP_F32": {
+      "chain_cycles": 20.02734375,
+      "warp_issue_cycles": 15.984375,
+      "warp_service_cycles": 4.00103759765625
+    },
+    "RSQ_F32": {
+      "chain_cycles": 20.015625,
+      "warp_issue_cycles": 15.9609375,
+      "warp_service_cycles": 4.00103759765625
+    }
+  },
+  "shared_service": {
+    "domain": "Fully bound serial pair of one native FP32 ALU chain and one RCP/RSQ chain inside a loop. One shared service constraint. No assertion of identical physical pipelines.",
+    "model": "c500-fp32-shared/1",
+    "resource": "c500_fp32_issue"
+  },
+  "sm_count": 104,
+  "threads": [
+    64,
+    128,
+    256,
+    512
+  ],
+  "warp_size": 64,
+  "widths": [
+    1,
+    2,
+    4,
+    8
+  ]
+}

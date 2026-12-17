@@ -1,0 +1,131 @@
+{
+  "schema": "ts-c500.rule-catalog/1.0",
+  "scope": "auditable descriptions and registry matching only; no production extractor or program lowering",
+  "rules": [
+    {
+      "id": "maca.llvm.mxc.barrier",
+      "version": "1.0",
+      "kind": "intrinsic",
+      "support": {
+        "target": "maca/xcore1000",
+        "compiler_versions": [
+          "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3/mxcc6477545d4d"
+        ],
+        "signatures": [
+          "void llvm.mxc.barrier()"
+        ],
+        "dtypes": [
+          "void"
+        ],
+        "participation": [
+          "cta128"
+        ],
+        "required_features": [
+          "direct_call:llvm.mxc.barrier"
+        ],
+        "forbidden_features": []
+      },
+      "input_types": [
+        "void"
+      ],
+      "output_types": [
+        "void"
+      ],
+      "mathematical_semantics": "no scalar arithmetic",
+      "memory_semantics": "CTA shared-memory synchronization; detailed target memory-order certification pending",
+      "synchronization_semantics": "one collective barrier invocation across participating CTA threads; not lane count",
+      "count_formula": "1 barrier_round per site per enclosing serial invocation",
+      "count_unit": "barrier_rounds",
+      "evidence": [
+        {
+          "artifact_id": "run/150Test_TS_predict_20261030/074_cumsum/074_cumsum_s1_d1/runs/static_20261030_9e91a1e4/ir/compile_00/kernel.ll",
+          "sha256": "12236a288860c76d6fbc83d3aa02744e1bb2d239984cc6d8ef781f55c2b7015d",
+          "layer": "llvm",
+          "locator": "calls at lines205,1718; declaration1741",
+          "compile_instance": "archived compile_00 / jit_00; descriptor evidence only",
+          "origin": "static_parse"
+        },
+        {
+          "artifact_id": "run/150Test_TS_predict_20261030/074_cumsum/074_cumsum_s1_d1/runs/static_20261030_9e91a1e4/evidence/compilation/compile_00/compile_input.maca",
+          "sha256": "78350224ae2574ec3aadbea462fadfcbcfcaec227bdf085a9f546e1b7ff1e588",
+          "layer": "maca",
+          "locator": "__syncthreads sites within tile loop",
+          "compile_instance": "archived compile_00 / jit_00; descriptor evidence only",
+          "origin": "static_parse"
+        }
+      ],
+      "implementation_status": "contract_only",
+      "macro_group": null,
+      "representation": null
+    },
+    {
+      "id": "prefix.private_shared_carry",
+      "version": "1.0",
+      "kind": "family",
+      "support": {
+        "target": "maca/xcore1000",
+        "compiler_versions": [
+          "TileLang0.1.13+maca.gitee99db66/LLVM19.1.3/mxcc6477545d4d"
+        ],
+        "signatures": [
+          "void prefix_kernel(ptr<fp16>,ptr<fp16>)"
+        ],
+        "dtypes": [
+          "fp16"
+        ],
+        "participation": [
+          "cta128"
+        ],
+        "required_features": [
+          "tile_serial",
+          "dependent_prefix",
+          "cross_tile_carry",
+          "thread_repeated_prefix",
+          "shared_exchange",
+          "two_barrier_sites_per_tile"
+        ],
+        "forbidden_features": []
+      },
+      "input_types": [
+        "fp16"
+      ],
+      "output_types": [
+        "fp16"
+      ],
+      "mathematical_semantics": "prefix recurrence with cross-tile carried value; math/work/pricing types extracted separately",
+      "memory_semantics": "shared exchange and thread0 output; addresses not inferred by descriptor",
+      "synchronization_semantics": "two barrier rounds per tile serial invocation",
+      "count_formula": "per_invocation * serial_domains * participation * vector_width * active_mask; each dimension once",
+      "count_unit": "scalar_evaluations",
+      "evidence": [
+        {
+          "artifact_id": "run/150Test_TS_predict_20261030/074_cumsum/074_cumsum_s1_d1/runs/static_20261030_9e91a1e4/evidence/compilation/jit_00/tir.py",
+          "sha256": "4a4d843ec66b3446825732dec7d4fdab566bf75214e81e859a32e08734406238",
+          "layer": "tir",
+          "locator": "tile loop/prefix/carry source organization",
+          "compile_instance": "archived compile_00 / jit_00; descriptor evidence only",
+          "origin": "static_parse"
+        },
+        {
+          "artifact_id": "run/150Test_TS_predict_20261030/074_cumsum/074_cumsum_s1_d1/runs/static_20261030_9e91a1e4/evidence/compilation/compile_00/compile_input.maca",
+          "sha256": "78350224ae2574ec3aadbea462fadfcbcfcaec227bdf085a9f546e1b7ff1e588",
+          "layer": "maca",
+          "locator": "tile shared exchange, duplicated thread work and two barrier sites",
+          "compile_instance": "archived compile_00 / jit_00; descriptor evidence only",
+          "origin": "static_parse"
+        },
+        {
+          "artifact_id": "run/150Test_TS_predict_20261030/074_cumsum/074_cumsum_s1_d1/runs/static_20261030_9e91a1e4/ir/compile_00/kernel.ll",
+          "sha256": "12236a288860c76d6fbc83d3aa02744e1bb2d239984cc6d8ef781f55c2b7015d",
+          "layer": "llvm",
+          "locator": "phi/carry/prefix and retained barriers",
+          "compile_instance": "archived compile_00 / jit_00; descriptor evidence only",
+          "origin": "static_parse"
+        }
+      ],
+      "implementation_status": "contract_only",
+      "macro_group": null,
+      "representation": null
+    }
+  ]
+}

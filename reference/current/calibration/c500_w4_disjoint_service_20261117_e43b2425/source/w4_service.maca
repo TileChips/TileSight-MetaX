@@ -1,0 +1,81 @@
+#include <mcr/mc_runtime.h>
+#include <cstdint>
+#include <cstdio>
+#include <cstdlib>
+#include <dlfcn.h>
+#include <fstream>
+#include <string>
+#include <vector>
+#include <ctime>
+using V16=unsigned long long __attribute__((ext_vector_type(2)));
+constexpr int THREADS=128;
+constexpr size_t EVICT_BYTES=64ULL<<20;
+#define CHECK(x) do{auto e=(x);if(e!=mcSuccess){fprintf(stderr,"runtime_error line=%d %s: %s\n",__LINE__,#x,mcGetErrorString(e));exit(2);}}while(0)
+static void stage(const char*s){timespec t{};clock_gettime(CLOCK_MONOTONIC,&t);fprintf(stderr,"stage=%s monotonic_ns=%llu\n",s,(unsigned long long)t.tv_sec*1000000000ULL+t.tv_nsec);fflush(stderr);}
+__host__ __device__ static unsigned long long word(unsigned i,unsigned seed){return (i*0x9e3779b97f4a7c15ULL)^((seed+0x94d049bb133111ebULL)*(i+1ULL));}
+__host__ __device__ static V16 payload(unsigned i,unsigned seed){return V16{word(i,seed),word(i+31,seed+17)};}
+template<int S> __device__ unsigned cta(){return blockIdx.x+(S==1?2:8)*blockIdx.y;}
+__global__ void initialize(V16*a,V16*p,unsigned*s,unsigned char*z,V16*scratch,unsigned av,unsigned pv,unsigned sv){
+ unsigned t=blockIdx.x*blockDim.x+threadIdx.x,step=gridDim.x*blockDim.x;
+ for(unsigned i=t;i<av;i+=step)a[i]=payload(i,123);
+ for(unsigned i=t;i<pv;i+=step)p[i]=payload(i,456);
+ for(unsigned i=t;i<sv;i+=step){s[i]=(unsigned)word(i,789);z[i]=(unsigned char)word(i,987);}
+ for(unsigned i=t;i<EVICT_BYTES/16;i+=step)scratch[i]=payload(i,135);
+}
+__global__ void evict(volatile V16*s){for(unsigned i=blockIdx.x*blockDim.x+threadIdx.x;i<EVICT_BYTES/16;i+=gridDim.x*blockDim.x){V16 v=s[i];s[i]=v^V16{3,7};}}
+// One original K128 step, private allocations per CTA; no target cross-CTA reuse.
+// S2 retains the original K-strided lane projections, with the other K absent.
+template<int S> __device__ __forceinline__ void read_body(const volatile V16*a,const volatile V16*p,const volatile unsigned*s,const volatile unsigned char*z,V16*out){
+ unsigned t=threadIdx.x,id=cta<S>(); V16 check={0,0};
+ #pragma unroll
+ for(unsigned i=0;i<2;i++){
+  unsigned offset=S==1?i*128+t:i*256+(t>>4)*32+(t&15);
+  check^=a[id*(S==1?256:512)+offset];
+ }
+ unsigned pi=S==1?t:(t>>2)*8+(t&3);
+ check^=p[id*(S==1?128:256)+pi];
+ if(t<32){unsigned si=id*(S==1?32:64)+t*(S==1?1:2);unsigned scale=s[si];unsigned char zero=z[si];check^=V16{scale,zero};}
+ // All lanes execute volatile loads. One 16B checksum/CTA is auxiliary output.
+ if(t==0)out[id]=check;
+}
+template<int S> __device__ __forceinline__ void hold(unsigned long long cycles,unsigned*counters){
+ if(!cycles)return;
+ if(threadIdx.x==0){unsigned n=atomicAdd(counters,1U)+1;atomicMax(counters+1,n);atomicAdd(counters+2,1U);}
+ __syncthreads();unsigned long long start=clock64(),v=(cta<S>()+1ULL)*(threadIdx.x+3ULL);
+ while(clock64()-start<cycles){v=v*2862933555777941757ULL+3037000493ULL;asm volatile("":"+r"(v));}
+ __syncthreads();if(threadIdx.x==0){counters[4+cta<S>()]=(unsigned)v;atomicAdd(counters+3,1U);atomicSub(counters,1U);}
+}
+template<int S> __global__ __launch_bounds__(128)
+void w4_service(const volatile V16*a,const volatile V16*p,const volatile unsigned*s,const volatile unsigned char*z,V16*out,unsigned long long cycles,unsigned*counters){read_body<S>(a,p,s,z,out);hold<S>(cycles,counters);}
+template<int S> __global__ __launch_bounds__(128)
+void w4_prewarm(const volatile V16*a,const volatile V16*p,const volatile unsigned*s,const volatile unsigned char*z,V16*out){read_body<S>(a,p,s,z,out);}
+struct Args{std::string mode,cache,trace,meta;int shape,warmup,samples;};
+template<int S> int run(const Args&x){
+ constexpr unsigned N=S==1?8:64,AV=N*(S==1?256:512),PV=N*(S==1?128:256),SV=N*(S==1?32:64),BYTES=N*6304;
+ mcDeviceProp_t prop{};CHECK(mcGetDeviceProperties(&prop,0));if(prop.multiProcessorCount!=104||prop.warpSize!=64)return 10;
+ V16 *a=nullptr,*p=nullptr,*out=nullptr,*scratch=nullptr;unsigned*s=nullptr,*counts=nullptr;unsigned char*z=nullptr;
+ stage("allocation:begin");CHECK(mcMalloc(&a,AV*16));CHECK(mcMalloc(&p,PV*16));CHECK(mcMalloc(&s,SV*4));CHECK(mcMalloc(&z,SV));CHECK(mcMalloc(&out,N*16));CHECK(mcMalloc(&scratch,EVICT_BYTES));
+ uintptr_t base[]={uintptr_t(a),uintptr_t(p),uintptr_t(s),uintptr_t(z)};size_t sizes[]={AV*16,PV*16,SV*4,SV};
+ for(unsigned i=0;i<4;i++)for(unsigned j=i+1;j<4;j++)if(!(base[i]+sizes[i]<=base[j]||base[j]+sizes[j]<=base[i]))return 15;
+ bool diagnostic=x.mode=="diagnostic";if(diagnostic){CHECK(mcMalloc(&counts,(N+4)*sizeof(unsigned)));CHECK(mcMemset(counts,0,(N+4)*sizeof(unsigned)));}
+ stage("allocation:end");initialize<<<416,256>>>(a,p,s,z,scratch,AV,PV,SV);CHECK(mcDeviceSynchronize());
+ auto clear=(int(*)())dlsym(RTLD_DEFAULT,"tilesight_mcpti_flush_and_clear");auto flush=(int(*)(const char*))dlsym(RTLD_DEFAULT,"tilesight_mcpti_flush_to_json");auto error=(const char*(*)())dlsym(RTLD_DEFAULT,"tilesight_mcpti_last_error");if(!clear||!flush||!error)return 11;
+ dim3 grid(S==1?2:8,S==1?4:8,1);auto pre=[&](){if(x.cache=="cold")evict<<<104,256>>>(scratch);else w4_prewarm<S><<<grid,THREADS>>>(a,p,s,z,out);};
+ auto launch=[&](){w4_service<S><<<grid,THREADS>>>(a,p,s,z,out,diagnostic?6000000000ULL:0ULL,counts);};
+ for(int i=0;i<x.warmup;i++){pre();launch();}CHECK(mcDeviceSynchronize());stage("warmup:complete");
+ if(clear()!=0||std::string(error())!="")return 12;
+ stage("target_batch:begin");for(int i=0;i<x.samples;i++){pre();if(diagnostic){CHECK(mcDeviceSynchronize());stage("diagnostic_target:begin");}launch();if(diagnostic)stage("diagnostic_target:enqueued");}
+ CHECK(mcGetLastError());CHECK(mcDeviceSynchronize());stage(diagnostic?"diagnostic_target:complete":"target_batch:complete");if(flush(x.trace.c_str())!=0||std::string(error())!="")return 13;
+ std::vector<V16>got(N);CHECK(mcMemcpy(got.data(),out,N*16,mcMemcpyDeviceToHost));bool valid=true;
+ for(unsigned id=0;id<N;id++){
+  V16 expected=payload(id*(S==1?256:512),123)^payload(id*(S==1?256:512)+(S==1?128:256),123)^payload(id*(S==1?128:256),456);
+  unsigned si=id*(S==1?32:64);expected^=V16{(unsigned)word(si,789),(unsigned char)word(si,987)};
+  valid=valid&&got[id][0]==expected[0]&&got[id][1]==expected[1];
+ }
+ mcFuncAttributes f{};CHECK(mcFuncGetAttributes(&f,(const void*)w4_service<S>));std::ofstream meta(x.meta);
+ meta<<"{\"shape\":"<<S<<",\"cache\":\""<<x.cache<<"\",\"diagnostic\":"<<(diagnostic?"true":"false")<<",\"launch_CTAs\":"<<N<<",\"grid\":["<<grid.x<<","<<grid.y<<",1],\"threads\":128,\"payload_logical_bytes\":"<<BYTES<<",\"unique_read_bytes\":"<<BYTES<<",\"aux_checksum_bytes\":"<<N*16<<",\"warmup\":"<<x.warmup<<",\"samples\":"<<x.samples<<",\"registers_per_thread\":"<<f.numRegs<<",\"shared_bytes\":"<<f.sharedSizeBytes<<",\"local_bytes\":"<<f.localSizeBytes<<",\"input_allocations_disjoint\":true,\"checksum_vectors_checked\":"<<N<<",\"numerical_valid\":"<<(valid?"true":"false")<<"}\n";
+ if(diagnostic){std::vector<unsigned>v(N+4);CHECK(mcMemcpy(v.data(),counts,v.size()*sizeof(unsigned),mcMemcpyDeviceToHost));printf("{\"running_after\":%u,\"peak_concurrent_CTAs\":%u,\"entered\":%u,\"completed\":%u}\n",v[0],v[1],v[2],v[3]);if(v[0]!=0||v[1]!=N||v[2]!=N||v[3]!=N)valid=false;CHECK(mcFree(counts));}
+ CHECK(mcFree(a));CHECK(mcFree(p));CHECK(mcFree(s));CHECK(mcFree(z));CHECK(mcFree(out));CHECK(mcFree(scratch));return valid?0:14;
+}
+int main(int argc,char**argv){stage("main:begin");if(argc!=8)return 1;CHECK(mcSetDevice(0));Args x{argv[1],argv[2],argv[6],argv[7],atoi(argv[3]),atoi(argv[4]),atoi(argv[5])};if(x.warmup<0||x.samples<=0)return 2;
+ if(x.shape==1)return run<1>(x);if(x.shape==2)return run<2>(x);return 3;}

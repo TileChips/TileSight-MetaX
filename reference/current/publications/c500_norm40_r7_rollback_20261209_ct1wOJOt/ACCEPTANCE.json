@@ -1,0 +1,58 @@
+{
+  "atomic_index_exchange": true,
+  "compared_objects": {
+    "candidate": 273,
+    "old": 830
+  },
+  "comparison_after": {
+    "all378": {
+      "MAPE_percent": 21.037741478474032,
+      "count": 378,
+      "geomean_APE_percent": 12.288070842544045,
+      "within20": 227,
+      "zero_APE_count": 0
+    },
+    "normalization40": {
+      "MAPE_percent": 26.614573532488254,
+      "count": 40,
+      "geomean_APE_percent": 17.028523457146072,
+      "within20": 18,
+      "zero_APE_count": 0
+    }
+  },
+  "comparison_before": {
+    "all378": {
+      "MAPE_percent": 19.720074564954395,
+      "count": 378,
+      "geomean_APE_percent": 0.0,
+      "within20": 240,
+      "zero_APE_count": 1
+    },
+    "normalization40": {
+      "MAPE_percent": 14.162621199727662,
+      "count": 40,
+      "geomean_APE_percent": 0.0,
+      "within20": 31,
+      "zero_APE_count": 1
+    }
+  },
+  "concurrent_other_changes_before_lock": [],
+  "disposition_reason": "待复核",
+  "finished_utc": "2026-12-09T08:48:17.523485+00:00",
+  "formal_replay_full_pairs": 120,
+  "formal_replay_processes": 40,
+  "measurement_bindings": 378,
+  "new_frozen_replay_full_pairs": 120,
+  "official_count": 40,
+  "official_index_sha256": "a3bb37314c05a99d86167bbeb653efb932a35a7abaeefdc2ceb7ce1a10bae934",
+  "old_packages_archived": 13,
+  "previous_index_archive": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/history/before_publish_c500_norm40_r7_rollback_20261209_ct1wOJOt/current_prediction_index.json",
+  "previous_index_sha256": "28aca9f617a8a10dcefbe710fc0665c5e394afa59d6a6dfed86db72ce181fa46",
+  "reused_in_place": 27,
+  "scope": "local-only",
+  "start_index_sha256": "28aca9f617a8a10dcefbe710fc0665c5e394afa59d6a6dfed86db72ce181fa46",
+  "status": "published_awaiting_review",
+  "strict_blind": "FAIL_NOT_CERTIFIABLE",
+  "unaffected_other_families": 338,
+  "unchanged_index_rows_and_current_paths": 365
+}

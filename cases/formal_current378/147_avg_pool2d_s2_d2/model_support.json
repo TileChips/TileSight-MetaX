@@ -1,0 +1,187 @@
+{
+  "math_holdouts": {
+    "estimator_or_policy_changed_after_validation": false,
+    "preparation_events": 6000,
+    "rejected": [],
+    "session_count": 6,
+    "summary": {
+      "d1_h0": {
+        "all": {
+          "previous_abs_error_us": 2.0469558786334128,
+          "updated_abs_error_us": 0.30719999999999964
+        },
+        "dense": {
+          "previous_abs_error_us": 1.3350266679766127,
+          "updated_abs_error_us": 0.12799999999999923
+        }
+      },
+      "d1_h1": {
+        "all": {
+          "previous_abs_error_us": 1.8762892119667454,
+          "updated_abs_error_us": 0.3072000000000014
+        },
+        "dense": {
+          "previous_abs_error_us": 1.0790266679766125,
+          "updated_abs_error_us": 0.128000000000001
+        }
+      },
+      "d2_h0": {
+        "all": {
+          "previous_abs_error_us": 2.0469558786334128,
+          "updated_abs_error_us": 0.30719999999999964
+        },
+        "dense": {
+          "previous_abs_error_us": 1.3350266679766127,
+          "updated_abs_error_us": 0.12799999999999923
+        }
+      },
+      "d2_h1": {
+        "all": {
+          "previous_abs_error_us": 2.217622545300079,
+          "updated_abs_error_us": 0.3072000000000002
+        },
+        "dense": {
+          "previous_abs_error_us": 1.4630266679766128,
+          "updated_abs_error_us": 0.25599999999999934
+        }
+      }
+    },
+    "target_events": 6000
+  },
+  "prior_scheduler": {
+    "active_AP": 104,
+    "origin": "frozen TS scheduling assumption, not measured occupancy",
+    "residency": 1,
+    "waves": 8
+  },
+  "service": {
+    "BF16_pack_controls": [
+      10.663714941480968,
+      10.663714941480968,
+      10.663714941480968,
+      10.663714941480968,
+      10.663714941480968,
+      10.663714941480968,
+      10.663714941480968,
+      10.663714941480968,
+      10.663714941480968,
+      10.663714941480968,
+      10.663714941480968,
+      10.663714941480968
+    ],
+    "BF16_pack_ns": 10.663714941480968,
+    "compulsory_anchors": [
+      0,
+      4,
+      5,
+      9,
+      10,
+      15,
+      20,
+      24
+    ],
+    "disqualified_sessions": [
+      {
+        "reason": {
+          "name": "p147c_mask153afb1",
+          "overlap_ns": 15104,
+          "sample_order": 1753
+        },
+        "stem": "samples/b3_g784_h1_bulk"
+      }
+    ],
+    "eligible_taps": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23
+    ],
+    "exposed_read_completion_ns": 61.60976567103521,
+    "measured_local_response_ns_range": [
+      280.8111601256653,
+      443.4328129832501
+    ],
+    "median_increment_ns": 57.60000000000001,
+    "previous_operand_overlap_ns": 4.009765671035203,
+    "protocol_sha256": "6ec9b295272d5e925835eb385438e94ba26631365a702641ed542635831ef864",
+    "qualified_preparation_events": 12600,
+    "qualified_target_events": 12600,
+    "raw_sessions": 6,
+    "target_latency_used": false,
+    "train_increment_ns": [
+      57.60000000000001,
+      57.60000000000001,
+      64.00000000000001,
+      57.599999999999966,
+      57.60000000000001,
+      57.60000000000001
+    ],
+    "waves": 8
+  },
+  "transfer": {
+    "all_training_and_new_holdout_first_owners_identical": true,
+    "counterfactual_scope": "Ablations removing mandatory anchors are extrapolation diagnostics. Full-vs-none and row/column marginals are conditional and not additive.",
+    "globally_reassign_first_touch": true,
+    "max_difference_from_previous_official_us": 1.7763568394002505e-15,
+    "new_full_crosscheck_us": 13.599169352805465,
+    "old_full_crosscheck_us": 9.462755052858451,
+    "previous_official_cut_checks": 12,
+    "qualified_dense_cold": true,
+    "summary": {
+      "held_all_h0": {
+        "n": 6,
+        "new_MAE_us": 0.28160000000000024,
+        "old_MAE_us": 1.4952870521020503
+      },
+      "held_all_h1": {
+        "n": 6,
+        "new_MAE_us": 0.200533333333333,
+        "old_MAE_us": 1.6019537187687163
+      },
+      "held_dense_h0": {
+        "n": 5,
+        "new_MAE_us": 0.15360000000000013,
+        "old_MAE_us": 1.1513816025330577
+      },
+      "held_dense_h1": {
+        "n": 5,
+        "new_MAE_us": 0.10751999999999917,
+        "old_MAE_us": 1.2281816025330574
+      },
+      "rowcol_fixed_h0": {
+        "n": 10,
+        "new_MAE_us": 0.5098457542927208,
+        "old_MAE_us": 1.1885863213315628
+      },
+      "rowcol_fixed_h1": {
+        "n": 10,
+        "new_MAE_us": 0.561045754292721,
+        "old_MAE_us": 1.2397863213315627
+      },
+      "rowcol_reattributed_h0": {
+        "n": 10,
+        "new_MAE_us": 0.42061288465255886,
+        "old_MAE_us": 1.2457324834322923
+      },
+      "rowcol_reattributed_h1": {
+        "n": 10,
+        "new_MAE_us": 0.6446963732466232,
+        "old_MAE_us": 1.5017324834322925
+      }
+    }
+  },
+  "unchanged_resource_service_traffic_verified": true
+}

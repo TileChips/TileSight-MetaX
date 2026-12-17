@@ -1,0 +1,50 @@
+{
+  "candidate_MAPE_percent": 41.95191222611281,
+  "count": 82,
+  "groups": {
+    "Conv": {
+      "candidate_MAPE_percent": 38.5078033180241,
+      "candidate_geometric_mean_APE_percent": 18.02204169068022,
+      "cases": 8,
+      "historical_MAPE_percent": 60.42920704240543,
+      "previous_current_MAPE_percent": 60.42920704240543
+    },
+    "Elementwise": {
+      "candidate_MAPE_percent": 81.56669355862125,
+      "candidate_geometric_mean_APE_percent": 81.4741931770841,
+      "cases": 16,
+      "historical_MAPE_percent": 94.2310325044767,
+      "previous_current_MAPE_percent": 94.2310325044767
+    },
+    "GEMM": {
+      "candidate_MAPE_percent": 21.905943939275026,
+      "candidate_geometric_mean_APE_percent": 21.53775464542554,
+      "cases": 4,
+      "historical_MAPE_percent": 26.07361134852463,
+      "previous_current_MAPE_percent": 26.07361134852463
+    },
+    "Normalization": {
+      "candidate_MAPE_percent": 54.06349535217925,
+      "candidate_geometric_mean_APE_percent": 48.61549899386195,
+      "cases": 4,
+      "historical_MAPE_percent": 59.841025690099706,
+      "previous_current_MAPE_percent": 42.99414013837357
+    },
+    "Pool": {
+      "candidate_MAPE_percent": 58.80815609549094,
+      "candidate_geometric_mean_APE_percent": 54.06890511238894,
+      "cases": 6,
+      "historical_MAPE_percent": 63.1874768871848,
+      "previous_current_MAPE_percent": 63.1874768871848
+    },
+    "Reduction": {
+      "candidate_MAPE_percent": 26.595467848189877,
+      "candidate_geometric_mean_APE_percent": 15.265275644485365,
+      "cases": 44,
+      "historical_MAPE_percent": 53.897474826958565,
+      "previous_current_MAPE_percent": 53.897474826958565
+    }
+  },
+  "historical_MAPE_percent": 62.01710339359334,
+  "previous_current_MAPE_percent": 61.19530409838718
+}

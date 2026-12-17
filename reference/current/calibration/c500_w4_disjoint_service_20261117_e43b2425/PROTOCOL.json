@@ -1,0 +1,711 @@
+{
+  "L1_bypass_verified": false,
+  "aggregation": "all three batches pooled median per shape/cache, 300 samples; no best-batch/APE selection",
+  "auxiliary_write": "16B checksum per CTA, excluded from read numerator",
+  "batches_per_shape_and_cache": 3,
+  "budget": "requested=unique read bytes / MCPTI target P50, total Bps; cold=>DDR, hot=>L2 under accepted assumption",
+  "cold": "64MiB eviction outside each timed target",
+  "configs": [
+    {
+      "CTAs": 8,
+      "buffer_allocations_separately_checked_at_runtime": true,
+      "details": [
+        {
+          "cta": 0,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 1,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 2,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 3,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 4,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 5,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 6,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 7,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        }
+      ],
+      "no_CTA_overlap": true,
+      "per_CTA_bytes": 6304,
+      "requested_bytes": 50432,
+      "shape": 1,
+      "threads": 128,
+      "unique_read_bytes": 50432
+    },
+    {
+      "CTAs": 64,
+      "buffer_allocations_separately_checked_at_runtime": true,
+      "details": [
+        {
+          "cta": 0,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 1,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 2,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 3,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 4,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 5,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 6,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 7,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 8,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 9,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 10,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 11,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 12,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 13,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 14,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 15,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 16,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 17,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 18,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 19,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 20,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 21,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 22,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 23,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 24,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 25,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 26,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 27,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 28,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 29,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 30,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 31,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 32,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 33,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 34,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 35,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 36,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 37,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 38,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 39,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 40,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 41,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 42,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 43,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 44,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 45,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 46,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 47,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 48,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 49,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 50,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 51,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 52,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 53,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 54,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 55,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 56,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 57,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 58,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 59,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 60,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 61,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 62,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        },
+        {
+          "cta": 63,
+          "unique_read_bytes": {
+            "activation": 4096,
+            "packed_weight": 2048,
+            "scale": 128,
+            "zero": 32
+          }
+        }
+      ],
+      "no_CTA_overlap": true,
+      "per_CTA_bytes": 6304,
+      "requested_bytes": 403456,
+      "shape": 2,
+      "threads": 128,
+      "unique_read_bytes": 403456
+    }
+  ],
+  "created_UTC": "2026-11-17T14:49:26.020203+00:00",
+  "current_publication": false,
+  "diagnostic": "same compiled function with hold/atomic/AP witness; formal hold0",
+  "formal_K_steps": 1,
+  "formal_passes": 1,
+  "hot": "identical read-only prewarm outside each timed target",
+  "lanes": "128 all for activation/packed; first32 for scale/zero",
+  "no_cross_CTA_reuse": true,
+  "no_dequant_MMA_shared_or_formal_barrier": true,
+  "no_target_GPU_measurement": true,
+  "per_CTA_reads": {
+    "activation": 4096,
+    "packed_weight": 2048,
+    "scale": 128,
+    "zero": 32
+  },
+  "physical_ISA_width_verified": false,
+  "read_budget_shared_with_Store_in_existing_Context": true,
+  "s2_strides_retained": true,
+  "samples_per_batch": 100,
+  "status": "pre_registered_before_sampling",
+  "target_Program_addresses_cache_and_other_costs_unchanged": true,
+  "warmups_per_batch": 500,
+  "widths_bytes": [
+    16,
+    16,
+    4,
+    1
+  ]
+}

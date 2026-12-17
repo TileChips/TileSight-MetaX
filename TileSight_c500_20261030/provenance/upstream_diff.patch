@@ -1,0 +1,18 @@
+diff --git a/tilesight/arch/__init__.py b/tilesight/arch/__init__.py
+index 1f6072f..a0c2385 100755
+--- a/tilesight/arch/__init__.py
++++ b/tilesight/arch/__init__.py
+@@ -1,6 +1,7 @@
+ """Public GPU architecture models."""
+ 
+ from .arch_base import Arch
++from .c500 import C500, MetaX_C500
+ from .a100 import A100
+ from .a100_40g import A100_40G
+ from .ampere_a6000 import Ampere_A6000
+@@ -25,4 +26,4 @@ from .rtx_pro_6000_pcie import RTXPro6000PCIe
+ from .t4 import T4
+ from .v100 import V100
+ 
+-__all__ = ['Arch', 'A100', 'A100_40G', 'Ampere_A6000', 'ARC770', 'B200', 'B6000', 'H100', 'H100_NVL', 'H100_PCIE', 'H100_SXM', 'H20', 'H200_SXM', 'MI210', 'MI300X', 'MI325X', 'MI50', 'P100', 'RTX3090', 'RTX4090', 'RTX5090', 'RTXPro6000PCIe', 'T4', 'V100']
++__all__ = ['Arch', 'C500', 'MetaX_C500', 'A100', 'A100_40G', 'Ampere_A6000', 'ARC770', 'B200', 'B6000', 'H100', 'H100_NVL', 'H100_PCIE', 'H100_SXM', 'H20', 'H200_SXM', 'MI210', 'MI300X', 'MI325X', 'MI50', 'P100', 'RTX3090', 'RTX4090', 'RTX5090', 'RTXPro6000PCIe', 'T4', 'V100']

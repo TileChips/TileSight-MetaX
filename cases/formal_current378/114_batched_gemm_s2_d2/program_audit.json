@@ -1,0 +1,33 @@
+{
+  "hypothesis": {
+    "LDST": "unchanged SMEM proxy, no fourth stage",
+    "engine": "unchanged existing native_executor.whole_tile_three_stage_time",
+    "model_hypothesis_not_compiler_fact": true,
+    "only_two_exact_source_preload_regions_changed": true,
+    "recurrence": "C[i,r]=max(C[i-1,r],C[i,r-1])+S[i,r]",
+    "same_all_leaves_paths_loop_barrier_resource_and_TileAccess": true,
+    "scope": "initial once, next per k_loop; no inter-K/barrier/MMA overlap",
+    "status": "pass"
+  },
+  "mapping": {
+    "actual_dispatch_order_is_compiler_projection_not_hardware_dispatch_certification": true,
+    "all_nonmapping_fields_and_op_paths_unchanged": true,
+    "full_grid_CTAs": 1024,
+    "helper_source_sha256": "a6eb2beec1fcf353ecef286de31c06114a250894e6160fc1dfed8201e92a20dc",
+    "initial_next_K_keys_unchanged": true,
+    "per_batch_bijection": true,
+    "s1_equivalent": false,
+    "status": "pass"
+  },
+  "operands": {
+    "logical_shared_bytes_unchanged": 18432,
+    "no_new_numeric_cost_or32_completion_multiplier": true,
+    "removed_s1_only_merged_phases": [],
+    "same_mathematics_loops_barriers_dependencies_and_cache_mapping": true,
+    "source_A_B_groups": 4,
+    "status": "pass",
+    "whole_Program_equal_after_only_source_phase_normalisation": true
+  },
+  "status": "pass",
+  "variant": "three_stage"
+}

@@ -1,0 +1,1060 @@
+{
+  "auditor_version": "independent-static-cpu/3",
+  "diagnostics": [],
+  "independence": "no import or call of extract/build; basic syntax parsers shared; scalar Add fallback also requires spatial closure",
+  "lines": [
+    {
+      "domain": "source allocations, not occupancy",
+      "fact_kind": "distinct TIR CTA logical and compiled per-thread private shape identities",
+      "gap": "",
+      "id": "resource_identity_and_scope",
+      "ir_nodes": [
+        "zero_vector",
+        "k_loop",
+        "output_groups",
+        "rounding_support"
+      ],
+      "macro_or_optimization": null,
+      "method": "ts-c500.resource-identity-provenance/2",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent source allocation identity",
+          "origin": "static_parse",
+          "sha256": "136ed8ee9e7edc5fc83774d23419285d6be631fb3d435b5d9d7ab04a380a2611"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent source allocation identity",
+          "origin": "static_parse",
+          "sha256": "24e7e12c758ed4cbf32f3c3fee466d38b7e822381aad44fb61df6ee87a622750"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    },
+    {
+      "domain": "one selected core compilation",
+      "fact_kind": "launch",
+      "gap": "",
+      "id": "launch",
+      "ir_nodes": [
+        "zero_acc",
+        "zero_vector",
+        "load_matrix_a",
+        "load_matrix_b",
+        "reuse_barrier",
+        "matrix_a_groups",
+        "matrix_ready",
+        "shared_fragment_a",
+        "shared_fragment_b",
+        "matrix_contract",
+        "matrix_b_fragment_groups",
+        "mma_k_loop",
+        "k_loop",
+        "round_matrix",
+        "store_matrix",
+        "output_lanes",
+        "output_groups",
+        "rounding_support"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent AST/SSA/CPU checks: grid/block from actual resource record, TIR launch and MACA launch bounds",
+      "sources": [
+        {
+          "artifact_id": "actual_config",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "actual_config",
+          "locator": "independent launch",
+          "origin": "static_parse",
+          "sha256": "017cfb64c4ba7f3b33771a2a207c419f071af982415ad6cdad180ed6bb323c36"
+        },
+        {
+          "artifact_id": "host",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "host",
+          "locator": "independent launch",
+          "origin": "static_parse",
+          "sha256": "8543077277c41ae4a4112ddebb7d4a6e74a6f9c0a50fb6b22a16a3ec4d52a5b9"
+        },
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent launch",
+          "origin": "static_parse",
+          "sha256": "136ed8ee9e7edc5fc83774d23419285d6be631fb3d435b5d9d7ab04a380a2611"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent launch",
+          "origin": "static_parse",
+          "sha256": "24e7e12c758ed4cbf32f3c3fee466d38b7e822381aad44fb61df6ee87a622750"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    },
+    {
+      "domain": "one selected core compilation",
+      "fact_kind": "device and host identity",
+      "gap": "",
+      "id": "identity_binding",
+      "ir_nodes": [
+        "zero_acc",
+        "zero_vector",
+        "load_matrix_a",
+        "load_matrix_b",
+        "reuse_barrier",
+        "matrix_a_groups",
+        "matrix_ready",
+        "shared_fragment_a",
+        "shared_fragment_b",
+        "matrix_contract",
+        "matrix_b_fragment_groups",
+        "mma_k_loop",
+        "k_loop",
+        "round_matrix",
+        "store_matrix",
+        "output_lanes",
+        "output_groups",
+        "rounding_support"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent AST/SSA/CPU checks: separate binary/host hashes and ordered packed pointer bindings",
+      "sources": [
+        {
+          "artifact_id": "binary",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "binary",
+          "locator": "independent identity_binding",
+          "origin": "static_parse",
+          "sha256": "5154be001ccacbf5479cb45b8faa2edb5be7e068b444a08c5d1a3c865d222024"
+        },
+        {
+          "artifact_id": "host",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "host",
+          "locator": "independent identity_binding",
+          "origin": "static_parse",
+          "sha256": "8543077277c41ae4a4112ddebb7d4a6e74a6f9c0a50fb6b22a16a3ec4d52a5b9"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    },
+    {
+      "domain": "one selected core compilation",
+      "fact_kind": "public handle order",
+      "gap": "",
+      "id": "public_handle_order",
+      "ir_nodes": [
+        "zero_acc",
+        "zero_vector",
+        "load_matrix_a",
+        "load_matrix_b",
+        "reuse_barrier",
+        "matrix_a_groups",
+        "matrix_ready",
+        "shared_fragment_a",
+        "shared_fragment_b",
+        "matrix_contract",
+        "matrix_b_fragment_groups",
+        "mma_k_loop",
+        "k_loop",
+        "round_matrix",
+        "store_matrix",
+        "output_lanes",
+        "output_groups",
+        "rounding_support"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent AST/SSA/CPU checks: independent ordered public ABI handles",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent public_handle_order",
+          "origin": "static_parse",
+          "sha256": "136ed8ee9e7edc5fc83774d23419285d6be631fb3d435b5d9d7ab04a380a2611"
+        },
+        {
+          "artifact_id": "host",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "host",
+          "locator": "independent public_handle_order",
+          "origin": "static_parse",
+          "sha256": "8543077277c41ae4a4112ddebb7d4a6e74a6f9c0a50fb6b22a16a3ec4d52a5b9"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    },
+    {
+      "domain": "one selected core compilation",
+      "fact_kind": "provenance",
+      "gap": "",
+      "id": "source_hashes",
+      "ir_nodes": [
+        "zero_acc",
+        "zero_vector",
+        "load_matrix_a",
+        "load_matrix_b",
+        "reuse_barrier",
+        "matrix_a_groups",
+        "matrix_ready",
+        "shared_fragment_a",
+        "shared_fragment_b",
+        "matrix_contract",
+        "matrix_b_fragment_groups",
+        "mma_k_loop",
+        "k_loop",
+        "round_matrix",
+        "store_matrix",
+        "output_lanes",
+        "output_groups",
+        "rounding_support"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent AST/SSA/CPU checks: every canonical node source hash equals admitted evidence",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent source_hashes",
+          "origin": "static_parse",
+          "sha256": "136ed8ee9e7edc5fc83774d23419285d6be631fb3d435b5d9d7ab04a380a2611"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent source_hashes",
+          "origin": "static_parse",
+          "sha256": "24e7e12c758ed4cbf32f3c3fee466d38b7e822381aad44fb61df6ee87a622750"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent source_hashes",
+          "origin": "static_parse",
+          "sha256": "d6c6f252bef1d4207ba62424c3dcb334385ae16dbb68554666d93a8aaad9ec90"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    },
+    {
+      "domain": "one selected core compilation",
+      "fact_kind": "reachable SSA/CFG instruction coverage",
+      "gap": "",
+      "id": "native_complete",
+      "ir_nodes": [
+        "zero_acc",
+        "zero_vector",
+        "load_matrix_a",
+        "load_matrix_b",
+        "reuse_barrier",
+        "matrix_a_groups",
+        "matrix_ready",
+        "shared_fragment_a",
+        "shared_fragment_b",
+        "matrix_contract",
+        "matrix_b_fragment_groups",
+        "mma_k_loop",
+        "k_loop",
+        "round_matrix",
+        "store_matrix",
+        "output_lanes",
+        "output_groups",
+        "rounding_support"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent AST/SSA/CPU checks: full reachable instruction inventory and exact native expression/order preserved once",
+      "sources": [
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent native_complete",
+          "origin": "static_parse",
+          "sha256": "d6c6f252bef1d4207ba62424c3dcb334385ae16dbb68554666d93a8aaad9ec90"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    },
+    {
+      "domain": "one selected core compilation",
+      "fact_kind": "storage dtype",
+      "gap": "",
+      "id": "buffer_types",
+      "ir_nodes": [
+        "zero_acc",
+        "zero_vector",
+        "load_matrix_a",
+        "load_matrix_b",
+        "reuse_barrier",
+        "matrix_a_groups",
+        "matrix_ready",
+        "shared_fragment_a",
+        "shared_fragment_b",
+        "matrix_contract",
+        "matrix_b_fragment_groups",
+        "mma_k_loop",
+        "k_loop",
+        "round_matrix",
+        "store_matrix",
+        "output_lanes",
+        "output_groups",
+        "rounding_support"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent AST/SSA/CPU checks: TIR buffer storage precision retained independently of LLVM/pricing",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent buffer_types",
+          "origin": "static_parse",
+          "sha256": "136ed8ee9e7edc5fc83774d23419285d6be631fb3d435b5d9d7ab04a380a2611"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent buffer_types",
+          "origin": "static_parse",
+          "sha256": "24e7e12c758ed4cbf32f3c3fee466d38b7e822381aad44fb61df6ee87a622750"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    },
+    {
+      "domain": "one selected core compilation",
+      "fact_kind": "shape stride public alias and lowering",
+      "gap": "",
+      "id": "buffer_view_contract",
+      "ir_nodes": [
+        "zero_acc",
+        "zero_vector",
+        "load_matrix_a",
+        "load_matrix_b",
+        "reuse_barrier",
+        "matrix_a_groups",
+        "matrix_ready",
+        "shared_fragment_a",
+        "shared_fragment_b",
+        "matrix_contract",
+        "matrix_b_fragment_groups",
+        "mma_k_loop",
+        "k_loop",
+        "round_matrix",
+        "store_matrix",
+        "output_lanes",
+        "output_groups",
+        "rounding_support"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent AST/SSA/CPU checks: independent TIR/MACA/private-normalization and frozen-wrapper binding",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent buffer_view_contract",
+          "origin": "static_parse",
+          "sha256": "136ed8ee9e7edc5fc83774d23419285d6be631fb3d435b5d9d7ab04a380a2611"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent buffer_view_contract",
+          "origin": "static_parse",
+          "sha256": "24e7e12c758ed4cbf32f3c3fee466d38b7e822381aad44fb61df6ee87a622750"
+        },
+        {
+          "artifact_id": "inputs",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "inputs",
+          "locator": "independent buffer_view_contract",
+          "origin": "static_parse",
+          "sha256": "c95566110fff9108679a94073ba39e23c5e56f81531185af919cfbe77a8965bb"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    },
+    {
+      "domain": "one selected core compilation",
+      "fact_kind": "shared address identity",
+      "gap": "",
+      "id": "shared_offsets",
+      "ir_nodes": [
+        "zero_acc",
+        "zero_vector",
+        "load_matrix_a",
+        "load_matrix_b",
+        "reuse_barrier",
+        "matrix_a_groups",
+        "matrix_ready",
+        "shared_fragment_a",
+        "shared_fragment_b",
+        "matrix_contract",
+        "matrix_b_fragment_groups",
+        "mma_k_loop",
+        "k_loop",
+        "round_matrix",
+        "store_matrix",
+        "output_lanes",
+        "output_groups",
+        "rounding_support"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent AST/SSA/CPU checks: known same-name lowered shared pointer byte offsets",
+      "sources": [
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent shared_offsets",
+          "origin": "static_parse",
+          "sha256": "24e7e12c758ed4cbf32f3c3fee466d38b7e822381aad44fb61df6ee87a622750"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    },
+    {
+      "domain": "one selected core compilation",
+      "fact_kind": "typed byte/index/stride/mask and view bounds",
+      "gap": "",
+      "id": "typed_address_ranges",
+      "ir_nodes": [
+        "zero_acc",
+        "zero_vector",
+        "load_matrix_a",
+        "load_matrix_b",
+        "reuse_barrier",
+        "matrix_a_groups",
+        "matrix_ready",
+        "shared_fragment_a",
+        "shared_fragment_b",
+        "matrix_contract",
+        "matrix_b_fragment_groups",
+        "mma_k_loop",
+        "k_loop",
+        "round_matrix",
+        "store_matrix",
+        "output_lanes",
+        "output_groups",
+        "rounding_support"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent AST/SSA/CPU checks: []",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent typed_address_ranges",
+          "origin": "static_parse",
+          "sha256": "136ed8ee9e7edc5fc83774d23419285d6be631fb3d435b5d9d7ab04a380a2611"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent typed_address_ranges",
+          "origin": "static_parse",
+          "sha256": "24e7e12c758ed4cbf32f3c3fee466d38b7e822381aad44fb61df6ee87a622750"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    },
+    {
+      "domain": "one selected core compilation",
+      "fact_kind": "multi-source closed value macro",
+      "gap": "",
+      "id": "closed_C_value_edges",
+      "ir_nodes": [
+        "zero_acc",
+        "zero_vector",
+        "load_matrix_a",
+        "load_matrix_b",
+        "reuse_barrier",
+        "matrix_a_groups",
+        "matrix_ready",
+        "shared_fragment_a",
+        "shared_fragment_b",
+        "matrix_contract",
+        "matrix_b_fragment_groups",
+        "mma_k_loop",
+        "k_loop",
+        "round_matrix",
+        "store_matrix",
+        "output_lanes",
+        "output_groups",
+        "rounding_support"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent AST/SSA/CPU checks: {'rule': 'm1.mma.closed-value-macro/2', 'storage_dtype': 'bfloat16', 'C_operands': ['*(((bfloat16x4_vec*)B_local)+j_1)', '*(((bfloat16x4_vec*)A_local)+0)', '*(((float32x4*)c_local)+j_1)'], 'llvm_mma_symbol': 'llvm.mxc.mma.f32.16x16x2bf16', 'llvm_mma_call_ids': ['30', '31', '34', '35', '38', '39', '42', '43', '48', '49', '52', '53', '56', '57', '60', '61'], 'basis': 'archived C operand and fragment ABI, TIR public dtype, exact target MMA symbol/result carrier, FP32 accumulator and storage-specific output conversion are checked independently; no generic ISA proof'}",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent closed_C_value_edges",
+          "origin": "static_parse",
+          "sha256": "136ed8ee9e7edc5fc83774d23419285d6be631fb3d435b5d9d7ab04a380a2611"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent closed_C_value_edges",
+          "origin": "static_parse",
+          "sha256": "24e7e12c758ed4cbf32f3c3fee466d38b7e822381aad44fb61df6ee87a622750"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent closed_C_value_edges",
+          "origin": "static_parse",
+          "sha256": "d6c6f252bef1d4207ba62424c3dcb334385ae16dbb68554666d93a8aaad9ec90"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    },
+    {
+      "domain": "one selected core compilation",
+      "fact_kind": "collective rounds and lowering",
+      "gap": "",
+      "id": "barriers",
+      "ir_nodes": [
+        "reuse_barrier",
+        "matrix_ready"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent AST/SSA/CPU checks: reachable LLVM barriers normalized only by proved native unroll; participants never multiply rounds",
+      "sources": [
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent barriers",
+          "origin": "static_parse",
+          "sha256": "24e7e12c758ed4cbf32f3c3fee466d38b7e822381aad44fb61df6ee87a622750"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent barriers",
+          "origin": "static_parse",
+          "sha256": "d6c6f252bef1d4207ba62424c3dcb334385ae16dbb68554666d93a8aaad9ec90"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    },
+    {
+      "domain": "one selected core compilation",
+      "fact_kind": "matrix mathematical/physical domain",
+      "gap": "",
+      "id": "matrix_subk_contract",
+      "ir_nodes": [
+        "zero_acc",
+        "zero_vector",
+        "load_matrix_a",
+        "load_matrix_b",
+        "reuse_barrier",
+        "matrix_a_groups",
+        "matrix_ready",
+        "shared_fragment_a",
+        "shared_fragment_b",
+        "matrix_contract",
+        "matrix_b_fragment_groups",
+        "mma_k_loop",
+        "k_loop",
+        "round_matrix",
+        "store_matrix",
+        "output_lanes",
+        "output_groups",
+        "rounding_support"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent AST/SSA/CPU checks: dense TIR tile partitioned by source ki reduction, target MMA matches public FP16/BF16 operands, FP32 accumulation",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent matrix_subk_contract",
+          "origin": "static_parse",
+          "sha256": "136ed8ee9e7edc5fc83774d23419285d6be631fb3d435b5d9d7ab04a380a2611"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent matrix_subk_contract",
+          "origin": "static_parse",
+          "sha256": "24e7e12c758ed4cbf32f3c3fee466d38b7e822381aad44fb61df6ee87a622750"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent matrix_subk_contract",
+          "origin": "static_parse",
+          "sha256": "d6c6f252bef1d4207ba62424c3dcb334385ae16dbb68554666d93a8aaad9ec90"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    },
+    {
+      "domain": "one selected core compilation",
+      "fact_kind": "separate operand, accumulator, LLVM and Program pricing types",
+      "gap": "",
+      "id": "matrix_precision_contract",
+      "ir_nodes": [
+        "zero_acc",
+        "zero_vector",
+        "load_matrix_a",
+        "load_matrix_b",
+        "reuse_barrier",
+        "matrix_a_groups",
+        "matrix_ready",
+        "shared_fragment_a",
+        "shared_fragment_b",
+        "matrix_contract",
+        "matrix_b_fragment_groups",
+        "mma_k_loop",
+        "k_loop",
+        "round_matrix",
+        "store_matrix",
+        "output_lanes",
+        "output_groups",
+        "rounding_support"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent AST/SSA/CPU checks: public operands select compute/pricing dtype; GEMM and accumulator remain FP32; LLVM result ABI and explicit output cast agree independently",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent matrix_precision_contract",
+          "origin": "static_parse",
+          "sha256": "136ed8ee9e7edc5fc83774d23419285d6be631fb3d435b5d9d7ab04a380a2611"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent matrix_precision_contract",
+          "origin": "static_parse",
+          "sha256": "24e7e12c758ed4cbf32f3c3fee466d38b7e822381aad44fb61df6ee87a622750"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent matrix_precision_contract",
+          "origin": "static_parse",
+          "sha256": "d6c6f252bef1d4207ba62424c3dcb334385ae16dbb68554666d93a8aaad9ec90"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    },
+    {
+      "domain": "one selected core compilation",
+      "fact_kind": "full launch/source K and lane domains",
+      "gap": "",
+      "id": "matrix_domain_extents",
+      "ir_nodes": [
+        "zero_acc",
+        "zero_vector",
+        "load_matrix_a",
+        "load_matrix_b",
+        "reuse_barrier",
+        "matrix_a_groups",
+        "matrix_ready",
+        "shared_fragment_a",
+        "shared_fragment_b",
+        "matrix_contract",
+        "matrix_b_fragment_groups",
+        "mma_k_loop",
+        "k_loop",
+        "round_matrix",
+        "store_matrix",
+        "output_lanes",
+        "output_groups",
+        "rounding_support"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent AST/SSA/CPU checks: full K loop, sub-K, copy groups and lane extents from actual source",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent matrix_domain_extents",
+          "origin": "static_parse",
+          "sha256": "136ed8ee9e7edc5fc83774d23419285d6be631fb3d435b5d9d7ab04a380a2611"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent matrix_domain_extents",
+          "origin": "static_parse",
+          "sha256": "24e7e12c758ed4cbf32f3c3fee466d38b7e822381aad44fb61df6ee87a622750"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent matrix_domain_extents",
+          "origin": "static_parse",
+          "sha256": "d6c6f252bef1d4207ba62424c3dcb334385ae16dbb68554666d93a8aaad9ec90"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    },
+    {
+      "domain": "one selected core compilation",
+      "fact_kind": "issued physical copy / conversion work",
+      "gap": "",
+      "id": "matrix_source_units",
+      "ir_nodes": [
+        "zero_acc",
+        "zero_vector",
+        "load_matrix_a",
+        "load_matrix_b",
+        "reuse_barrier",
+        "matrix_a_groups",
+        "matrix_ready",
+        "shared_fragment_a",
+        "shared_fragment_b",
+        "matrix_contract",
+        "matrix_b_fragment_groups",
+        "mma_k_loop",
+        "k_loop",
+        "round_matrix",
+        "store_matrix",
+        "output_lanes",
+        "output_groups",
+        "rounding_support"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent AST/SSA/CPU checks: cooperative uint4 and uint2 source copies; A8192/B16384 shared bytes per source K, matrix macro compute-only",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent matrix_source_units",
+          "origin": "static_parse",
+          "sha256": "136ed8ee9e7edc5fc83774d23419285d6be631fb3d435b5d9d7ab04a380a2611"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent matrix_source_units",
+          "origin": "static_parse",
+          "sha256": "24e7e12c758ed4cbf32f3c3fee466d38b7e822381aad44fb61df6ee87a622750"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent matrix_source_units",
+          "origin": "static_parse",
+          "sha256": "d6c6f252bef1d4207ba62424c3dcb334385ae16dbb68554666d93a8aaad9ec90"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    },
+    {
+      "domain": "one selected core compilation",
+      "fact_kind": "matrix macro and explicit memory/support owners",
+      "gap": "",
+      "id": "matrix_canonical_inventory",
+      "ir_nodes": [
+        "zero_acc",
+        "zero_vector",
+        "load_matrix_a",
+        "load_matrix_b",
+        "reuse_barrier",
+        "matrix_a_groups",
+        "matrix_ready",
+        "shared_fragment_a",
+        "shared_fragment_b",
+        "matrix_contract",
+        "matrix_b_fragment_groups",
+        "mma_k_loop",
+        "k_loop",
+        "round_matrix",
+        "store_matrix",
+        "output_lanes",
+        "output_groups",
+        "rounding_support"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent AST/SSA/CPU checks: matrix owns only contraction, all actual issued copies and codec support explicit once",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent matrix_canonical_inventory",
+          "origin": "static_parse",
+          "sha256": "136ed8ee9e7edc5fc83774d23419285d6be631fb3d435b5d9d7ab04a380a2611"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent matrix_canonical_inventory",
+          "origin": "static_parse",
+          "sha256": "24e7e12c758ed4cbf32f3c3fee466d38b7e822381aad44fb61df6ee87a622750"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent matrix_canonical_inventory",
+          "origin": "static_parse",
+          "sha256": "d6c6f252bef1d4207ba62424c3dcb334385ae16dbb68554666d93a8aaad9ec90"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    },
+    {
+      "domain": "one selected core compilation",
+      "fact_kind": "source shared lifetime and compute order",
+      "gap": "",
+      "id": "matrix_phase_order",
+      "ir_nodes": [
+        "zero_acc",
+        "zero_vector",
+        "load_matrix_a",
+        "load_matrix_b",
+        "reuse_barrier",
+        "matrix_a_groups",
+        "matrix_ready",
+        "shared_fragment_a",
+        "shared_fragment_b",
+        "matrix_contract",
+        "matrix_b_fragment_groups",
+        "mma_k_loop",
+        "k_loop",
+        "round_matrix",
+        "store_matrix",
+        "output_lanes",
+        "output_groups",
+        "rounding_support"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent AST/SSA/CPU checks: reuse barrier before writes, ready barrier before fragment reads, MMA after both physical operands",
+      "sources": [
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent matrix_phase_order",
+          "origin": "static_parse",
+          "sha256": "24e7e12c758ed4cbf32f3c3fee466d38b7e822381aad44fb61df6ee87a622750"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent matrix_phase_order",
+          "origin": "static_parse",
+          "sha256": "d6c6f252bef1d4207ba62424c3dcb334385ae16dbb68554666d93a8aaad9ec90"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    },
+    {
+      "domain": "one selected core compilation",
+      "fact_kind": "inner and outer K accumulation",
+      "gap": "",
+      "id": "matrix_two_carries",
+      "ir_nodes": [
+        "zero_acc",
+        "zero_vector",
+        "load_matrix_a",
+        "load_matrix_b",
+        "reuse_barrier",
+        "matrix_a_groups",
+        "matrix_ready",
+        "shared_fragment_a",
+        "shared_fragment_b",
+        "matrix_contract",
+        "matrix_b_fragment_groups",
+        "mma_k_loop",
+        "k_loop",
+        "round_matrix",
+        "store_matrix",
+        "output_lanes",
+        "output_groups",
+        "rounding_support"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent AST/SSA/CPU checks: both reduction dimensions must retain c_local",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent matrix_two_carries",
+          "origin": "static_parse",
+          "sha256": "136ed8ee9e7edc5fc83774d23419285d6be631fb3d435b5d9d7ab04a380a2611"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent matrix_two_carries",
+          "origin": "static_parse",
+          "sha256": "d6c6f252bef1d4207ba62424c3dcb334385ae16dbb68554666d93a8aaad9ec90"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    },
+    {
+      "domain": "one selected core compilation",
+      "fact_kind": "full copy layout / issued traffic / bounded contraction",
+      "gap": "",
+      "id": "matrix_physical_memory_semantics",
+      "ir_nodes": [
+        "zero_acc",
+        "zero_vector",
+        "load_matrix_a",
+        "load_matrix_b",
+        "reuse_barrier",
+        "matrix_a_groups",
+        "matrix_ready",
+        "shared_fragment_a",
+        "shared_fragment_b",
+        "matrix_contract",
+        "matrix_b_fragment_groups",
+        "mma_k_loop",
+        "k_loop",
+        "round_matrix",
+        "store_matrix",
+        "output_lanes",
+        "output_groups",
+        "rounding_support"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent AST/SSA/CPU checks: {'status': 'pass', 'static_CTA_threads': 256, 'bounded_K_tiles': 2, 'output_elements_checked': 2048, 'shared_issued_bytes_per_K': {'A': 8192, 'B': 16384}, 'B_repetition': 4, 'scope': 'actual global/shared/private copies, source store layout and FP32 dense contraction macro; exact binary-rational values; no final ISA, device FMA corner or original-input proof'}",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent matrix_physical_memory_semantics",
+          "origin": "static_parse",
+          "sha256": "136ed8ee9e7edc5fc83774d23419285d6be631fb3d435b5d9d7ab04a380a2611"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent matrix_physical_memory_semantics",
+          "origin": "static_parse",
+          "sha256": "24e7e12c758ed4cbf32f3c3fee466d38b7e822381aad44fb61df6ee87a622750"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent matrix_physical_memory_semantics",
+          "origin": "static_parse",
+          "sha256": "d6c6f252bef1d4207ba62424c3dcb334385ae16dbb68554666d93a8aaad9ec90"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    },
+    {
+      "domain": "one selected core compilation",
+      "fact_kind": "output conversion support, per-thread native sites",
+      "gap": "",
+      "id": "matrix_codec",
+      "ir_nodes": [
+        "zero_acc",
+        "zero_vector",
+        "load_matrix_a",
+        "load_matrix_b",
+        "reuse_barrier",
+        "matrix_a_groups",
+        "matrix_ready",
+        "shared_fragment_a",
+        "shared_fragment_b",
+        "matrix_contract",
+        "matrix_b_fragment_groups",
+        "mma_k_loop",
+        "k_loop",
+        "round_matrix",
+        "store_matrix",
+        "output_lanes",
+        "output_groups",
+        "rounding_support"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent AST/SSA/CPU checks: {'scalar_roots': 8, 'packed_stores': 2, 'support_sites': 90, 'slot_positions': {'site_361': [0, 16, 32, 48], 'site_409': [0, 16, 32, 48]}}",
+      "sources": [
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent matrix_codec",
+          "origin": "static_parse",
+          "sha256": "d6c6f252bef1d4207ba62424c3dcb334385ae16dbb68554666d93a8aaad9ec90"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent matrix_codec",
+          "origin": "static_parse",
+          "sha256": "24e7e12c758ed4cbf32f3c3fee466d38b7e822381aad44fb61df6ee87a622750"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "_gemm_main_kernel"
+    }
+  ],
+  "schema": "ts-c500.audit/1.0",
+  "semantic_coverage": "independent static execution facts plus bounded actual memory/alias/copy/control reference; no device bit-level, final ISA or original-input certification",
+  "status": "pass"
+}

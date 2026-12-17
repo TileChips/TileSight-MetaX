@@ -1,0 +1,9 @@
+{
+  "schema": "c500.prediction.defaults.v1",
+  "tilesight_root": "src/TileSight_75428c41b7a1",
+  "architecture_class": "tilesight.arch.c500.C500",
+  "architecture_source": "src/TileSight_75428c41b7a1/tilesight/arch/c500.py",
+  "profile_mode": "microbenchmark",
+  "microbenchmark_data": "src/TileSight_75428c41b7a1/profiles/c500_microbenchmark_gemm_2026-08-16.json",
+  "prediction_entry": "tools/predict_c500_elementwise.py"
+}

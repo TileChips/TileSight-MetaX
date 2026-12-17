@@ -1,0 +1,380 @@
+{
+  "edges": [],
+  "launches": [
+    {
+      "body": {
+        "children": [
+          {
+            "access": null,
+            "actor": "compute",
+            "bytes": 1024.0,
+            "destination": "register",
+            "engine": "ldst",
+            "latency_extra_s": null,
+            "metadata": {
+              "destination_address": "{\"$type\": \"Address\", \"buffer\": \"x_reg\", \"byte_offset\": {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 1}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 2}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}, \"indices\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}], \"mask\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"bool\", \"op\": \"const\", \"symbol\": null, \"value\": true}, \"space\": \"private\"}",
+              "destination_buffer": "x_reg",
+              "ir_node": "copy_0",
+              "projection": "issued logical bytes; no physical cacheline/bank proof",
+              "source_address": "{\"$type\": \"Address\", \"buffer\": \"x\", \"byte_offset\": {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"bx\", \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 512}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"tx\", \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 4}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 1}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 2}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}, \"indices\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"bx\", \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 512}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"tx\", \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 4}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}], \"mask\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"bool\", \"op\": \"const\", \"symbol\": null, \"value\": true}, \"space\": \"global\"}",
+              "source_buffer": "x"
+            },
+            "op_id": "copy_0",
+            "reads": [],
+            "source": "global",
+            "timing": null,
+            "type": "Load",
+            "writes": [
+              "x_reg"
+            ]
+          },
+          {
+            "actor": "compute",
+            "effective_fraction": 1.0,
+            "engine": null,
+            "latency_extra_s": null,
+            "metadata": {},
+            "op_id": "scalar_value",
+            "reads": [
+              "x_reg"
+            ],
+            "spec": {
+              "accumulation_dtype": "fp32",
+              "attrs": {
+                "destination_address": "{\"$type\": \"Address\", \"buffer\": \"y_reg\", \"byte_offset\": {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"lane\", \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 1}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 2}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}, \"indices\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"lane\", \"value\": null}], \"mask\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"bool\", \"op\": \"const\", \"symbol\": null, \"value\": true}, \"space\": \"private\"}",
+                "ir_node": "scalar_value",
+                "pricing": "native add/mul precision; otherwise FP32 capacity proxy",
+                "primitive_work": "[{\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Unknown\", \"impact\": \"nominal union of reachable loop-free paths is an explicit work-envelope projection\", \"reason\": \"conditional native paths; input values unavailable\"}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"fp32\", \"id\": \"native_value_0\", \"numerator\": 44, \"op_class\": \"fma\", \"path_policy\": \"reachable-path envelope\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 2.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"310\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"311\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"312\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"324\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"325\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"326\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"327\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"331\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"332\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"333\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"334\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"443\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"444\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"445\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"457\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"458\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"459\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"460\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"464\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"465\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"466\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"467\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"577\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"578\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"579\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"591\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"592\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"593\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"594\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"598\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"599\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"600\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"601\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"710\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"711\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"712\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"724\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"725\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"726\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"727\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"731\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"732\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"733\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"734\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Unknown\", \"impact\": \"nominal union of reachable loop-free paths is an explicit work-envelope projection\", \"reason\": \"conditional native paths; input values unavailable\"}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"fp32\", \"id\": \"native_value_1\", \"numerator\": 8, \"op_class\": \"mul\", \"path_policy\": \"reachable-path envelope\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 1.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"306\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"318\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"439\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"451\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"573\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"585\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"706\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"718\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Unknown\", \"impact\": \"nominal union of reachable loop-free paths is an explicit work-envelope projection\", \"reason\": \"conditional native paths; input values unavailable\"}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"i32\", \"id\": \"native_value_3\", \"numerator\": 12, \"op_class\": \"native_add\", \"path_policy\": \"reachable-path envelope\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"740\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"746\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"752\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"758\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"768\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"769\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"777\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"778\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"785\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"786\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"794\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"795\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Unknown\", \"impact\": \"nominal union of reachable loop-free paths is an explicit work-envelope projection\", \"reason\": \"conditional native paths; input values unavailable\"}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"i32\", \"id\": \"native_value_5\", \"numerator\": 15, \"op_class\": \"native_and\", \"path_policy\": \"reachable-path envelope\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"197\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"201\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"319\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"452\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"586\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"719\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"741\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"747\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"753\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"759\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"767\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"776\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"779\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"784\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"793\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Unknown\", \"impact\": \"nominal union of reachable loop-free paths is an explicit work-envelope projection\", \"reason\": \"conditional native paths; input values unavailable\"}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"fp32\", \"id\": \"native_value_8\", \"numerator\": 8, \"op_class\": \"native_compare\", \"path_policy\": \"reachable-path envelope\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"206\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"340\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"473\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"607\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"763\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"772\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"780\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"789\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Unknown\", \"impact\": \"nominal union of reachable loop-free paths is an explicit work-envelope projection\", \"reason\": \"conditional native paths; input values unavailable\"}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"fp32\", \"id\": \"native_value_10\", \"numerator\": 4, \"op_class\": \"native_fptosi\", \"path_policy\": \"reachable-path envelope\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"308\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"441\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"575\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"708\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Unknown\", \"impact\": \"nominal union of reachable loop-free paths is an explicit work-envelope projection\", \"reason\": \"conditional native paths; input values unavailable\"}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"i32\", \"id\": \"native_value_11\", \"numerator\": 4, \"op_class\": \"native_icmp\", \"path_policy\": \"reachable-path envelope\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"320\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"453\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"587\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"720\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Unknown\", \"impact\": \"nominal union of reachable loop-free paths is an explicit work-envelope projection\", \"reason\": \"conditional native paths; input values unavailable\"}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"fp32\", \"id\": \"native_value_14\", \"numerator\": 4, \"op_class\": \"native_llvm_fabs_f32\", \"path_policy\": \"reachable-path envelope\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"205\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"339\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"472\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"606\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Unknown\", \"impact\": \"nominal union of reachable loop-free paths is an explicit work-envelope projection\", \"reason\": \"conditional native paths; input values unavailable\"}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"fp32\", \"id\": \"native_value_15\", \"numerator\": 4, \"op_class\": \"native_llvm_rint_f32\", \"path_policy\": \"reachable-path envelope\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"307\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"440\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"574\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"707\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Unknown\", \"impact\": \"nominal union of reachable loop-free paths is an explicit work-envelope projection\", \"reason\": \"conditional native paths; input values unavailable\"}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"i32\", \"id\": \"native_value_16\", \"numerator\": 7, \"op_class\": \"native_lshr\", \"path_policy\": \"reachable-path envelope\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"766\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"770\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"775\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"783\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"787\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"792\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"796\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Unknown\", \"impact\": \"nominal union of reachable loop-free paths is an explicit work-envelope projection\", \"reason\": \"conditional native paths; input values unavailable\"}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"i64\", \"id\": \"native_value_20\", \"numerator\": 3, \"op_class\": \"native_or\", \"path_policy\": \"reachable-path envelope\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"800\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"802\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"803\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Unknown\", \"impact\": \"nominal union of reachable loop-free paths is an explicit work-envelope projection\", \"reason\": \"conditional native paths; input values unavailable\"}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"fp32\", \"id\": \"native_value_21\", \"numerator\": 4, \"op_class\": \"native_select\", \"path_policy\": \"reachable-path envelope\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"764\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"773\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"781\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"790\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Unknown\", \"impact\": \"nominal union of reachable loop-free paths is an explicit work-envelope projection\", \"reason\": \"conditional native paths; input values unavailable\"}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"i32\", \"id\": \"native_value_23\", \"numerator\": 4, \"op_class\": \"native_shl\", \"path_policy\": \"reachable-path envelope\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"739\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"745\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"751\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"757\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Unknown\", \"impact\": \"nominal union of reachable loop-free paths is an explicit work-envelope projection\", \"reason\": \"conditional native paths; input values unavailable\"}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"i64\", \"id\": \"native_value_24\", \"numerator\": 2, \"op_class\": \"native_shl\", \"path_policy\": \"reachable-path envelope\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"798\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"799\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Unknown\", \"impact\": \"nominal union of reachable loop-free paths is an explicit work-envelope projection\", \"reason\": \"conditional native paths; input values unavailable\"}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"i32\", \"id\": \"native_value_25\", \"numerator\": 4, \"op_class\": \"native_sitofp\", \"path_policy\": \"reachable-path envelope\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"309\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"442\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"576\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"709\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Unknown\", \"impact\": \"nominal union of reachable loop-free paths is an explicit work-envelope projection\", \"reason\": \"conditional native paths; input values unavailable\"}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"i32\", \"id\": \"native_value_29\", \"numerator\": 4, \"op_class\": \"native_xor\", \"path_policy\": \"reachable-path envelope\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"743\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"749\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"755\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"761\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}], \"unit\": \"scalar_instruction_equivalent\"}, {\"$type\": \"PrimitiveWork\", \"actual_count\": {\"$type\": \"Unknown\", \"impact\": \"nominal union of reachable loop-free paths is an explicit work-envelope projection\", \"reason\": \"conditional native paths; input values unavailable\"}, \"coverage\": \"one canonical value owner; no source-expression work added\", \"denominator\": 4, \"engine\": \"cuda\", \"execution_dtype\": \"i32\", \"id\": \"native_value_31\", \"numerator\": 4, \"op_class\": \"native_zext\", \"path_policy\": \"reachable-path envelope\", \"pricing_dtype\": \"fp32\", \"semantic_flops_per_op\": 0.0, \"source_instructions\": [{\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"771\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"788\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"797\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}, {\"$type\": \"SourceRef\", \"artifact_id\": \"llvm\", \"compile_instance\": \"compile_00/jit_00\", \"layer\": \"llvm\", \"locator\": \"801\", \"origin\": \"static_parse\", \"sha256\": \"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}], \"unit\": \"scalar_instruction_equivalent\"}]",
+                "true_math_type": "bf16",
+                "value_expression": "{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"lane\", \"value\": null}], \"buffer\": \"x_reg\", \"dtype\": \"bf16\", \"op\": \"load\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"fp32\", \"op\": \"cast\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"fp32\", \"op\": \"cos\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"bf16\", \"op\": \"cast\", \"symbol\": null, \"value\": null}"
+              },
+              "compute_dtype": "fp32",
+              "op_id": "scalar_value",
+              "operands": [
+                {
+                  "access": "affine",
+                  "index_map": {
+                    "physical_shape": [
+                      4
+                    ]
+                  },
+                  "name": "x_reg",
+                  "shape": [
+                    4
+                  ],
+                  "storage_dtype": "bf16"
+                }
+              ],
+              "operations": [
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 5632.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "fma",
+                  "semantic_flops_per_op": 2.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 1024.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "mul",
+                  "semantic_flops_per_op": 1.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 1536.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_add",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 1920.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_and",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 1024.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_compare",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 512.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_fptosi",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 512.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_icmp",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 512.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_llvm_fabs_f32",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 512.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_llvm_rint_f32",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 896.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_lshr",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 384.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_or",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 512.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_select",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 512.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_shl",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 256.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_shl",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 512.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_sitofp",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 512.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_xor",
+                  "semantic_flops_per_op": 0.0
+                },
+                {
+                  "attrs": {
+                    "issue_unit": "cuda_instruction",
+                    "policy": "c500.m2.fixed/1"
+                  },
+                  "count": 512.0,
+                  "dtype": "fp32",
+                  "engine": "cuda",
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "op_class": "native_zext",
+                  "semantic_flops_per_op": 0.0
+                }
+              ],
+              "result": {
+                "name": "y_reg",
+                "shape": [
+                  4
+                ],
+                "storage_dtype": "bf16"
+              },
+              "type": "ElementwiseOpSpec"
+            },
+            "timing": null,
+            "type": "Compute",
+            "writes": [
+              "y_reg"
+            ]
+          },
+          {
+            "access": null,
+            "actor": "compute",
+            "bytes": 1024.0,
+            "destination": "global",
+            "engine": "ldst",
+            "latency_extra_s": null,
+            "metadata": {
+              "destination_address": "{\"$type\": \"Address\", \"buffer\": \"y\", \"byte_offset\": {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"bx\", \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 512}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"tx\", \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 4}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 1}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 2}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}, \"indices\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"bx\", \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 512}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"symbol\", \"symbol\": \"tx\", \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 4}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}], \"mask\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"bool\", \"op\": \"const\", \"symbol\": null, \"value\": true}, \"space\": \"global\"}",
+              "destination_buffer": "y",
+              "ir_node": "copy_1",
+              "projection": "issued logical bytes; no physical cacheline/bank proof",
+              "source_address": "{\"$type\": \"Address\", \"buffer\": \"y_reg\", \"byte_offset\": {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 1}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"add\", \"symbol\": null, \"value\": null}, {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 2}], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"mul\", \"symbol\": null, \"value\": null}, \"indices\": [{\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"i64\", \"op\": \"const\", \"symbol\": null, \"value\": 0}], \"mask\": {\"$type\": \"Expr\", \"args\": [], \"buffer\": null, \"dtype\": \"bool\", \"op\": \"const\", \"symbol\": null, \"value\": true}, \"space\": \"private\"}",
+              "source_buffer": "y_reg"
+            },
+            "op_id": "copy_1",
+            "reads": [
+              "y_reg"
+            ],
+            "source": "register",
+            "timing": null,
+            "type": "Store",
+            "writes": []
+          }
+        ],
+        "name": null,
+        "type": "Sequence"
+      },
+      "buffers": [
+        {
+          "dtype": "bf16",
+          "execution_scope": "warpgroup",
+          "name": "x_reg",
+          "shape": [
+            4
+          ],
+          "slots": 1,
+          "storage": "register"
+        },
+        {
+          "dtype": "bf16",
+          "execution_scope": "warpgroup",
+          "name": "y_reg",
+          "shape": [
+            4
+          ],
+          "slots": 1,
+          "storage": "register"
+        }
+      ],
+      "cluster": [
+        1,
+        1,
+        1
+      ],
+      "dispatch_order": "linear_block_id",
+      "grid": null,
+      "metadata": {
+        "compiler_device_sha256": "8af9529b712b8586cb97aed5040ca0517c0129989c661d47ad51b9ecea470e08",
+        "host_binding_sha256": "f9533f0706aab51dcbeac780201d2d48b8560e486660005588960dd422ee5821",
+        "input_domain_contract_json": "{\"execution_ir_sha256\":\"6938496c94f42af68739a33f7d570f0f0454787e551bf1899ba97d1c542903b7\",\"ranges\":[{\"basis\":\"archived uniform generation, conservatively closed after exact endpoint dtype rounding\",\"dtype\":\"bf16\",\"finite\":true,\"kernel_buffer\":\"x\",\"lower\":-1.0,\"parameter_position\":0,\"public_buffer\":\"public_input\",\"tensor\":\"input\",\"upper\":1.0}],\"rule\":\"input_domain.unreachable_native/1\",\"schema\":\"ts-c500.input-domain/1\",\"scope\":\"explicit original input domain; no arbitrary-value or final ISA claim\",\"source_pins\":{\"compile_input\":\"9e7294d99bea07b8b0f0bdd7d3031c250b1e6c948eb2eefcf1857e1c4230e8d8\",\"frozen_source\":\"47211799184431391ddb39e85f921bb121f2d2a5af6dd1f5132a53784735d407\",\"host\":\"f9533f0706aab51dcbeac780201d2d48b8560e486660005588960dd422ee5821\",\"inputs\":\"21a81d97c8f64a1af78752ac8de97a4568e26d7c1040fe00733e6ec78750d2bb\",\"llvm\":\"eccc3e60b6c4a8990eb7ae00c1d61bc41655c8653a48d07753ee394df098f46a\"}}",
+        "input_domain_contract_sha256": "fda9b82e0437ac3b2602dfc68487d5f600517f368159857a71488cc76a5842d2",
+        "policy": "c500.m2.fixed/1",
+        "resource_scope": "logical allocation approximation; direct resources kept in IR"
+      },
+      "name": "main_kernel",
+      "requires_arch": [],
+      "residency": "auto",
+      "scheduler": "static_dispatch",
+      "storage_groups": [],
+      "threads": 128,
+      "work_axes": [
+        {
+          "extent": 1,
+          "name": "bz"
+        },
+        {
+          "extent": 1,
+          "name": "by"
+        },
+        {
+          "extent": 524288,
+          "name": "bx"
+        }
+      ],
+      "work_units": null
+    }
+  ],
+  "metadata": {},
+  "name": "main_kernel_program",
+  "schema": "tilesight.program/1"
+}

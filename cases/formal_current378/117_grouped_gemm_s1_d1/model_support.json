@@ -1,0 +1,24 @@
+{
+  "scope": {
+    "assumption": "whole-tile DDR-L2-SMEM model assumption, not compiler fact/hardware witness; LDST=SMEM required, no fourth stage; original completion protected",
+    "baseline_index_sha256": "c94ea4bc4c5c1add2e4d0fef4aee715c920a6ffa64303ed52652ec5dcaf03788",
+    "evidence_control": "fresh full source/IR/gate/address/cache audits; correct only demonstrable mismatch; otherwise exactly reproduce latest current",
+    "experiments": "both evidence_corrected control and three_stage candidate for both cases; freeze all four before analyze; actual official CPU and fresh-process external replay; freeze outputs before compare",
+    "forbidden": [
+      "publish current",
+      "delete history",
+      "GPU",
+      "new measurements",
+      "install/rebuild",
+      "resurrect stopped experiments"
+    ],
+    "legal_window": "pipeline_main_loop 127 iterations: prefetch_B_next to load_A_0, between them only source-proved zero-trip branches; no barrier/compute/K boundary crossed; initial B0 and last A127 standalone",
+    "numeric_parameters": "unchanged bandwidth/cache/options/context/work/loop/barrier/residency; no target latencies or APE policy selection",
+    "pipeline": "existing unchanged whole_tile_three_stage_pipeline: C[i,r]=max(C[i-1,r],C[i,r-1])+S[i,r]; retain original lowered Bnext before Acurrent order, not Dense A/B ordering",
+    "run_id": "grouped_three_stage2_20261114_c2878a3f",
+    "scope": "117_grouped_gemm two original configurations only; user confirmed 114/four are typos",
+    "strict_blind": "FAIL_NOT_CERTIFIABLE/nonblind_engineering_candidate"
+  },
+  "status": "source audited original-only Grouped; explicit whole-tile model hypothesis when enabled",
+  "variant": "three_stage"
+}

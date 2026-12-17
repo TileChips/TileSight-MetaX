@@ -1,0 +1,535 @@
+{
+  "095_group_norm_fwd_s2_d2": {
+    "identity": {
+      "case": "095_group_norm_fwd_s2_d2",
+      "operator": "095_group_norm_fwd",
+      "operator_label": "Normalization / group_norm_fwd",
+      "dtype_label": "bfloat16",
+      "measurement_status": "PASS\uff08\u5c40\u90e8\u7f16\u8bd1\u4fee\u590d\uff09",
+      "measurement_scope": "case_local_compile_fix",
+      "selected_evidence": "095_group_norm_fwd/095_group_norm_fwd_s2_d2/runs/pack_maca_fix_20261029",
+      "report_link": "095_group_norm_fwd/095_group_norm_fwd_s2_d2/runs/pack_maca_fix_20261029/result.json",
+      "report_line": 324,
+      "admission": "candidate",
+      "exclusion_reason": null,
+      "historical_root": "095_group_norm_fwd/095_group_norm_fwd_s2_d2 (historical FAIL, preserved)",
+      "program_review": "not_started",
+      "model_support": "not_certified"
+    },
+    "archive_root": "run/150Test_TS_predict_20261030/095_group_norm_fwd/095_group_norm_fwd_s2_d2/runs/static_20261030_9e91a1e4",
+    "allowed_roots": [
+      "run/150Test_TS_predict_20261030/095_group_norm_fwd/095_group_norm_fwd_s2_d2"
+    ],
+    "manifests": [
+      {
+        "path": "run/150Test_TS_predict_20261030/095_group_norm_fwd/095_group_norm_fwd_s2_d2/runs/static_20261030_9e91a1e4/artifact_manifest.json",
+        "sha256": "a3fb1478525a57d6523514fe4507c7331010a0386bf1a4e143ef457a07545a2b",
+        "files_root": "run/150Test_TS_predict_20261030/095_group_norm_fwd/095_group_norm_fwd_s2_d2/runs/static_20261030_9e91a1e4"
+      }
+    ],
+    "locations": [
+      {
+        "path": "run/150Test_TS_predict_20261030/095_group_norm_fwd/095_group_norm_fwd_s2_d2/runs/static_20261030_9e91a1e4/artifact_locations.json",
+        "sha256": "34e03e97bf2b6f37b9b0d647b9d50623e639633fe1baeeb4fa12a1d5feade893",
+        "local_root": "run/150Test_TS_predict_20261030/095_group_norm_fwd/095_group_norm_fwd_s2_d2/runs/static_20261030_9e91a1e4"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "tir",
+        "role": "tir",
+        "path": "evidence/compilation/jit_00/tir.py"
+      },
+      {
+        "id": "compile_input",
+        "role": "compile_input",
+        "path": "evidence/compilation/compile_00/compile_input.maca"
+      },
+      {
+        "id": "generated",
+        "role": "generated",
+        "path": "evidence/compilation/jit_00/generated_kernel.maca"
+      },
+      {
+        "id": "host",
+        "role": "host",
+        "path": "evidence/compilation/jit_00/generated_host.cpp"
+      },
+      {
+        "id": "llvm",
+        "role": "llvm",
+        "path": "ir/compile_00/kernel.ll"
+      },
+      {
+        "id": "binary",
+        "role": "binary",
+        "path": "evidence/compilation/compile_00/kernel.mcbin"
+      },
+      {
+        "id": "llvm_command",
+        "role": "llvm_command",
+        "path": "ir/compile_00/kernel.llvmcmd"
+      },
+      {
+        "id": "bitcode",
+        "role": "bitcode",
+        "path": "ir/compile_00/kernel.llvmbc"
+      },
+      {
+        "id": "extraction",
+        "role": "extraction",
+        "path": "ir/compile_00/extraction.json"
+      },
+      {
+        "id": "actual_config",
+        "role": "actual_config",
+        "path": "evidence/actual_configuration.json"
+      },
+      {
+        "id": "inputs",
+        "role": "inputs",
+        "path": "evidence/inputs.json"
+      },
+      {
+        "id": "invocation",
+        "role": "invocation",
+        "path": "evidence/invocation.json"
+      },
+      {
+        "id": "compile_records",
+        "role": "compile_records",
+        "path": "evidence/compile_invocations.json"
+      },
+      {
+        "id": "jit_records",
+        "role": "jit_records",
+        "path": "evidence/jit_invocations.json"
+      },
+      {
+        "id": "resolved",
+        "role": "resolved",
+        "path": "evidence/resolved_kernels.json"
+      },
+      {
+        "id": "source_hashes",
+        "role": "source_hashes",
+        "path": "evidence/source_hashes.json"
+      },
+      {
+        "id": "environment",
+        "role": "environment",
+        "path": "evidence/environment.json"
+      }
+    ]
+  },
+  "131_conv3d_s2_d1": {
+    "identity": {
+      "case": "131_conv3d_s2_d1",
+      "operator": "131_conv3d",
+      "operator_label": "Conv / conv3d",
+      "dtype_label": "float16",
+      "measurement_status": "PASS",
+      "measurement_scope": "original_environment",
+      "selected_evidence": "131_conv3d/131_conv3d_s2_d1",
+      "report_link": "131_conv3d/131_conv3d_s2_d1/result.json",
+      "report_line": 361,
+      "admission": "candidate",
+      "exclusion_reason": null,
+      "historical_root": null,
+      "program_review": "not_started",
+      "model_support": "not_certified"
+    },
+    "archive_root": "run/150Test_TS_predict_20261030/131_conv3d/131_conv3d_s2_d1/runs/static_20261030_9e91a1e4",
+    "allowed_roots": [
+      "run/150Test_TS_predict_20261030/131_conv3d/131_conv3d_s2_d1"
+    ],
+    "manifests": [
+      {
+        "path": "run/150Test_TS_predict_20261030/131_conv3d/131_conv3d_s2_d1/runs/static_20261030_9e91a1e4/artifact_manifest.json",
+        "sha256": "922532bdbdb8730c003a54309e82bff986635a4eaf76df9989113f1dbf4a3f90",
+        "files_root": "run/150Test_TS_predict_20261030/131_conv3d/131_conv3d_s2_d1/runs/static_20261030_9e91a1e4"
+      },
+      {
+        "path": "run/150Test_TS_predict_20261030/131_conv3d/131_conv3d_s2_d1/prediction_current/archive_freeze.json",
+        "sha256": "cc1bfe44cf3ca6d9ba95f48557fc1f953e947ab282f2cf61b1a56e59f0226610",
+        "files_root": "run/150Test_TS_predict_20261030/131_conv3d/131_conv3d_s2_d1/prediction_current"
+      }
+    ],
+    "locations": [
+      {
+        "path": "run/150Test_TS_predict_20261030/131_conv3d/131_conv3d_s2_d1/runs/static_20261030_9e91a1e4/artifact_locations.json",
+        "sha256": "6c69dc6cc892e0cc4ac5d22bdcb469fb93a25d7f12468545ce0e925a356e3eb0",
+        "local_root": "run/150Test_TS_predict_20261030/131_conv3d/131_conv3d_s2_d1/runs/static_20261030_9e91a1e4"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "tir",
+        "role": "tir",
+        "path": "evidence/compilation/jit_00/tir.py"
+      },
+      {
+        "id": "compile_input",
+        "role": "compile_input",
+        "path": "evidence/compilation/compile_00/compile_input.maca"
+      },
+      {
+        "id": "generated",
+        "role": "generated",
+        "path": "evidence/compilation/jit_00/generated_kernel.maca"
+      },
+      {
+        "id": "host",
+        "role": "host",
+        "path": "evidence/compilation/jit_00/generated_host.cpp"
+      },
+      {
+        "id": "llvm",
+        "role": "llvm",
+        "path": "ir/compile_00/kernel.ll"
+      },
+      {
+        "id": "binary",
+        "role": "binary",
+        "path": "evidence/compilation/compile_00/kernel.mcbin"
+      },
+      {
+        "id": "llvm_command",
+        "role": "llvm_command",
+        "path": "ir/compile_00/kernel.llvmcmd"
+      },
+      {
+        "id": "bitcode",
+        "role": "bitcode",
+        "path": "ir/compile_00/kernel.llvmbc"
+      },
+      {
+        "id": "extraction",
+        "role": "extraction",
+        "path": "ir/compile_00/extraction.json"
+      },
+      {
+        "id": "actual_config",
+        "role": "actual_config",
+        "path": "evidence/actual_configuration.json"
+      },
+      {
+        "id": "inputs",
+        "role": "inputs",
+        "path": "evidence/inputs.json"
+      },
+      {
+        "id": "invocation",
+        "role": "invocation",
+        "path": "evidence/invocation.json"
+      },
+      {
+        "id": "compile_records",
+        "role": "compile_records",
+        "path": "evidence/compile_invocations.json"
+      },
+      {
+        "id": "jit_records",
+        "role": "jit_records",
+        "path": "evidence/jit_invocations.json"
+      },
+      {
+        "id": "resolved",
+        "role": "resolved",
+        "path": "evidence/resolved_kernels.json"
+      },
+      {
+        "id": "source_hashes",
+        "role": "source_hashes",
+        "path": "evidence/source_hashes.json"
+      },
+      {
+        "id": "environment",
+        "role": "environment",
+        "path": "evidence/environment.json"
+      },
+      {
+        "id": "frozen_source",
+        "role": "frozen_source",
+        "path": "evidence/worker_snapshot.py"
+      },
+      {
+        "id": "overlay",
+        "role": "overlay",
+        "path": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/131_conv3d/131_conv3d_s2_d1/prediction_current/source/launches_overlay_v1/launches.overlay.json"
+      }
+    ]
+  },
+  "133_pointwise_conv2d_s2_d2": {
+    "identity": {
+      "case": "133_pointwise_conv2d_s2_d2",
+      "operator": "133_pointwise_conv2d",
+      "operator_label": "Conv / pointwise_conv2d",
+      "dtype_label": "bfloat16",
+      "measurement_status": "PASS",
+      "measurement_scope": "original_environment",
+      "selected_evidence": "133_pointwise_conv2d/133_pointwise_conv2d_s2_d2",
+      "report_link": "133_pointwise_conv2d/133_pointwise_conv2d_s2_d2/result.json",
+      "report_line": 368,
+      "admission": "candidate",
+      "exclusion_reason": null,
+      "historical_root": null,
+      "program_review": "not_started",
+      "model_support": "not_certified"
+    },
+    "archive_root": "run/150Test_TS_predict_20261030/133_pointwise_conv2d/133_pointwise_conv2d_s2_d2/runs/static_20261030_9e91a1e4",
+    "allowed_roots": [
+      "run/150Test_TS_predict_20261030/133_pointwise_conv2d/133_pointwise_conv2d_s2_d2"
+    ],
+    "manifests": [
+      {
+        "path": "run/150Test_TS_predict_20261030/133_pointwise_conv2d/133_pointwise_conv2d_s2_d2/runs/static_20261030_9e91a1e4/artifact_manifest.json",
+        "sha256": "f06ffacab8fca0a2347cee83a7c799e5a00bf4faffa8b21062e37979f89694e3",
+        "files_root": "run/150Test_TS_predict_20261030/133_pointwise_conv2d/133_pointwise_conv2d_s2_d2/runs/static_20261030_9e91a1e4"
+      }
+    ],
+    "locations": [
+      {
+        "path": "run/150Test_TS_predict_20261030/133_pointwise_conv2d/133_pointwise_conv2d_s2_d2/runs/static_20261030_9e91a1e4/artifact_locations.json",
+        "sha256": "f9aafdb741f22c1c40e0c20149c0a0b80a5e56e32d155fe39d2d984a899b6fc3",
+        "local_root": "run/150Test_TS_predict_20261030/133_pointwise_conv2d/133_pointwise_conv2d_s2_d2/runs/static_20261030_9e91a1e4"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "tir",
+        "role": "tir",
+        "path": "evidence/compilation/jit_00/tir.py"
+      },
+      {
+        "id": "compile_input",
+        "role": "compile_input",
+        "path": "evidence/compilation/compile_00/compile_input.maca"
+      },
+      {
+        "id": "generated",
+        "role": "generated",
+        "path": "evidence/compilation/jit_00/generated_kernel.maca"
+      },
+      {
+        "id": "host",
+        "role": "host",
+        "path": "evidence/compilation/jit_00/generated_host.cpp"
+      },
+      {
+        "id": "llvm",
+        "role": "llvm",
+        "path": "ir/compile_00/kernel.ll"
+      },
+      {
+        "id": "binary",
+        "role": "binary",
+        "path": "evidence/compilation/compile_00/kernel.mcbin"
+      },
+      {
+        "id": "llvm_command",
+        "role": "llvm_command",
+        "path": "ir/compile_00/kernel.llvmcmd"
+      },
+      {
+        "id": "bitcode",
+        "role": "bitcode",
+        "path": "ir/compile_00/kernel.llvmbc"
+      },
+      {
+        "id": "extraction",
+        "role": "extraction",
+        "path": "ir/compile_00/extraction.json"
+      },
+      {
+        "id": "actual_config",
+        "role": "actual_config",
+        "path": "evidence/actual_configuration.json"
+      },
+      {
+        "id": "inputs",
+        "role": "inputs",
+        "path": "evidence/inputs.json"
+      },
+      {
+        "id": "invocation",
+        "role": "invocation",
+        "path": "evidence/invocation.json"
+      },
+      {
+        "id": "compile_records",
+        "role": "compile_records",
+        "path": "evidence/compile_invocations.json"
+      },
+      {
+        "id": "jit_records",
+        "role": "jit_records",
+        "path": "evidence/jit_invocations.json"
+      },
+      {
+        "id": "resolved",
+        "role": "resolved",
+        "path": "evidence/resolved_kernels.json"
+      },
+      {
+        "id": "source_hashes",
+        "role": "source_hashes",
+        "path": "evidence/source_hashes.json"
+      },
+      {
+        "id": "environment",
+        "role": "environment",
+        "path": "evidence/environment.json"
+      },
+      {
+        "id": "frozen_source",
+        "role": "frozen_source",
+        "path": "evidence/worker_snapshot.py"
+      }
+    ]
+  },
+  "001_add_s1_d1": {
+    "identity": {
+      "case": "001_add_s1_d1",
+      "operator": "001_add",
+      "operator_label": "Elementwise / add",
+      "dtype_label": "float16",
+      "measurement_status": "PASS",
+      "measurement_scope": "original_environment",
+      "selected_evidence": "001_add/001_add_s1_d1",
+      "report_link": "001_add/001_add_s1_d1/result.json",
+      "report_line": 25,
+      "admission": "candidate",
+      "exclusion_reason": null,
+      "historical_root": null,
+      "program_review": "not_started",
+      "model_support": "not_certified"
+    },
+    "archive_root": "run/150Test_TS_predict_20261030/001_add/001_add_s1_d1/runs/static_20261030_9e91a1e4",
+    "allowed_roots": [
+      "run/150Test_TS_predict_20261030/001_add/001_add_s1_d1"
+    ],
+    "manifests": [
+      {
+        "path": "run/150Test_TS_predict_20261030/001_add/001_add_s1_d1/runs/static_20261030_9e91a1e4/artifact_manifest.json",
+        "sha256": "3ca93bdeb1eb712f58f68a0cf1b85d3e6364c9963f9a28b109c9f78f5fd3e89d",
+        "files_root": "run/150Test_TS_predict_20261030/001_add/001_add_s1_d1/runs/static_20261030_9e91a1e4"
+      }
+    ],
+    "locations": [
+      {
+        "path": "run/150Test_TS_predict_20261030/001_add/001_add_s1_d1/runs/static_20261030_9e91a1e4/artifact_locations.json",
+        "sha256": "fc85e38e1e3a1b6bc5d28a262a28b621ccab68980f692843ff7785f8d3af2cce",
+        "local_root": "run/150Test_TS_predict_20261030/001_add/001_add_s1_d1/runs/static_20261030_9e91a1e4"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "tir",
+        "role": "tir",
+        "path": "evidence/compilation/jit_00/tir.py"
+      },
+      {
+        "id": "compile_input",
+        "role": "compile_input",
+        "path": "evidence/compilation/compile_00/compile_input.maca"
+      },
+      {
+        "id": "generated",
+        "role": "generated",
+        "path": "evidence/compilation/jit_00/generated_kernel.maca"
+      },
+      {
+        "id": "host",
+        "role": "host",
+        "path": "evidence/compilation/jit_00/generated_host.cpp"
+      },
+      {
+        "id": "llvm",
+        "role": "llvm",
+        "path": "ir/compile_00/kernel.ll"
+      },
+      {
+        "id": "binary",
+        "role": "binary",
+        "path": "evidence/compilation/compile_00/kernel.mcbin"
+      },
+      {
+        "id": "llvm_command",
+        "role": "llvm_command",
+        "path": "ir/compile_00/kernel.llvmcmd"
+      },
+      {
+        "id": "bitcode",
+        "role": "bitcode",
+        "path": "ir/compile_00/kernel.llvmbc"
+      },
+      {
+        "id": "extraction",
+        "role": "extraction",
+        "path": "ir/compile_00/extraction.json"
+      },
+      {
+        "id": "actual_config",
+        "role": "actual_config",
+        "path": "evidence/actual_configuration.json"
+      },
+      {
+        "id": "inputs",
+        "role": "inputs",
+        "path": "evidence/inputs.json"
+      },
+      {
+        "id": "invocation",
+        "role": "invocation",
+        "path": "evidence/invocation.json"
+      },
+      {
+        "id": "compile_records",
+        "role": "compile_records",
+        "path": "evidence/compile_invocations.json"
+      },
+      {
+        "id": "jit_records",
+        "role": "jit_records",
+        "path": "evidence/jit_invocations.json"
+      },
+      {
+        "id": "resolved",
+        "role": "resolved",
+        "path": "evidence/resolved_kernels.json"
+      },
+      {
+        "id": "source_hashes",
+        "role": "source_hashes",
+        "path": "evidence/source_hashes.json"
+      },
+      {
+        "id": "environment",
+        "role": "environment",
+        "path": "evidence/environment.json"
+      },
+      {
+        "id": "frozen_source",
+        "role": "frozen_source",
+        "path": "evidence/worker_snapshot.py"
+      }
+    ],
+    "format_checks": [
+      {
+        "path": "run/150Test_TS_predict_20261030/001_add/001_add_s1_d1/prediction_current/freeze_scope.json",
+        "sha256": "db11f3e473ef0a8a8fe07bfe9cbcf2b819d5b6f73460d56322ac6d84aa45e8ba"
+      },
+      {
+        "path": "run/150Test_TS_predict_20261030/074_cumsum/074_cumsum_s1_d1/prediction_current/source_scope.json",
+        "sha256": "f4b5fb0dab25dbe312f16361fdb2ceb04f7eda7c34eb4c8b6f6f19e56d7804dc"
+      }
+    ],
+    "mapping_check": {
+      "root": "run/150Test_TS_predict_20261030/001_add/001_add_s1_d1/prediction_current",
+      "manifest_path": "run/150Test_TS_predict_20261030/001_add/001_add_s1_d1/prediction_current/archive_freeze.json",
+      "manifest_sha256": "93948f02de01a029a667b7add5e306f70f5cf5825b1513c479e2a5434301ade4",
+      "locations_sha256": "346657fbe6e4269d884b42d9aacd3eb7612b3b94a84ba0938f7342c2a5193d54"
+    }
+  }
+}

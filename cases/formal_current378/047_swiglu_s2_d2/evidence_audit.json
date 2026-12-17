@@ -1,0 +1,437 @@
+{
+  "auditor_version": "independent-direct-public/1",
+  "diagnostics": [],
+  "independence": "raw source/native/C/host/metadata; no family extractor/model or Builder expected facts",
+  "lines": [
+    {
+      "domain": "source allocations, not occupancy",
+      "fact_kind": "distinct TIR CTA logical and compiled per-thread private shape identities",
+      "gap": "",
+      "id": "resource_identity_and_scope",
+      "ir_nodes": [
+        "thread_region"
+      ],
+      "macro_or_optimization": null,
+      "method": "ts-c500.resource-identity-provenance/2",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent source allocation identity",
+          "origin": "static_parse",
+          "sha256": "d7cb0ad4a773e712b2322b06e5a8ef22758c6fea7d28127ebb3f7436b1a018c7"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent source allocation identity",
+          "origin": "static_parse",
+          "sha256": "15b429321b1d999001a272fda936572d6dd13ce77f287e51504672c73beaf681"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "main_kernel"
+    },
+    {
+      "domain": "selected core direct-public execution",
+      "fact_kind": "actual core launch, separate binary/host and ordered binding identities",
+      "gap": "",
+      "id": "launch_identity",
+      "ir_nodes": [
+        "load_view_0",
+        "load_view_1",
+        "scalar_value",
+        "scalar_lanes",
+        "store_output",
+        "thread_region"
+      ],
+      "macro_or_optimization": null,
+      "method": "independently parsed source/C/native or actual CPU bytes",
+      "sources": [
+        {
+          "artifact_id": "binary",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "binary",
+          "locator": "independent launch_identity",
+          "origin": "static_parse",
+          "sha256": "32b6868c021c72c93b2c6f53d735e0c5bbf45554f3214f7fa8599c53cc173294"
+        },
+        {
+          "artifact_id": "host",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "host",
+          "locator": "independent launch_identity",
+          "origin": "static_parse",
+          "sha256": "f85f53c5242099086146b984c7359f2c303dfc344795d7e4a70749cfe1b3a24b"
+        },
+        {
+          "artifact_id": "actual_config",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "actual_config",
+          "locator": "independent launch_identity",
+          "origin": "static_parse",
+          "sha256": "47130bdeab265149ed0d4422e3eed6431a5d7c46206725576bdadd6212100936"
+        },
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent launch_identity",
+          "origin": "static_parse",
+          "sha256": "d7cb0ad4a773e712b2322b06e5a8ef22758c6fea7d28127ebb3f7436b1a018c7"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent launch_identity",
+          "origin": "static_parse",
+          "sha256": "15b429321b1d999001a272fda936572d6dd13ce77f287e51504672c73beaf681"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "main_kernel"
+    },
+    {
+      "domain": "selected core direct-public execution",
+      "fact_kind": "all source/public/private/logical buffers, full shape/stride/dtype/alias/offset/identity/lifetime; logical native views not physical allocations",
+      "gap": "",
+      "id": "buffer_roots",
+      "ir_nodes": [
+        "load_view_0",
+        "load_view_1",
+        "scalar_value",
+        "scalar_lanes",
+        "store_output",
+        "thread_region"
+      ],
+      "macro_or_optimization": null,
+      "method": "independently parsed source/C/native or actual CPU bytes",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent buffer_roots",
+          "origin": "static_parse",
+          "sha256": "d7cb0ad4a773e712b2322b06e5a8ef22758c6fea7d28127ebb3f7436b1a018c7"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent buffer_roots",
+          "origin": "static_parse",
+          "sha256": "15b429321b1d999001a272fda936572d6dd13ce77f287e51504672c73beaf681"
+        },
+        {
+          "artifact_id": "host",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "host",
+          "locator": "independent buffer_roots",
+          "origin": "static_parse",
+          "sha256": "f85f53c5242099086146b984c7359f2c303dfc344795d7e4a70749cfe1b3a24b"
+        },
+        {
+          "artifact_id": "inputs",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "inputs",
+          "locator": "independent buffer_roots",
+          "origin": "static_parse",
+          "sha256": "0240a80ac7421fa9e91106f01114589ef5c7694bc78ca3979c3e6b353284de0f"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "main_kernel"
+    },
+    {
+      "domain": "selected core direct-public execution",
+      "fact_kind": "complete exact reachable native instructions, typed fields/SSA operands/CFG/expression/order once",
+      "gap": "",
+      "id": "native_inventory",
+      "ir_nodes": [
+        "load_view_0",
+        "load_view_1",
+        "scalar_value",
+        "scalar_lanes",
+        "store_output",
+        "thread_region"
+      ],
+      "macro_or_optimization": null,
+      "method": "independently parsed source/C/native or actual CPU bytes",
+      "sources": [
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent native_inventory",
+          "origin": "static_parse",
+          "sha256": "fe7ef2f3cc3fe8108d4cb10f406e019a7ca85331b84da10f3b250e1c93d022d7"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "main_kernel"
+    },
+    {
+      "domain": "selected core direct-public execution",
+      "fact_kind": "every canonical node/buffer/domain source hash matches admitted source",
+      "gap": "",
+      "id": "sources",
+      "ir_nodes": [
+        "load_view_0",
+        "load_view_1",
+        "scalar_value",
+        "scalar_lanes",
+        "store_output",
+        "thread_region"
+      ],
+      "macro_or_optimization": null,
+      "method": "independently parsed source/C/native or actual CPU bytes",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent sources",
+          "origin": "static_parse",
+          "sha256": "d7cb0ad4a773e712b2322b06e5a8ef22758c6fea7d28127ebb3f7436b1a018c7"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent sources",
+          "origin": "static_parse",
+          "sha256": "15b429321b1d999001a272fda936572d6dd13ce77f287e51504672c73beaf681"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent sources",
+          "origin": "static_parse",
+          "sha256": "fe7ef2f3cc3fe8108d4cb10f406e019a7ca85331b84da10f3b250e1c93d022d7"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "main_kernel"
+    },
+    {
+      "domain": "selected core direct-public execution",
+      "fact_kind": "all actual address views, lane/held indices, typed math, exact byte/count units, domains and execution order",
+      "gap": "",
+      "id": "canonical_structure",
+      "ir_nodes": [
+        "load_view_0",
+        "load_view_1",
+        "scalar_value",
+        "scalar_lanes",
+        "store_output",
+        "thread_region"
+      ],
+      "macro_or_optimization": null,
+      "method": "independently parsed source/C/native or actual CPU bytes",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent canonical_structure",
+          "origin": "static_parse",
+          "sha256": "d7cb0ad4a773e712b2322b06e5a8ef22758c6fea7d28127ebb3f7436b1a018c7"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent canonical_structure",
+          "origin": "static_parse",
+          "sha256": "15b429321b1d999001a272fda936572d6dd13ce77f287e51504672c73beaf681"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent canonical_structure",
+          "origin": "static_parse",
+          "sha256": "fe7ef2f3cc3fe8108d4cb10f406e019a7ca85331b84da10f3b250e1c93d022d7"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "main_kernel"
+    },
+    {
+      "domain": "selected core direct-public execution",
+      "fact_kind": "{\"LLVM\": {\"proved_address_SSA\": [\"0\", \"1\", \"add\", \"add.ptr\", \"add.ptr13\", \"add.ptr91\", \"idx.ext\", \"mul\", \"mul4\"], \"public_memory_sites\": [{\"Q_bytes\": [\"add\", [\"scale\", [\"var\", \"bx\"], 512], [\"scale\", [\"var\", \"tx\"], 4]], \"bytes\": 4, \"first_lane\": 0, \"id\": \"2\", \"kind\": \"load\", \"logical_input_or_output\": 1, \"proof\": {\"proof\": \"canonical algebraic equality\", \"residues\": 0, \"status\": \"pass\"}, \"root\": \"x\"}, {\"Q_bytes\": [\"add\", [\"scale\", [\"var\", \"bx\"], 512], [\"scale\", [\"var\", \"tx\"], 4], [\"const\", 28672]], \"bytes\": 4, \"first_lane\": 0, \"id\": \"3\", \"kind\": \"load\", \"logical_input_or_output\": 0, \"proof\": {\"proof\": \"canonical algebraic equality\", \"residues\": 0, \"status\": \"pass\"}, \"root\": \"x\"}, {\"Q_bytes\": [\"add\", [\"scale\", [\"var\", \"bx\"], 512], [\"scale\", [\"var\", \"tx\"], 4]], \"bytes\": 4, \"first_lane\": 0, \"id\": \"site_238\", \"kind\": \"store\", \"logical_input_or_output\": 2, \"proof\": {\"proof\": \"canonical algebraic equality\", \"residues\": 0, \"status\": \"pass\"}, \"root\": \"y\"}], \"scope\": \"all source/native public words, complete spatial periods and coordinate def-use/acyclic work domain\", \"status\": \"pass\"}, \"MACA\": {\"duplicate_reads\": \"syntactic replicated scalar pack reads may be CSE; actual LLVM issued traffic counted independently\", \"sites\": [{\"Q_elements\": [\"add\", [\"scale\", [\"var\", \"bx\"], 256], [\"scale\", [\"var\", \"tx\"], 2]], \"bytes\": 4, \"kind\": \"load\", \"logical_input_or_output\": 1, \"proof\": {\"proof\": \"canonical algebraic equality\", \"residues\": 0, \"status\": \"pass\"}, \"root\": \"x\"}, {\"Q_elements\": [\"add\", [\"scale\", [\"var\", \"bx\"], 256], [\"scale\", [\"var\", \"tx\"], 2], [\"const\", 14336]], \"bytes\": 4, \"kind\": \"load\", \"logical_input_or_output\": 0, \"proof\": {\"proof\": \"canonical algebraic equality\", \"residues\": 0, \"status\": \"pass\"}, \"root\": \"x\"}, {\"Q_elements\": [\"add\", [\"scale\", [\"var\", \"bx\"], 256], [\"scale\", [\"var\", \"tx\"], 2]], \"bytes\": 4, \"kind\": \"store\", \"logical_input_or_output\": 2, \"proof\": {\"proof\": \"canonical algebraic equality\", \"residues\": 0, \"status\": \"pass\"}, \"root\": \"y\"}], \"source\": \"all actual C public reads/writes and complete AST coordinate uses\", \"status\": \"pass\"}}",
+      "gap": "",
+      "id": "complete_spatial",
+      "ir_nodes": [
+        "load_view_0",
+        "load_view_1",
+        "scalar_value",
+        "scalar_lanes",
+        "store_output",
+        "thread_region"
+      ],
+      "macro_or_optimization": null,
+      "method": "independently parsed source/C/native or actual CPU bytes",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent complete_spatial",
+          "origin": "static_parse",
+          "sha256": "d7cb0ad4a773e712b2322b06e5a8ef22758c6fea7d28127ebb3f7436b1a018c7"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent complete_spatial",
+          "origin": "static_parse",
+          "sha256": "15b429321b1d999001a272fda936572d6dd13ce77f287e51504672c73beaf681"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent complete_spatial",
+          "origin": "static_parse",
+          "sha256": "fe7ef2f3cc3fe8108d4cb10f406e019a7ca85331b84da10f3b250e1c93d022d7"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "main_kernel"
+    },
+    {
+      "domain": "selected core direct-public execution",
+      "fact_kind": "{\"conditional_actual_path\": \"loop-free\", \"count_scope\": \"LLVM lane instruction-equivalents / source logical lanes; no final ISA/physical transactions claim\", \"errors\": [], \"explicit_relation_sites\": 19, \"status\": \"pass\", \"value_instruction_sites\": 39}",
+      "gap": "",
+      "id": "unique_native_work",
+      "ir_nodes": [
+        "load_view_0",
+        "load_view_1",
+        "scalar_value",
+        "scalar_lanes",
+        "store_output",
+        "thread_region"
+      ],
+      "macro_or_optimization": null,
+      "method": "independently parsed source/C/native or actual CPU bytes",
+      "sources": [
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent unique_native_work",
+          "origin": "static_parse",
+          "sha256": "fe7ef2f3cc3fe8108d4cb10f406e019a7ca85331b84da10f3b250e1c93d022d7"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent unique_native_work",
+          "origin": "static_parse",
+          "sha256": "15b429321b1d999001a272fda936572d6dd13ce77f287e51504672c73beaf681"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "main_kernel"
+    },
+    {
+      "domain": "selected core direct-public execution",
+      "fact_kind": "{\"checks\": 32, \"limits\": \"finite data, ideal recognized helpers; no all-input/FTZ/NaN-payload/final ISA/physical-cost or original inputs.pt claim\", \"original_shape_lazy_byte_memory\": true, \"probes\": 16, \"scope\": \"complete source/C/native address and coordinate closure before origin finite byte-value witness; source typed casts/ordered selects and exact LLVM/native helper graph\", \"source_inputs_readonly\": true, \"spatial_first\": true, \"status\": \"pass\"}",
+      "gap": "",
+      "id": "actual_three_source_values",
+      "ir_nodes": [
+        "load_view_0",
+        "load_view_1",
+        "scalar_value",
+        "scalar_lanes",
+        "store_output",
+        "thread_region"
+      ],
+      "macro_or_optimization": null,
+      "method": "independently parsed source/C/native or actual CPU bytes",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent actual_three_source_values",
+          "origin": "static_parse",
+          "sha256": "d7cb0ad4a773e712b2322b06e5a8ef22758c6fea7d28127ebb3f7436b1a018c7"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent actual_three_source_values",
+          "origin": "static_parse",
+          "sha256": "15b429321b1d999001a272fda936572d6dd13ce77f287e51504672c73beaf681"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent actual_three_source_values",
+          "origin": "static_parse",
+          "sha256": "fe7ef2f3cc3fe8108d4cb10f406e019a7ca85331b84da10f3b250e1c93d022d7"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "main_kernel"
+    },
+    {
+      "domain": "selected core direct-public execution",
+      "fact_kind": "{\"outputs\": 18, \"scope\": \"multiple original spatial points after complete proof; source inputs readonly, IR aliases/copies/math/outputs actually used, not original inputs\", \"status\": \"pass\"}",
+      "gap": "",
+      "id": "candidate_byte_paths",
+      "ir_nodes": [
+        "load_view_0",
+        "load_view_1",
+        "scalar_value",
+        "scalar_lanes",
+        "store_output",
+        "thread_region"
+      ],
+      "macro_or_optimization": null,
+      "method": "independently parsed source/C/native or actual CPU bytes",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent candidate_byte_paths",
+          "origin": "static_parse",
+          "sha256": "d7cb0ad4a773e712b2322b06e5a8ef22758c6fea7d28127ebb3f7436b1a018c7"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent candidate_byte_paths",
+          "origin": "static_parse",
+          "sha256": "15b429321b1d999001a272fda936572d6dd13ce77f287e51504672c73beaf681"
+        },
+        {
+          "artifact_id": "inputs",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "inputs",
+          "locator": "independent candidate_byte_paths",
+          "origin": "static_parse",
+          "sha256": "0240a80ac7421fa9e91106f01114589ef5c7694bc78ca3979c3e6b353284de0f"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "main_kernel"
+    }
+  ],
+  "schema": "ts-c500.audit/1.0",
+  "semantic_coverage": "complete admitted spatial/address/work domain plus finite values; not all-input/final ISA or exact physical cost",
+  "status": "pass"
+}

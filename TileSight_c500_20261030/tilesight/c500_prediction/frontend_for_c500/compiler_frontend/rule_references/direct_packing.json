@@ -1,0 +1,11 @@
+{
+  "schema": "ts-c500.independent-rule-reference/1",
+  "source_path": "/data/c500/c500_learning/src/TileLang_MetaX_0_1_13_ee99db66/src/tl_templates/maca/common.h",
+  "commit": "ee99db668929e2da70b1e01ae70d0f59bb0e455d",
+  "source_sha256": "e2409afa8a9521ce7148d70d75023a6d2aff8d9595490fe79f09be00ba2cf8a7",
+  "classification": "independent current same-version source definition for pure packing; not a claim of exact historical compile header hash",
+  "historical_header_hash_proven": false,
+  "definitions": "// Pack two half_t values.\nTL_DEVICE unsigned __pack_half2(const half_t x, const half_t y) {\n  unsigned v0 = *((unsigned short *)&x);\n  unsigned v1 = *((unsigned short *)&y);\n  return (v1 << 16) | v0;\n}\n\n// Pack two bfloat16_t values.\nTL_DEVICE unsigned __pack_maca_bfloat162(const bfloat16_t x,\n                                         const bfloat16_t y) {\n  unsigned v0 = *((unsigned short *)&x);\n  unsigned v1 = *((unsigned short *)&y);\n  return (v1 << 16) | v0;\n}\n\n",
+  "semantic_contract": "two already typed 16-bit values retain exact low/high bit positions, no numerical arithmetic or extra C-level charge; actual selected LLVM/native producer graph and finite C/native values independently audited",
+  "make_uint": "typed aggregate lane construction, arity and scalar lane types validated; no arbitrary make_* fallback"
+}

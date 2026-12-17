@@ -1,0 +1,585 @@
+{
+  "changed": 30,
+  "gains": 19,
+  "index_sha256": "37250a62369a7b35ecbea9dc8bdea7abfcb8849b3706b70d36593a1e16a36f5b",
+  "losses": 11,
+  "new": {
+    "APE_gt100_count": 1,
+    "APE_gt50_count": 72,
+    "APE_le20_count": 191,
+    "MAPE_percent": 27.438465244982055,
+    "Pool32_MAPE_percent": 17.683691509615016,
+    "Pool32_geomean_APE_percent": 10.154827841701849,
+    "geomean_APE_percent": 15.211791174572365,
+    "median_APE_percent": 19.732411757934813,
+    "overprediction_count": 245,
+    "p25_APE_percent": 6.426127224043249,
+    "p75_APE_percent": 39.60899770057538,
+    "p90_APE_percent": 67.23540634666817,
+    "p95_APE_percent": 80.12342422033105
+  },
+  "old": {
+    "APE_gt100_count": 1,
+    "APE_gt50_count": 71,
+    "APE_le20_count": 190,
+    "MAPE_percent": 27.579752595069486,
+    "Pool32_MAPE_percent": 19.35264833252279,
+    "Pool32_geomean_APE_percent": 14.555539909637977,
+    "geomean_APE_percent": 15.682555054196587,
+    "median_APE_percent": 19.843803606033287,
+    "overprediction_count": 237,
+    "p25_APE_percent": 7.316082761391779,
+    "p75_APE_percent": 39.36059538854272,
+    "p90_APE_percent": 67.23540634666817,
+    "p95_APE_percent": 80.12342422033105
+  },
+  "per_case": [
+    {
+      "case": "144_max_pool2d_s1_d1",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/144_max_pool2d/144_max_pool2d_s1_d1/prediction_current",
+      "full_analysis_sha256": "0b3ea7343732af2e782b729dee9a6dbe95128ed3c5ba6c92b5dbd245b1346e05",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_max_pool2d_main_kernel",
+        "kernel_body_us": 87.49634622816559,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 90.05542920311301
+      }
+    },
+    {
+      "case": "144_max_pool2d_s1_d2",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/144_max_pool2d/144_max_pool2d_s1_d2/prediction_current",
+      "full_analysis_sha256": "0f52ebf193ec79fb9855ec4f1ebaedf2968dda79516b76f7e43b2038fa25f729",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_max_pool2d_main_kernel",
+        "kernel_body_us": 93.08996933925972,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 95.64905231420714
+      }
+    },
+    {
+      "case": "144_max_pool2d_s2_d1",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/144_max_pool2d/144_max_pool2d_s2_d1/prediction_current",
+      "full_analysis_sha256": "8caff51ddddc7b56d69579c46c9e0d9d6691b6e3bdd57b8828640e77175ba0ca",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_max_pool2d_main_kernel",
+        "kernel_body_us": 15.08512431899826,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 17.644207293945676
+      }
+    },
+    {
+      "case": "144_max_pool2d_s2_d2",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/144_max_pool2d/144_max_pool2d_s2_d2/prediction_current",
+      "full_analysis_sha256": "6892f3aa1b6617d61a93b11fa0c20840b0cdf074687047d0e9df5ee6ab628c0c",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_max_pool2d_main_kernel",
+        "kernel_body_us": 16.111624330783272,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 18.670707305730687
+      }
+    },
+    {
+      "case": "146_avg_pool1d_s1_d1",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/146_avg_pool1d/146_avg_pool1d_s1_d1/prediction_current",
+      "full_analysis_sha256": "67f6bef60e9ffaea614727bcf7934e924ed46ae2bdb87649595c9fdfe2935bb3",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_avg_pool1d_main_kernel",
+        "kernel_body_us": 251.56742051884848,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 254.1265034937959
+      }
+    },
+    {
+      "case": "146_avg_pool1d_s1_d2",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/146_avg_pool1d/146_avg_pool1d_s1_d2/prediction_current",
+      "full_analysis_sha256": "ab4cc62d530df23f13018b3e93a85f1ecc9a39148614dcb25217731ba5bd6c95",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_avg_pool1d_main_kernel",
+        "kernel_body_us": 251.56742051884848,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 254.1265034937959
+      }
+    },
+    {
+      "case": "146_avg_pool1d_s2_d1",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/146_avg_pool1d/146_avg_pool1d_s2_d1/prediction_current",
+      "full_analysis_sha256": "2321a963990daf71583f97ee21dd685513b1d75d48c8cd76fe8a1b219917ef76",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_avg_pool1d_main_kernel",
+        "kernel_body_us": 825.8103821627185,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 828.3694651376659
+      }
+    },
+    {
+      "case": "146_avg_pool1d_s2_d2",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/146_avg_pool1d/146_avg_pool1d_s2_d2/prediction_current",
+      "full_analysis_sha256": "ed960bff74e70c90b8e8352cca1e60fc756c8ce518792bda0a46c583f8d59663",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_avg_pool1d_main_kernel",
+        "kernel_body_us": 826.4273848554129,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 828.9864678303604
+      }
+    },
+    {
+      "case": "150_adaptive_max_pool2d_s1_d1",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/150_adaptive_max_pool2d/150_adaptive_max_pool2d_s1_d1/prediction_current",
+      "full_analysis_sha256": "90582c764b54b1023062df571831dfb5c7c95f53d58104b2c50077a3b63b3f5d",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_adaptive_max_pool2d_with_indices_main_kernel",
+        "kernel_body_us": 32.38748806551606,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 34.946571040463475
+      }
+    },
+    {
+      "case": "150_adaptive_max_pool2d_s1_d2",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/150_adaptive_max_pool2d/150_adaptive_max_pool2d_s1_d2/prediction_current",
+      "full_analysis_sha256": "adf3afe7ddf719c4458a13fb259c3449037d670f2893eae7166c5bb9d4cc76bc",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_adaptive_max_pool2d_with_indices_main_kernel",
+        "kernel_body_us": 32.430091825770816,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 34.98917480071823
+      }
+    },
+    {
+      "case": "150_adaptive_max_pool2d_s2_d1",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/150_adaptive_max_pool2d/150_adaptive_max_pool2d_s2_d1/prediction_current",
+      "full_analysis_sha256": "62457926473bb3849547a39485b5c98c3eb05f5bff594be55e66c21fc9365cbf",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_adaptive_max_pool2d_with_indices_main_kernel",
+        "kernel_body_us": 15.337998462679577,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 17.89708143762699
+      }
+    },
+    {
+      "case": "150_adaptive_max_pool2d_s2_d2",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/150_adaptive_max_pool2d/150_adaptive_max_pool2d_s2_d2/prediction_current",
+      "full_analysis_sha256": "9a47df47ec1c9054e24333249c3d35d51662c7e9d608f3520efeb49df825e2d2",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_adaptive_max_pool2d_with_indices_main_kernel",
+        "kernel_body_us": 15.56354778167531,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 18.122630756622723
+      }
+    },
+    {
+      "case": "143_max_pool1d_s1_d1",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/143_max_pool1d/143_max_pool1d_s1_d1/prediction_current",
+      "full_analysis_sha256": "1a66bebc258b07d5fb0555734b912824d7b40dd6b8d89abb0ce761a632d53c35",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_main_kernel",
+        "kernel_body_us": 23.514303548047874,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 26.073386522995293
+      }
+    },
+    {
+      "case": "143_max_pool1d_s1_d2",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/143_max_pool1d/143_max_pool1d_s1_d2/prediction_current",
+      "full_analysis_sha256": "fdd753ef1e4d60b1460a50a439a6aaba3824b55322422d81185345c921f5d55f",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_main_kernel",
+        "kernel_body_us": 25.10217075377777,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 27.661253728725185
+      }
+    },
+    {
+      "case": "143_max_pool1d_s2_d1",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/143_max_pool1d/143_max_pool1d_s2_d1/prediction_current",
+      "full_analysis_sha256": "99226512ca3b39a4ef50ff9f2ccd9df228dfb9aab05b515ea5420fd906a1c3a2",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_main_kernel",
+        "kernel_body_us": 5.197646328831999,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 7.756729303779414
+      }
+    },
+    {
+      "case": "143_max_pool1d_s2_d2",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/143_max_pool1d/143_max_pool1d_s2_d2/prediction_current",
+      "full_analysis_sha256": "715ab86d1ba000e1e7fdf15b73722312287a3676f16260309a1e1c23c8f86822",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_main_kernel",
+        "kernel_body_us": 5.197646328831999,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 7.756729303779414
+      }
+    },
+    {
+      "case": "145_max_pool3d_s1_d1",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/145_max_pool3d/145_max_pool3d_s1_d1/prediction_current",
+      "full_analysis_sha256": "fc440bc66887c7f3bab811f7dd49a77a5187a5e230ad00f2ec2bc8822b4a94db",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_max_pool3d_main_kernel",
+        "kernel_body_us": 247.05826338097728,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 249.61734635592467
+      }
+    },
+    {
+      "case": "145_max_pool3d_s1_d2",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/145_max_pool3d/145_max_pool3d_s1_d2/prediction_current",
+      "full_analysis_sha256": "d9b20e3d699cefedd986194c4c8ed9dfddf2f069bc078dea86ff281f22c638b2",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_max_pool3d_main_kernel",
+        "kernel_body_us": 247.05826338097728,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 249.61734635592467
+      }
+    },
+    {
+      "case": "145_max_pool3d_s2_d1",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/145_max_pool3d/145_max_pool3d_s2_d1/prediction_current",
+      "full_analysis_sha256": "609af502d1960c60d5907612ec4dd10a41cba0f5cea2aab5d3534561a05bf5ee",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_max_pool3d_main_kernel",
+        "kernel_body_us": 57.33761491483859,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 59.896697889786005
+      }
+    },
+    {
+      "case": "145_max_pool3d_s2_d2",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/145_max_pool3d/145_max_pool3d_s2_d2/prediction_current",
+      "full_analysis_sha256": "bf2d39d35c0a738aa1d3d85365afd810ebc5a5be7b2934683af2ecd7d636caad",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_max_pool3d_main_kernel",
+        "kernel_body_us": 57.33761491483859,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 59.896697889786005
+      }
+    },
+    {
+      "case": "147_avg_pool2d_s1_d1",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/147_avg_pool2d/147_avg_pool2d_s1_d1/prediction_current",
+      "full_analysis_sha256": "b59f7600f744323905292710675f3ef8f84edced6c0cc0b6187069a8874df2b2",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_avg_pool2d_main_kernel",
+        "kernel_body_us": 11.373631920447261,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 13.932714895394678
+      }
+    },
+    {
+      "case": "147_avg_pool2d_s1_d2",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/147_avg_pool2d/147_avg_pool2d_s1_d2/prediction_current",
+      "full_analysis_sha256": "c7ad8c0f0d0f5a181d8c45e47b3bc4a00ec2f601d7e52853b5259c9aef8126cf",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_avg_pool2d_main_kernel",
+        "kernel_body_us": 11.373631920447261,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 13.932714895394678
+      }
+    },
+    {
+      "case": "147_avg_pool2d_s2_d1",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/147_avg_pool2d/147_avg_pool2d_s2_d1/prediction_current",
+      "full_analysis_sha256": "f37a3c6f68200193a98717c29930f07288f374a40624d12158cff7b46293c498",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_avg_pool2d_main_kernel",
+        "kernel_body_us": 13.599169352805466,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 16.15825232775288
+      }
+    },
+    {
+      "case": "147_avg_pool2d_s2_d2",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/147_avg_pool2d/147_avg_pool2d_s2_d2/prediction_current",
+      "full_analysis_sha256": "759e1af769a0b337dcb264a3a52f6c02f1a38f7ac96c8b6c0a97c0c11cb827f9",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_avg_pool2d_main_kernel",
+        "kernel_body_us": 13.652400946969028,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 16.211483921916447
+      }
+    },
+    {
+      "case": "148_avg_pool3d_s1_d1",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/148_avg_pool3d/148_avg_pool3d_s1_d1/prediction_current",
+      "full_analysis_sha256": "eb67a81b05a518c74e92792439de5e97745a1d5c5ef71f70062e14328b999447",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_avg_pool3d_main_kernel",
+        "kernel_body_us": 3.022046717502542,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 5.581129692449957
+      }
+    },
+    {
+      "case": "148_avg_pool3d_s1_d2",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/148_avg_pool3d/148_avg_pool3d_s1_d2/prediction_current",
+      "full_analysis_sha256": "630679eb282aaf83c1db726df791499a8e47c5efd595a3e8f1adbdd77fe53017",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_avg_pool3d_main_kernel",
+        "kernel_body_us": 3.022046717502542,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 5.581129692449957
+      }
+    },
+    {
+      "case": "148_avg_pool3d_s2_d1",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/148_avg_pool3d/148_avg_pool3d_s2_d1/prediction_current",
+      "full_analysis_sha256": "b4ca1dded8689d53ac04547a6da05cbef22def7d62127a2466c670e435ab4b2d",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_avg_pool3d_main_kernel",
+        "kernel_body_us": 14.453213647162956,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 17.01229662211037
+      }
+    },
+    {
+      "case": "148_avg_pool3d_s2_d2",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/148_avg_pool3d/148_avg_pool3d_s2_d2/prediction_current",
+      "full_analysis_sha256": "2f7271de730987474ac835084988d58f792cd3365524089cd0d6fb191c492d32",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_avg_pool3d_main_kernel",
+        "kernel_body_us": 14.453213647162956,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 17.01229662211037
+      }
+    },
+    {
+      "case": "149_adaptive_avg_pool2d_s1_d1",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/149_adaptive_avg_pool2d/149_adaptive_avg_pool2d_s1_d1/prediction_current",
+      "full_analysis_sha256": "523d1616e136db8cb7d732365dc2e4ddd1c3d0faabe17ea5aa0af3b6034bae59",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_adaptive_avg_pool2d_main_kernel",
+        "kernel_body_us": 25.86755846515667,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 28.426641440104085
+      }
+    },
+    {
+      "case": "149_adaptive_avg_pool2d_s1_d2",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/149_adaptive_avg_pool2d/149_adaptive_avg_pool2d_s1_d2/prediction_current",
+      "full_analysis_sha256": "b0ebcf7ee00222b3534904e85b23f477a61ed6c0e9ae19b07296ec3e72a72539",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_adaptive_avg_pool2d_main_kernel",
+        "kernel_body_us": 25.871568230827705,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 28.43065120577512
+      }
+    },
+    {
+      "case": "149_adaptive_avg_pool2d_s2_d1",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/149_adaptive_avg_pool2d/149_adaptive_avg_pool2d_s2_d1/prediction_current",
+      "full_analysis_sha256": "f3b48b555c3b1ca519cb17ec44eccbe1bb26d0d1a3995351edcb1a9a0d30d238",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_adaptive_avg_pool2d_main_kernel",
+        "kernel_body_us": 16.32572048079036,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 18.884803455737774
+      }
+    },
+    {
+      "case": "149_adaptive_avg_pool2d_s2_d2",
+      "current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/149_adaptive_avg_pool2d/149_adaptive_avg_pool2d_s2_d2/prediction_current",
+      "full_analysis_sha256": "7ff2bf000ce9217aab4e8472dc6f6c7ff436e63c221ff24f74580e9bd27144da",
+      "imports": {
+        "arch": "43748753c3b9f04b2b9800e20f5dd277f74af486cf27bcd19a249526e1b641d4",
+        "profile": "f9c629070dc7f7dbe95b43b41241cf3dfeeadf25a541726b99a6eeb02be66243",
+        "tilesight": "/data/c500/c500_learning/TileSight_c500_20261030/tilesight/__init__.py"
+      },
+      "prediction": {
+        "core_launch": "_adaptive_avg_pool2d_main_kernel",
+        "kernel_body_us": 16.345769309145535,
+        "launch_overhead_us": 2.5590829749474158,
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 18.90485228409295
+      }
+    }
+  ],
+  "reproduced": 32,
+  "ties": 2,
+  "unchanged": 348
+}

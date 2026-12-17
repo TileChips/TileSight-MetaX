@@ -1,0 +1,411 @@
+{
+  "options": {
+    "ii_mode": "resource_ii",
+    "cache": "none",
+    "cache_bound_policy": "conservative",
+    "resident_sharing": "r7_interleaved",
+    "boundary_policy": "periodic_witness",
+    "tail_policy": "full_wave_costs",
+    "missing_traffic_policy": "error",
+    "unroll_threshold": 4,
+    "max_finite_iterations": 4096,
+    "kernel_launch_s": 2.5590829749474157e-06,
+    "host_dispatch_s": 0.0,
+    "cache_sample_budget": 512,
+    "cache_seed": 0,
+    "cache_representative_k": 0,
+    "cache_reuse_unit_bytes": null,
+    "search_config": {
+      "strategy": "auto",
+      "max_exact_orderings": 50000,
+      "beam_width": 64,
+      "max_orders_per_resource": 120,
+      "binary_search_steps": 70,
+      "fixed_order_solver": "auto"
+    },
+    "capacity_policy": "error",
+    "periodic_topology_trials": 0,
+    "periodic_topology_seed": 0,
+    "throughput_fallback": {
+      "dtype_aliases": [
+        [
+          "bf16",
+          "fp16"
+        ]
+      ],
+      "explicit_capacities": [],
+      "allow_dtype_agnostic_sfu": true
+    }
+  },
+  "context": {
+    "latency_table": {
+      "entries": [
+        {
+          "arch": "*",
+          "kind": "sync",
+          "engine": "*",
+          "source": "*",
+          "destination": "*",
+          "op_class": "*",
+          "dtype": "*",
+          "size_class": "*",
+          "latency": 16.000488,
+          "unit": "cycle",
+          "clock_domain": "sm",
+          "measured_quantity": "completion_latency",
+          "condition": "",
+          "source_file": "C500.barrier_latency_cycles"
+        },
+        {
+          "arch": "*",
+          "kind": "load",
+          "engine": "ldst",
+          "source": "smem",
+          "destination": "register",
+          "op_class": "*",
+          "dtype": "*",
+          "size_class": "*",
+          "latency": 60.0,
+          "unit": "cycle",
+          "clock_domain": "sm",
+          "measured_quantity": "completion_latency",
+          "condition": "",
+          "source_file": "C500.shared_memory_latency_cycles"
+        }
+      ]
+    },
+    "traffic_assumptions": [
+      [
+        "launch_00/r0000_l1_global_to_register",
+        {
+          "traffic": {
+            "payload_read_bytes": 4096.0,
+            "payload_write_bytes": 0.0,
+            "ddr_read_bytes": 4096.0,
+            "ddr_write_bytes": 0.0,
+            "l2_read_request_bytes": 4096.0,
+            "l2_write_request_bytes": 0.0,
+            "l1_5_read_request_bytes": 0.0,
+            "l1_5_write_request_bytes": 0.0,
+            "smem_read_bytes": 0.0,
+            "smem_write_bytes": 0.0,
+            "register_read_bytes": 0.0,
+            "register_write_bytes": 4096.0,
+            "tmem_read_bytes": 0.0,
+            "tmem_write_bytes": 0.0,
+            "rfo_bytes": 0.0,
+            "dirty_created_bytes": 0.0,
+            "dirty_eviction_writeback_bytes": 0.0,
+            "dirty_terminal_flush_bytes": 0.0,
+            "dirty_resident_bytes": 0.0,
+            "transaction_amplification_bytes": 0.0,
+            "unknown": []
+          },
+          "source": "Logical source payload, cold miss; no RFO or transaction multiplier.",
+          "hit_rate_l2": null
+        }
+      ],
+      [
+        "launch_00/r0000_l1_register_to_global",
+        {
+          "traffic": {
+            "payload_read_bytes": 0.0,
+            "payload_write_bytes": 2048.0,
+            "ddr_read_bytes": 0.0,
+            "ddr_write_bytes": 2048.0,
+            "l2_read_request_bytes": 0.0,
+            "l2_write_request_bytes": 2048.0,
+            "l1_5_read_request_bytes": 0.0,
+            "l1_5_write_request_bytes": 0.0,
+            "smem_read_bytes": 0.0,
+            "smem_write_bytes": 0.0,
+            "register_read_bytes": 2048.0,
+            "register_write_bytes": 0.0,
+            "tmem_read_bytes": 0.0,
+            "tmem_write_bytes": 0.0,
+            "rfo_bytes": 0.0,
+            "dirty_created_bytes": 0.0,
+            "dirty_eviction_writeback_bytes": 0.0,
+            "dirty_terminal_flush_bytes": 0.0,
+            "dirty_resident_bytes": 0.0,
+            "transaction_amplification_bytes": 0.0,
+            "unknown": []
+          },
+          "source": "Logical source payload, cold miss; no RFO or transaction multiplier.",
+          "hit_rate_l2": null
+        }
+      ]
+    ],
+    "max_util": [
+      [
+        "cuda",
+        1.0
+      ],
+      [
+        "ddr",
+        1.0
+      ],
+      [
+        "l1_5",
+        0.9
+      ],
+      [
+        "l2",
+        1.0
+      ],
+      [
+        "register",
+        1.0
+      ],
+      [
+        "sfu",
+        1.0
+      ],
+      [
+        "smem",
+        1.0
+      ],
+      [
+        "tensor",
+        1.0
+      ],
+      [
+        "tmem",
+        0.9
+      ]
+    ],
+    "clock_overrides": [],
+    "engine_throughput_bytes_per_s": [],
+    "residency_overrides": [
+      [
+        "launch_00",
+        16
+      ]
+    ],
+    "cache_state_between_launches": "cold",
+    "label": "c500_compiled_source_projection_v1"
+  },
+  "architecture": {
+    "core": "C500",
+    "sm_count": 104,
+    "freq": 1125000000.0,
+    "tensor_cores_per_sm": 4,
+    "tensor_core_shape": [
+      16,
+      16,
+      16
+    ],
+    "tensor_core_flops": 512,
+    "fp32_cores_per_sm": 64,
+    "fp64_cores_per_sm": 0,
+    "fp16_cores_per_sm": 0,
+    "ddr_bandwidth": 1589122048196.6082,
+    "ddr_capacity": 68719476736,
+    "l2_bandwidth": 3686477000000.0,
+    "l2_capacity": 8388608,
+    "sm_sub_partitions": 4,
+    "l1_smem_throughput_per_cycle": 123.73,
+    "configurable_smem_capacity": 65536,
+    "register_capacity_per_sm": 524288,
+    "warp_schedulers_per_sm": 4,
+    "fp16_tensor_flops": 239142150000000.03,
+    "fp32_cuda_core_flops": 13279579000000.0,
+    "smem_bandwidth": 14476410000000.0,
+    "register_bandwidth": 119808000000000.0,
+    "ddr_max_util": 1.0,
+    "l2_max_util": 1.0,
+    "l1_max_util": 1.0,
+    "compute_max_util": 1.0,
+    "max_blocks_per_sm": 32,
+    "l1_5_group_size": 0,
+    "l1_5_capacity_per_group": 0,
+    "l1_5_bandwidth": 0.0,
+    "l1_5_associativity": 8,
+    "l1_5_cacheline_bytes": 128,
+    "l1_5_max_util": 0.9,
+    "tmem_capacity_per_sm": 0,
+    "tmem_bandwidth": 0.0,
+    "tmem_max_util": 0.9,
+    "warp_size": 64,
+    "max_warps_per_sm": 32,
+    "max_threads_per_sm": 2048,
+    "max_threads_per_block": 1024,
+    "base_freq": 1125000000.0,
+    "max_freq": 1125000000.0,
+    "int8_tensor_flops": 0.0,
+    "fp16_cuda_core_flops": 3962930000000.0,
+    "memory_type": "HBM2e",
+    "l2_bytes_per_cycle": 3276.8684444444443,
+    "cacheline_bytes": 128,
+    "vector_l1_capacity_per_sm": 32768,
+    "sfu_cores_per_sm": 0,
+    "sfu_flops": 1037088219000.0,
+    "support_wgmma": false,
+    "support_utcmma": false,
+    "apply_dram_wave_quantization": false,
+    "ddr_wave_bytes": 0,
+    "use_tensor_core_resource_model": true,
+    "matrix_instruction_latency_cycles": 16.2734,
+    "shared_memory_latency_cycles": 60.0,
+    "barrier_latency_cycles": 16.000488,
+    "l2_latency_cycles_observed_range": [
+      193.5,
+      219.125
+    ],
+    "dram_latency_cycles": 420.0,
+    "vector_alu_issue_cycles": 1.0,
+    "fp16_matrix_flops_by_resident_warps": {
+      "1": 58961096999999.99,
+      "2": 117921960000000.0,
+      "4": 235845090000000.0,
+      "8": 237722940000000.0,
+      "16": 239142150000000.03
+    },
+    "sparse_gather_profiles_by_block_bytes": {},
+    "profile_name": "C500 Microbenchmark generated"
+  },
+  "options_canonical": {
+    "ii_mode": "resource_ii",
+    "cache": "none",
+    "cache_bound_policy": "conservative",
+    "resident_sharing": "r7_interleaved",
+    "boundary_policy": "periodic_witness",
+    "tail_policy": "full_wave_costs",
+    "capacity_policy": "error",
+    "periodic_topology_trials": 0,
+    "periodic_topology_seed": 0,
+    "missing_traffic_policy": "error",
+    "unroll_threshold": 4,
+    "max_finite_iterations": 4096,
+    "kernel_launch_s": 2.5590829749474157e-06,
+    "host_dispatch_s": 0.0,
+    "cache_sample_budget": 512,
+    "cache_seed": 0,
+    "cache_representative_k": 0,
+    "cache_reuse_unit_bytes": null,
+    "throughput_fallback": {
+      "dtype_aliases": [
+        [
+          "bf16",
+          "fp16"
+        ]
+      ],
+      "explicit_capacities": [],
+      "allow_dtype_agnostic_sfu": true
+    }
+  },
+  "context_canonical": {
+    "label": "c500_compiled_source_projection_v1",
+    "latency_table_digest": "3d13e799eb7a41bac302af75a57b60f6c4307d0b624e8553d3e5bf553a4a7609",
+    "traffic_assumptions": [
+      {
+        "key": "launch_00/r0000_l1_global_to_register",
+        "source": "Logical source payload, cold miss; no RFO or transaction multiplier.",
+        "hit_rate_l2": null,
+        "traffic": {
+          "payload_read_bytes": 4096.0,
+          "payload_write_bytes": 0.0,
+          "ddr_read_bytes": 4096.0,
+          "ddr_write_bytes": 0.0,
+          "l2_read_request_bytes": 4096.0,
+          "l2_write_request_bytes": 0.0,
+          "l1_5_read_request_bytes": 0.0,
+          "l1_5_write_request_bytes": 0.0,
+          "smem_read_bytes": 0.0,
+          "smem_write_bytes": 0.0,
+          "register_read_bytes": 0.0,
+          "register_write_bytes": 4096.0,
+          "tmem_read_bytes": 0.0,
+          "tmem_write_bytes": 0.0,
+          "rfo_bytes": 0.0,
+          "dirty_created_bytes": 0.0,
+          "dirty_eviction_writeback_bytes": 0.0,
+          "dirty_terminal_flush_bytes": 0.0,
+          "dirty_resident_bytes": 0.0,
+          "transaction_amplification_bytes": 0.0,
+          "l2_request_bytes": 4096.0,
+          "l1_5_request_bytes": 0.0,
+          "unknown": []
+        }
+      },
+      {
+        "key": "launch_00/r0000_l1_register_to_global",
+        "source": "Logical source payload, cold miss; no RFO or transaction multiplier.",
+        "hit_rate_l2": null,
+        "traffic": {
+          "payload_read_bytes": 0.0,
+          "payload_write_bytes": 2048.0,
+          "ddr_read_bytes": 0.0,
+          "ddr_write_bytes": 2048.0,
+          "l2_read_request_bytes": 0.0,
+          "l2_write_request_bytes": 2048.0,
+          "l1_5_read_request_bytes": 0.0,
+          "l1_5_write_request_bytes": 0.0,
+          "smem_read_bytes": 0.0,
+          "smem_write_bytes": 0.0,
+          "register_read_bytes": 2048.0,
+          "register_write_bytes": 0.0,
+          "tmem_read_bytes": 0.0,
+          "tmem_write_bytes": 0.0,
+          "rfo_bytes": 0.0,
+          "dirty_created_bytes": 0.0,
+          "dirty_eviction_writeback_bytes": 0.0,
+          "dirty_terminal_flush_bytes": 0.0,
+          "dirty_resident_bytes": 0.0,
+          "transaction_amplification_bytes": 0.0,
+          "l2_request_bytes": 2048.0,
+          "l1_5_request_bytes": 0.0,
+          "unknown": []
+        }
+      }
+    ],
+    "max_util": [
+      [
+        "cuda",
+        1.0
+      ],
+      [
+        "ddr",
+        1.0
+      ],
+      [
+        "l1_5",
+        0.9
+      ],
+      [
+        "l2",
+        1.0
+      ],
+      [
+        "register",
+        1.0
+      ],
+      [
+        "sfu",
+        1.0
+      ],
+      [
+        "smem",
+        1.0
+      ],
+      [
+        "tensor",
+        1.0
+      ],
+      [
+        "tmem",
+        0.9
+      ]
+    ],
+    "clock_overrides": [],
+    "engine_throughput_bytes_per_s": [],
+    "residency_overrides": [
+      [
+        "launch_00",
+        16
+      ]
+    ],
+    "cache_state_between_launches": "cold"
+  },
+  "launch_bandwidth": {}
+}

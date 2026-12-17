@@ -1,0 +1,26 @@
+{
+  "architecture": {
+    "configurable_smem_capacity": 65536,
+    "max_blocks_per_sm": 32,
+    "max_threads_per_block": 1024,
+    "max_threads_per_sm": 2048,
+    "max_warps_per_sm": 32,
+    "register_capacity_per_sm": 524288,
+    "warp_size": 64
+  },
+  "case": "109_gemm_s1_d1",
+  "launch": "_gemm_main_kernel",
+  "occupancy_source_sha256": "904d37c397736e5e368e013661e9b3d489bc8d8b065896959529ccc1e53cacdc",
+  "resources": {
+    "dynamic_shared_memory_bytes": 12288,
+    "registers_per_thread": 44,
+    "static_shared_memory_bytes": 0,
+    "threads_per_cta": 256
+  },
+  "source_files": {
+    "analysis_result.json": "db67c06f12132ea345157cfde2d2c5cde42523781045417ae779b2da639dbdf0",
+    "configuration.json": "735270c7aab23879da84105bafa28bb9719883e27e7fe369b08568451336d69c",
+    "program_snapshot.json": "ff82fb28f75fb824e1e7de2293e2525340372a98c9ef9018acca6189e88b1e45",
+    "static_evidence/evidence/actual_configuration.json": "017cfb64c4ba7f3b33771a2a207c419f071af982415ad6cdad180ed6bb323c36"
+  }
+}

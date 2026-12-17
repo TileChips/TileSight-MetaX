@@ -1,0 +1,333 @@
+{
+  "auditor_version": "independent-conditional-pow/1",
+  "diagnostics": [],
+  "independence": "does not invoke extractor/Assembly/Builder; complete spatial, public helper and cooperative byte/value audit",
+  "lines": [
+    {
+      "domain": "source allocations, not occupancy",
+      "fact_kind": "distinct TIR CTA logical and compiled per-thread private shape identities",
+      "gap": "",
+      "id": "resource_identity_and_scope",
+      "ir_nodes": [
+        "thread_region"
+      ],
+      "macro_or_optimization": null,
+      "method": "ts-c500.resource-identity-provenance/2",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent source allocation identity",
+          "origin": "static_parse",
+          "sha256": "73ef72c1017b5eed1ebf3a156c2427d3a006743c354bc2049f32b13ad53f2cd5"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent source allocation identity",
+          "origin": "static_parse",
+          "sha256": "b9dd00916c369bf751efb2e330b65754d3c5fcaa27b4d15138c00eaa770a61f9"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "main_kernel"
+    },
+    {
+      "domain": "original register/direct Pow geometry",
+      "fact_kind": "actual source/case/rule scope",
+      "gap": "",
+      "id": "identity",
+      "ir_nodes": [
+        "copy_0",
+        "copy_1",
+        "copy_2",
+        "scalar_value",
+        "scalar_lanes",
+        "thread_region",
+        "fmod_initial_work",
+        "fmod_body_work",
+        "fmod_nb_phi",
+        "fmod_ax_phi",
+        "fmod_while"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent full spatial proof, qualified public SDK helper graph/counter structure and C/TIR/IR bytes; reviewed original-domain typed certificate",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "73ef72c1017b5eed1ebf3a156c2427d3a006743c354bc2049f32b13ad53f2cd5"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "b9dd00916c369bf751efb2e330b65754d3c5fcaa27b4d15138c00eaa770a61f9"
+        },
+        {
+          "artifact_id": "host",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "host",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "620802699570d8fd3670cc5fbaf28a3375a157b21d42a2ab1e98425e96db0914"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "76ee917a86a5eabad2bddf6caf25a8f64b1c93266d36a7dbb7bbf9165039e2e5"
+        },
+        {
+          "artifact_id": "actual_config",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "actual_config",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "5642ef6d9a8900f63a75ef277fad12a03b4dcf16b274ee2076f784f530b4de94"
+        },
+        {
+          "artifact_id": "inputs",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "inputs",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "8fc56f0fa6db49e31899854c26d70ebe50befd45370de6d6856ded4bf9d0a162"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "main_kernel"
+    },
+    {
+      "domain": "original register/direct Pow geometry",
+      "fact_kind": "all typed fields; actual source/hardware lane permutation, B traffic, real header phi/carry/While and qualified native slices, precision/alias/address/counts checked; no unmatched Compute",
+      "gap": "",
+      "id": "typed_execution_contract",
+      "ir_nodes": [
+        "copy_0",
+        "copy_1",
+        "copy_2",
+        "scalar_value",
+        "scalar_lanes",
+        "thread_region",
+        "fmod_initial_work",
+        "fmod_body_work",
+        "fmod_nb_phi",
+        "fmod_ax_phi",
+        "fmod_while"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent full spatial proof, qualified public SDK helper graph/counter structure and C/TIR/IR bytes; reviewed original-domain typed certificate",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "73ef72c1017b5eed1ebf3a156c2427d3a006743c354bc2049f32b13ad53f2cd5"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "b9dd00916c369bf751efb2e330b65754d3c5fcaa27b4d15138c00eaa770a61f9"
+        },
+        {
+          "artifact_id": "host",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "host",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "620802699570d8fd3670cc5fbaf28a3375a157b21d42a2ab1e98425e96db0914"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "76ee917a86a5eabad2bddf6caf25a8f64b1c93266d36a7dbb7bbf9165039e2e5"
+        },
+        {
+          "artifact_id": "actual_config",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "actual_config",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "5642ef6d9a8900f63a75ef277fad12a03b4dcf16b274ee2076f784f530b4de94"
+        },
+        {
+          "artifact_id": "inputs",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "inputs",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "8fc56f0fa6db49e31899854c26d70ebe50befd45370de6d6856ded4bf9d0a162"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "main_kernel"
+    },
+    {
+      "domain": "original register/direct Pow geometry",
+      "fact_kind": "every fact source bound to selected trusted artifacts",
+      "gap": "",
+      "id": "source_identity",
+      "ir_nodes": [
+        "copy_0",
+        "copy_1",
+        "copy_2",
+        "scalar_value",
+        "scalar_lanes",
+        "thread_region",
+        "fmod_initial_work",
+        "fmod_body_work",
+        "fmod_nb_phi",
+        "fmod_ax_phi",
+        "fmod_while"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent full spatial proof, qualified public SDK helper graph/counter structure and C/TIR/IR bytes; reviewed original-domain typed certificate",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "73ef72c1017b5eed1ebf3a156c2427d3a006743c354bc2049f32b13ad53f2cd5"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "b9dd00916c369bf751efb2e330b65754d3c5fcaa27b4d15138c00eaa770a61f9"
+        },
+        {
+          "artifact_id": "host",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "host",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "620802699570d8fd3670cc5fbaf28a3375a157b21d42a2ab1e98425e96db0914"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "76ee917a86a5eabad2bddf6caf25a8f64b1c93266d36a7dbb7bbf9165039e2e5"
+        },
+        {
+          "artifact_id": "actual_config",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "actual_config",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "5642ef6d9a8900f63a75ef277fad12a03b4dcf16b274ee2076f784f530b4de94"
+        },
+        {
+          "artifact_id": "inputs",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "inputs",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "8fc56f0fa6db49e31899854c26d70ebe50befd45370de6d6856ded4bf9d0a162"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "main_kernel"
+    },
+    {
+      "domain": "original register/direct Pow geometry",
+      "fact_kind": "{\"numerical\": {\"CTA_corners\": [0, 8192, 16383], \"finite_exponent_probes\": [-3.0, -2.0, -1.0, 0.0, 0.5, 1.0, 2.0, 3.0, 16.0, 65504.0], \"outputs\": 480, \"scope\": \"actual archived C interpreted as static data with qualified public fmodf; raw TIR math and IR aliases/copies/value/output executed at nonzero coordinates; integer-power math reference. Helper native CFG/SSA and serial-loop proof separately audited. Not final ISA, all-input/NaN-payload/FTZ/ULP or restored original inputs.\", \"status\": \"pass\", \"threads\": [0, 1, 63, 127]}, \"spatial\": {\"C\": {\"all_reads_admitted\": true, \"coordinate_reads\": 12, \"copies\": [{\"bytes\": 8, \"destination\": \"a_reg\", \"global_index\": {\"blockIdx.x\": 512, \"threadIdx.x\": 4}, \"private_index\": 0, \"scope\": \"unconditional top-level copy\", \"source\": \"a\", \"statement\": 3}, {\"bytes\": 8, \"destination\": \"b_reg\", \"global_index\": {\"blockIdx.x\": 512, \"threadIdx.x\": 4}, \"private_index\": 0, \"scope\": \"unconditional top-level copy\", \"source\": \"b\", \"statement\": 4}, {\"bytes\": 8, \"destination\": \"y\", \"global_index\": {\"blockIdx.x\": 512, \"threadIdx.x\": 4}, \"private_index\": 0, \"scope\": \"unconditional top-level copy\", \"source\": \"y_reg\", \"statement\": 6}], \"proof\": \"all coordinate syntax references, including casts/aliases/unvisited conditions, occur only inside these exact affine public-copy endpoints; private math/control has none\", \"status\": \"pass\", \"unsupported\": \"coordinate aliases or coordinate use outside inline proved copy endpoints require a new independently justified rule; not silently evaluated at zero\"}, \"LLVM\": {\"approved_address_SSA\": [\"0\", \"1\", \"add\", \"add.ptr\", \"add.ptr13\", \"add.ptr131\", \"idx.ext\", \"mul\", \"mul5\"], \"coordinate_SSA\": {\"0\": [\"blockIdx.x\"], \"1\": [\"threadIdx.x\"], \"add\": [\"blockIdx.x\", \"threadIdx.x\"], \"add.ptr\": [\"blockIdx.x\", \"threadIdx.x\"], \"add.ptr13\": [\"blockIdx.x\", \"threadIdx.x\"], \"add.ptr131\": [\"blockIdx.x\", \"threadIdx.x\"], \"idx.ext\": [\"blockIdx.x\", \"threadIdx.x\"], \"mul\": [\"blockIdx.x\"], \"mul5\": [\"threadIdx.x\"]}, \"proof\": \"fixed-point coordinate def-use closure over every block; every spatial SSA use is confined to these nonwrapping affine public-address slices; store data and control/predicates cannot receive coordinate values; coordinate-dependent local staging is rejected\", \"public_memory_sites\": [{\"byte_offset\": {\"blockIdx.x\": 1024, \"threadIdx.x\": 8}, \"bytes\": 8, \"id\": \"2\", \"kind\": \"load\", \"line\": 189, \"root\": \"a\"}, {\"byte_offset\": {\"blockIdx.x\": 1024, \"threadIdx.x\": 8}, \"bytes\": 8, \"id\": \"3\", \"kind\": \"load\", \"line\": 197, \"root\": \"b\"}, {\"byte_offset\": {\"blockIdx.x\": 1024, \"threadIdx.x\": 8}, \"bytes\": 8, \"id\": \"site_1023\", \"kind\": \"store\", \"line\": 1023, \"root\": \"y\"}], \"status\": \"pass\"}, \"TIR\": {\"extents\": [128, 4], \"normalization\": \"TIR thread*lanes+lane equals one actual per-thread private lane; coordinate values do not enter source math/conditions outside verified indices\", \"parallel_variables\": [\"i\", \"j\"], \"private_flat_index\": {\"i\": 4, \"j\": 1}, \"statement_envelope\": \"whole function: four launch bindings, two parallel dimensions, allocation/transparent let, root sblock and copies/value; no enclosing conditional or extra work path\", \"status\": \"pass\"}, \"envelope\": {\"headers\": [\"tl_templates/maca/reduce.h\", \"tl_templates/maca/scan.h\", \"tl_templates/maca/intrin.h\", \"tl_templates/maca/atomic.h\", \"tl_templates/maca/threadblock_swizzle.h\", \"tl_templates/maca/debug.h\"], \"public_pointer_element_types\": {\"a\": \"half\", \"b\": \"half\", \"y\": \"half\"}, \"scope\": \"one definition plus identical prototype, known includes, unroll pragmas; no local helper/global/preprocessor rebinding\", \"status\": \"pass\"}, \"status\": \"pass\"}, \"status\": \"pass\"}",
+      "gap": "",
+      "id": "independent_spatial_and_values",
+      "ir_nodes": [
+        "copy_0",
+        "copy_1",
+        "copy_2",
+        "scalar_value",
+        "scalar_lanes",
+        "thread_region",
+        "fmod_initial_work",
+        "fmod_body_work",
+        "fmod_nb_phi",
+        "fmod_ax_phi",
+        "fmod_while"
+      ],
+      "macro_or_optimization": null,
+      "method": "independent full spatial proof, qualified public SDK helper graph/counter structure and C/TIR/IR bytes; reviewed original-domain typed certificate",
+      "sources": [
+        {
+          "artifact_id": "tir",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "tir",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "73ef72c1017b5eed1ebf3a156c2427d3a006743c354bc2049f32b13ad53f2cd5"
+        },
+        {
+          "artifact_id": "compile_input",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "compile_input",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "b9dd00916c369bf751efb2e330b65754d3c5fcaa27b4d15138c00eaa770a61f9"
+        },
+        {
+          "artifact_id": "host",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "host",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "620802699570d8fd3670cc5fbaf28a3375a157b21d42a2ab1e98425e96db0914"
+        },
+        {
+          "artifact_id": "llvm",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "llvm",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "76ee917a86a5eabad2bddf6caf25a8f64b1c93266d36a7dbb7bbf9165039e2e5"
+        },
+        {
+          "artifact_id": "actual_config",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "actual_config",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "5642ef6d9a8900f63a75ef277fad12a03b4dcf16b274ee2076f784f530b4de94"
+        },
+        {
+          "artifact_id": "inputs",
+          "compile_instance": "compile_00/jit_00",
+          "layer": "inputs",
+          "locator": "independent original conditional Pow fact",
+          "origin": "static_parse",
+          "sha256": "8fc56f0fa6db49e31899854c26d70ebe50befd45370de6d6856ded4bf9d0a162"
+        }
+      ],
+      "status": "mapped",
+      "target_symbol": "main_kernel"
+    }
+  ],
+  "schema": "ts-c500.audit/1.0",
+  "semantic_coverage": "original profiles, finite-input full-bound work policy and bounded macro numerical witnesses; no arbitrary native intrinsic/ISA or hardware timing certification",
+  "status": "pass"
+}

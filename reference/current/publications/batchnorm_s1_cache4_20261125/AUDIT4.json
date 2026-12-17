@@ -1,0 +1,180 @@
+{
+  "four_output_pairs_per_case": true,
+  "gpu_runs": 0,
+  "independent_cpu_replays": 4,
+  "new_MAPE_percent": 35.28622754256407,
+  "official_cpu_runs": 4,
+  "old_MAPE_percent": 54.06349535217925,
+  "rows": [
+    {
+      "archive_freeze_sha256": "9cb1b93620c2ef724f061789fae5236688f822a9bc7bead0a8d74c95153f61b8",
+      "cache_reads": [
+        {
+          "ddr_miss_rate": 4.0954351021582625e-11,
+          "ddr_read_bytes": 4.294374957680702e-05,
+          "l2_served_rate": 0.9999999999590456,
+          "logical_read_bytes": 1048576,
+          "op_path": "_bn_fwd_train_kernel/output_tile_loop/load_output_input",
+          "requests": 4096.0,
+          "tensor": "x"
+        },
+        {
+          "ddr_miss_rate": 1.0,
+          "ddr_read_bytes": 1048576.0,
+          "l2_served_rate": 0.0,
+          "logical_read_bytes": 1048576,
+          "op_path": "_bn_fwd_train_kernel/input_reduction_tile_loop/load_reduction_input",
+          "requests": 4096.0,
+          "tensor": "x"
+        }
+      ],
+      "candidate": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/093_batch_norm_fwd/093_batch_norm_fwd_s1_d1/runs/bn_s1_cache4_20261122_77f3b0d2/attempts/predict_r02",
+      "case": "093_batch_norm_fwd_s1_d1",
+      "history": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/093_batch_norm_fwd/093_batch_norm_fwd_s1_d1/history/before_publish_bn_s1_cache4_publish_20261122_77f3b0d2/prediction_current",
+      "measurement_P50_us": 11.008,
+      "new_APE_percent": 19.354655355503734,
+      "new_prediction_us": 13.138560461533851,
+      "old_APE_percent": 33.611987435669214,
+      "old_current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/093_batch_norm_fwd/093_batch_norm_fwd_s1_d1/prediction_current",
+      "old_prediction_us": 14.708007576918467,
+      "operator": "093_batch_norm_fwd"
+    },
+    {
+      "archive_freeze_sha256": "23ce8439ba65e8860bc0691060f9cf82df7cf0082a877848f43455b9d3b0e785",
+      "cache_reads": [
+        {
+          "ddr_miss_rate": 4.0954351021582625e-11,
+          "ddr_read_bytes": 4.294374957680702e-05,
+          "l2_served_rate": 0.9999999999590456,
+          "logical_read_bytes": 1048576,
+          "op_path": "_bn_fwd_train_kernel/output_tile_loop/load_output_input",
+          "requests": 4096.0,
+          "tensor": "x"
+        },
+        {
+          "ddr_miss_rate": 1.0,
+          "ddr_read_bytes": 1048576.0,
+          "l2_served_rate": 0.0,
+          "logical_read_bytes": 1048576,
+          "op_path": "_bn_fwd_train_kernel/input_reduction_tile_loop/load_reduction_input",
+          "requests": 4096.0,
+          "tensor": "x"
+        }
+      ],
+      "candidate": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/093_batch_norm_fwd/093_batch_norm_fwd_s1_d2/runs/bn_s1_cache4_20261122_77f3b0d2/attempts/predict_r02",
+      "case": "093_batch_norm_fwd_s1_d2",
+      "history": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/093_batch_norm_fwd/093_batch_norm_fwd_s1_d2/history/before_publish_bn_s1_cache4_publish_20261122_77f3b0d2/prediction_current",
+      "measurement_P50_us": 11.52,
+      "new_APE_percent": 16.277651601389792,
+      "new_prediction_us": 13.395185464480104,
+      "old_APE_percent": 29.90132447799236,
+      "old_current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/093_batch_norm_fwd/093_batch_norm_fwd_s1_d2/prediction_current",
+      "old_prediction_us": 14.96463257986472,
+      "operator": "093_batch_norm_fwd"
+    },
+    {
+      "archive_freeze_sha256": "0dc90474881c95e1f2726156e7758143074e9e15a68eb3fa49b73da8af705c0c",
+      "cache_reads": [
+        {
+          "ddr_miss_rate": 5.0595868655634035e-05,
+          "ddr_read_bytes": 53.053613571450114,
+          "l2_served_rate": 0.9999494041313444,
+          "logical_read_bytes": 1048576,
+          "op_path": "_bn_bwd_kernel/output_tile_loop/load_output_grad_out",
+          "requests": 4096.0,
+          "tensor": "grad_out"
+        },
+        {
+          "ddr_miss_rate": 5.0595868655634035e-05,
+          "ddr_read_bytes": 53.053613571450114,
+          "l2_served_rate": 0.9999494041313444,
+          "logical_read_bytes": 1048576,
+          "op_path": "_bn_bwd_kernel/output_tile_loop/load_output_x",
+          "requests": 4096.0,
+          "tensor": "x"
+        },
+        {
+          "ddr_miss_rate": 1.0,
+          "ddr_read_bytes": 1048576.0,
+          "l2_served_rate": 0.0,
+          "logical_read_bytes": 1048576,
+          "op_path": "_bn_bwd_kernel/reduction_tile_loop/load_reduction_grad_out",
+          "requests": 4096.0,
+          "tensor": "grad_out"
+        },
+        {
+          "ddr_miss_rate": 1.0,
+          "ddr_read_bytes": 1048576.0,
+          "l2_served_rate": 0.0,
+          "logical_read_bytes": 1048576,
+          "op_path": "_bn_bwd_kernel/reduction_tile_loop/load_reduction_x",
+          "requests": 4096.0,
+          "tensor": "x"
+        }
+      ],
+      "candidate": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/094_batch_norm_bwd/094_batch_norm_bwd_s1_d1/runs/bn_s1_cache4_20261122_77f3b0d2/attempts/predict_r02",
+      "case": "094_batch_norm_bwd_s1_d1",
+      "history": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/094_batch_norm_bwd/094_batch_norm_bwd_s1_d1/history/before_publish_bn_s1_cache4_publish_20261122_77f3b0d2/prediction_current",
+      "measurement_P50_us": 12.032,
+      "new_APE_percent": 66.84993050307885,
+      "new_prediction_us": 20.075383638130447,
+      "old_APE_percent": 92.93781473487101,
+      "old_current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/094_batch_norm_bwd/094_batch_norm_bwd_s1_d1/prediction_current",
+      "old_prediction_us": 23.21427786889968,
+      "operator": "094_batch_norm_bwd"
+    },
+    {
+      "archive_freeze_sha256": "22ce3173def906324f79ac16be483016e4ff3cb48f6fe5a5dbfb46cd0623540d",
+      "cache_reads": [
+        {
+          "ddr_miss_rate": 5.0595868655634035e-05,
+          "ddr_read_bytes": 53.053613571450114,
+          "l2_served_rate": 0.9999494041313444,
+          "logical_read_bytes": 1048576,
+          "op_path": "_bn_bwd_kernel/output_tile_loop/load_output_grad_out",
+          "requests": 4096.0,
+          "tensor": "grad_out"
+        },
+        {
+          "ddr_miss_rate": 5.0595868655634035e-05,
+          "ddr_read_bytes": 53.053613571450114,
+          "l2_served_rate": 0.9999494041313444,
+          "logical_read_bytes": 1048576,
+          "op_path": "_bn_bwd_kernel/output_tile_loop/load_output_x",
+          "requests": 4096.0,
+          "tensor": "x"
+        },
+        {
+          "ddr_miss_rate": 1.0,
+          "ddr_read_bytes": 1048576.0,
+          "l2_served_rate": 0.0,
+          "logical_read_bytes": 1048576,
+          "op_path": "_bn_bwd_kernel/reduction_tile_loop/load_reduction_grad_out",
+          "requests": 4096.0,
+          "tensor": "grad_out"
+        },
+        {
+          "ddr_miss_rate": 1.0,
+          "ddr_read_bytes": 1048576.0,
+          "l2_served_rate": 0.0,
+          "logical_read_bytes": 1048576,
+          "op_path": "_bn_bwd_kernel/reduction_tile_loop/load_reduction_x",
+          "requests": 4096.0,
+          "tensor": "x"
+        }
+      ],
+      "candidate": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/094_batch_norm_bwd/094_batch_norm_bwd_s1_d2/runs/bn_s1_cache4_20261122_77f3b0d2/attempts/predict_r02",
+      "case": "094_batch_norm_bwd_s1_d2",
+      "history": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/094_batch_norm_bwd/094_batch_norm_bwd_s1_d2/history/before_publish_bn_s1_cache4_publish_20261122_77f3b0d2/prediction_current",
+      "measurement_P50_us": 14.848,
+      "new_APE_percent": 38.66267271028389,
+      "new_prediction_us": 20.588633644022952,
+      "old_APE_percent": 59.80285476018443,
+      "old_current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/094_batch_norm_bwd/094_batch_norm_bwd_s1_d2/prediction_current",
+      "old_prediction_us": 23.727527874792184,
+      "operator": "094_batch_norm_bwd"
+    }
+  ],
+  "source_index_sha256": "28f86e779bbb7cffb331bf3e6ca40b819183b353742d70cf65e87621488524e7",
+  "status": "pass"
+}

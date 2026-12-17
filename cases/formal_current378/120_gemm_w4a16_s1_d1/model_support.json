@@ -1,0 +1,29 @@
+{
+  "scope": {
+    "baseline_index_sha256": "29d5d151f625e217165c14061ce42cfe8c5678c1905f71c54c3dfdd27f68f317",
+    "evidence_control": "fresh read/extract/TIR-MACA-LLVM-host/launch/source audit, official build/export/cache reconstruction; only evidence-proved correction; otherwise complete current reproduction",
+    "excluded_from_pipeline": "scale/zero scalar metadata loads, all dequantization/casts/half sub+mul, shared operand reads, MMA, barriers remain original serial structure/cost; no cross-K or compute/decode overlap",
+    "forbidden": [
+      "GPU",
+      "new measurements",
+      "install/rebuild",
+      "delete historical files",
+      "publish current",
+      "resume stopped newshape/Pow/L2"
+    ],
+    "freeze": "all four inputs/source/code/config before first official CPU analyze; output freeze and independent process replay before comparison",
+    "pipeline": "reuse unchanged official opt-in whole_tile_three_stage_pipeline for contiguous source load_activation then load_packed_weight per K128 iteration; independent allocations and no barrier between them",
+    "publication": "not authorized",
+    "recurrence": "C[i,r]=max(C[i-1,r],C[i,r-1])+S[i,r]; DDR,L2,SMEM; LDST retained equal-SMEM proxy, not fourth stage; each original completion bound retained",
+    "run_id": "w4_three_stage2_20261115_9da53e36",
+    "scientific_constraints": "no change bandwidth, measured/model hitrates, arch/defaults, workload/counts/loops/synchronization/residency/options/context; no fixed time or target-latency fitting; preserve regressions",
+    "scope": "120_gemm_w4a16 two original configurations only",
+    "strict_blind": "FAIL_NOT_CERTIFIABLE/nonblind_engineering_candidate",
+    "variants": [
+      "evidence_corrected",
+      "three_stage"
+    ]
+  },
+  "status": "source audited original-only W4; explicit whole-tile model hypothesis when enabled",
+  "variant": "three_stage"
+}

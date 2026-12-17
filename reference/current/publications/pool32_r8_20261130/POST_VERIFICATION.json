@@ -1,0 +1,882 @@
+{
+  "cases": {
+    "143_max_pool1d_s1_d1": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "143_max_pool1d_s1_d1",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/143_max_pool1d/143_max_pool1d_s1_d1/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "2eb123ea51e38155c470e5d26514a5d333636cfcb71ced81f841f280f642f1db",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "143_max_pool1d_s1_d1",
+        "launch": "_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 26.073386522995293,
+        "residency": 1,
+        "residency_ceiling": 16,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 132
+      },
+      "old_objects": 148,
+      "old_publication_freeze_sha256": "fa41ea9a76788b9353659ce54f1cf1d1f953bcfe4c14541127f367691ebe9bb7",
+      "resource_ceiling": {
+        "case": "143_max_pool1d_s1_d1",
+        "launch": "_main_kernel",
+        "residency_ceiling": 16
+      }
+    },
+    "143_max_pool1d_s1_d2": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "143_max_pool1d_s1_d2",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/143_max_pool1d/143_max_pool1d_s1_d2/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "b58c8a7784ee292c46d4366a75ba6aee859b7e16aece362297b76297c903230f",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "143_max_pool1d_s1_d2",
+        "launch": "_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 27.661253728725185,
+        "residency": 1,
+        "residency_ceiling": 16,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 132
+      },
+      "old_objects": 148,
+      "old_publication_freeze_sha256": "58ddd9814fdad3969171fc0c8f5111c38c5f6cb295231dfde87f17e046767a19",
+      "resource_ceiling": {
+        "case": "143_max_pool1d_s1_d2",
+        "launch": "_main_kernel",
+        "residency_ceiling": 16
+      }
+    },
+    "143_max_pool1d_s2_d1": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "143_max_pool1d_s2_d1",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/143_max_pool1d/143_max_pool1d_s2_d1/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "960098ce7c4fee0361c0dffc02e255a0d4a81ac7adb082ae30aadc9d9817eb62",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "143_max_pool1d_s2_d1",
+        "launch": "_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 7.756729303779414,
+        "residency": 1,
+        "residency_ceiling": 16,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 20
+      },
+      "old_objects": 153,
+      "old_publication_freeze_sha256": "d2de6fec6de8459f5869f0133407bc243e231eefe25621b0e354e981ba015739",
+      "resource_ceiling": {
+        "case": "143_max_pool1d_s2_d1",
+        "launch": "_main_kernel",
+        "residency_ceiling": 16
+      }
+    },
+    "143_max_pool1d_s2_d2": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "143_max_pool1d_s2_d2",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/143_max_pool1d/143_max_pool1d_s2_d2/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "1021b7af23f56d3cd842c73043e5bf3f61aad794aa502ebb60c6a8df95fb4d1f",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "143_max_pool1d_s2_d2",
+        "launch": "_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 7.756729303779414,
+        "residency": 1,
+        "residency_ceiling": 16,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 20
+      },
+      "old_objects": 153,
+      "old_publication_freeze_sha256": "fd116678755a04467d9ff315c0ef1194d9f163df43aba98b0482ea7a86ef542b",
+      "resource_ceiling": {
+        "case": "143_max_pool1d_s2_d2",
+        "launch": "_main_kernel",
+        "residency_ceiling": 16
+      }
+    },
+    "144_max_pool2d_s1_d1": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "144_max_pool2d_s1_d1",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/144_max_pool2d/144_max_pool2d_s1_d1/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "26184ebc1c216fe51d867c51156be7f93f952bf2c721541a751223d087c8c1b8",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "144_max_pool2d_s1_d1",
+        "launch": "_max_pool2d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 90.05542920311301,
+        "residency": 1,
+        "residency_ceiling": 8,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 31
+      },
+      "old_objects": 355,
+      "old_publication_freeze_sha256": "093e06338bb16156ef8356aeca8c5ddad787e0d2ed484d873a7870b44f300385",
+      "resource_ceiling": {
+        "case": "144_max_pool2d_s1_d1",
+        "launch": "_max_pool2d_main_kernel",
+        "residency_ceiling": 8
+      }
+    },
+    "144_max_pool2d_s1_d2": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "144_max_pool2d_s1_d2",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/144_max_pool2d/144_max_pool2d_s1_d2/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "795a188c3039156eb38aff4fb4bcf5383ed4c78a4e5ec55b81de6be6eefe9788",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "144_max_pool2d_s1_d2",
+        "launch": "_max_pool2d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 95.64905231420714,
+        "residency": 1,
+        "residency_ceiling": 8,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 31
+      },
+      "old_objects": 355,
+      "old_publication_freeze_sha256": "1d08e81120febeda30c68d14175791736234623f0e4cf0beadc25728b891c465",
+      "resource_ceiling": {
+        "case": "144_max_pool2d_s1_d2",
+        "launch": "_max_pool2d_main_kernel",
+        "residency_ceiling": 8
+      }
+    },
+    "144_max_pool2d_s2_d1": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "144_max_pool2d_s2_d1",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/144_max_pool2d/144_max_pool2d_s2_d1/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "a7f99f186e8326709db4ade29db25fbf9fe33ea05db1d5a5eeb27e7698ca79b2",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "144_max_pool2d_s2_d1",
+        "launch": "_max_pool2d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 17.644207293945676,
+        "residency": 1,
+        "residency_ceiling": 8,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 8
+      },
+      "old_objects": 355,
+      "old_publication_freeze_sha256": "5c3997a901f7473c22a565c02f279b3df6113d3836cf62a90d8e204fc8f0a87a",
+      "resource_ceiling": {
+        "case": "144_max_pool2d_s2_d1",
+        "launch": "_max_pool2d_main_kernel",
+        "residency_ceiling": 8
+      }
+    },
+    "144_max_pool2d_s2_d2": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "144_max_pool2d_s2_d2",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/144_max_pool2d/144_max_pool2d_s2_d2/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "1908c2d55d32bc5d0ade33bd4c707c8ca56d413222ee42a5917bcacb0f46b07e",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "144_max_pool2d_s2_d2",
+        "launch": "_max_pool2d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 18.670707305730687,
+        "residency": 1,
+        "residency_ceiling": 8,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 8
+      },
+      "old_objects": 355,
+      "old_publication_freeze_sha256": "fe1ff2ac45cbcb91e3d98e9131ca69db40e94a766de91295c312f4576a875839",
+      "resource_ceiling": {
+        "case": "144_max_pool2d_s2_d2",
+        "launch": "_max_pool2d_main_kernel",
+        "residency_ceiling": 8
+      }
+    },
+    "145_max_pool3d_s1_d1": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "145_max_pool3d_s1_d1",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/145_max_pool3d/145_max_pool3d_s1_d1/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "5e7413a0c52c898f22139d1dad405372beb27f1c064eb04cd24d4100f677d2b7",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "145_max_pool3d_s1_d1",
+        "launch": "_max_pool3d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 249.61734635592467,
+        "residency": 1,
+        "residency_ceiling": 16,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 483
+      },
+      "old_objects": 153,
+      "old_publication_freeze_sha256": "04cfd0e7b59fcd8c035ac0b370ca4887ac753a427ac1583ffc4c894e909150ea",
+      "resource_ceiling": {
+        "case": "145_max_pool3d_s1_d1",
+        "launch": "_max_pool3d_main_kernel",
+        "residency_ceiling": 16
+      }
+    },
+    "145_max_pool3d_s1_d2": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "145_max_pool3d_s1_d2",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/145_max_pool3d/145_max_pool3d_s1_d2/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "7ba5b41bed561c0d3735a2cfbd98a210f112bf5150dcc6c6d323b1a05a94cb00",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "145_max_pool3d_s1_d2",
+        "launch": "_max_pool3d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 249.61734635592467,
+        "residency": 1,
+        "residency_ceiling": 16,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 483
+      },
+      "old_objects": 153,
+      "old_publication_freeze_sha256": "fcd38a60afb735ee09685cc8dcae2d7b3e5887284c5bc95160839aa5661e6bc2",
+      "resource_ceiling": {
+        "case": "145_max_pool3d_s1_d2",
+        "launch": "_max_pool3d_main_kernel",
+        "residency_ceiling": 16
+      }
+    },
+    "145_max_pool3d_s2_d1": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "145_max_pool3d_s2_d1",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/145_max_pool3d/145_max_pool3d_s2_d1/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "179d53cad11530dbcc2afad7540c1c80b4e3554a3526a0b947abd74c4cef3106",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "145_max_pool3d_s2_d1",
+        "launch": "_max_pool3d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 59.896697889786005,
+        "residency": 1,
+        "residency_ceiling": 16,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 61
+      },
+      "old_objects": 153,
+      "old_publication_freeze_sha256": "1a89543ebb4021901340567c53d42c390fafcfef9deb1748756927acad994d96",
+      "resource_ceiling": {
+        "case": "145_max_pool3d_s2_d1",
+        "launch": "_max_pool3d_main_kernel",
+        "residency_ceiling": 16
+      }
+    },
+    "145_max_pool3d_s2_d2": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "145_max_pool3d_s2_d2",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/145_max_pool3d/145_max_pool3d_s2_d2/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "3d87158971b4df3efca2761fb8d76bcd5175193fc72831846f0a33bbbdfddaa0",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "145_max_pool3d_s2_d2",
+        "launch": "_max_pool3d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 59.896697889786005,
+        "residency": 1,
+        "residency_ceiling": 16,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 61
+      },
+      "old_objects": 153,
+      "old_publication_freeze_sha256": "b2a6cab44b14072c12adebeaef5e058b7fe39ed2ae8922fefaede41c86ed9f3b",
+      "resource_ceiling": {
+        "case": "145_max_pool3d_s2_d2",
+        "launch": "_max_pool3d_main_kernel",
+        "residency_ceiling": 16
+      }
+    },
+    "146_avg_pool1d_s1_d1": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "146_avg_pool1d_s1_d1",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/146_avg_pool1d/146_avg_pool1d_s1_d1/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "9cec5745d2da375c8bdf4503be2b0f59d46eda46573392eae95e1f0da82b9e4c",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "146_avg_pool1d_s1_d1",
+        "launch": "_avg_pool1d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 254.1265034937959,
+        "residency": 1,
+        "residency_ceiling": 16,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 1261
+      },
+      "old_objects": 153,
+      "old_publication_freeze_sha256": "390230b26aec09d29130b280d48be8d29be44fba0d3ec413b968437278976ca8",
+      "resource_ceiling": {
+        "case": "146_avg_pool1d_s1_d1",
+        "launch": "_avg_pool1d_main_kernel",
+        "residency_ceiling": 16
+      }
+    },
+    "146_avg_pool1d_s1_d2": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "146_avg_pool1d_s1_d2",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/146_avg_pool1d/146_avg_pool1d_s1_d2/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "e10525dd18d3bc8692af8ec8950ad499306a351e63c7175c3f3ea348b95315e2",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "146_avg_pool1d_s1_d2",
+        "launch": "_avg_pool1d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 254.1265034937959,
+        "residency": 1,
+        "residency_ceiling": 16,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 1261
+      },
+      "old_objects": 153,
+      "old_publication_freeze_sha256": "f23c647d7fb9a74b084254a280dc18e3f1f545cef6b03479db5b386ffbed4bb5",
+      "resource_ceiling": {
+        "case": "146_avg_pool1d_s1_d2",
+        "launch": "_avg_pool1d_main_kernel",
+        "residency_ceiling": 16
+      }
+    },
+    "146_avg_pool1d_s2_d1": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "146_avg_pool1d_s2_d1",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/146_avg_pool1d/146_avg_pool1d_s2_d1/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "f90810e74837d740a453048cdeece9200644c80aca4b50d7d9b4e6a5fc8f8c7e",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "146_avg_pool1d_s2_d1",
+        "launch": "_avg_pool1d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 828.3694651376659,
+        "residency": 1,
+        "residency_ceiling": 16,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 4924
+      },
+      "old_objects": 417,
+      "old_publication_freeze_sha256": "460c8ab142aa3900367ddd983b30bbfa13266525eeaf998fc042a685a87d9c3e",
+      "resource_ceiling": {
+        "case": "146_avg_pool1d_s2_d1",
+        "launch": "_avg_pool1d_main_kernel",
+        "residency_ceiling": 16
+      }
+    },
+    "146_avg_pool1d_s2_d2": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "146_avg_pool1d_s2_d2",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/146_avg_pool1d/146_avg_pool1d_s2_d2/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "32404d0eb64f7acdf5bd2286f347211aeba4c9a52c8ac8ff76fe6ca381f40792",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "146_avg_pool1d_s2_d2",
+        "launch": "_avg_pool1d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 828.9864678303604,
+        "residency": 1,
+        "residency_ceiling": 16,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 4924
+      },
+      "old_objects": 420,
+      "old_publication_freeze_sha256": "2a4b26edd1d4eafb9982164fc9848040d00239f627f40bcf75730b2aadb5241c",
+      "resource_ceiling": {
+        "case": "146_avg_pool1d_s2_d2",
+        "launch": "_avg_pool1d_main_kernel",
+        "residency_ceiling": 16
+      }
+    },
+    "147_avg_pool2d_s1_d1": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "147_avg_pool2d_s1_d1",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/147_avg_pool2d/147_avg_pool2d_s1_d1/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "81d5063ca957c2464dcf362a36a0cb5ce345fb6f596ea87bdd39dea56e0e9c00",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "147_avg_pool2d_s1_d1",
+        "launch": "_avg_pool2d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 13.932714895394678,
+        "residency": 1,
+        "residency_ceiling": 8,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 16
+      },
+      "old_objects": 553,
+      "old_publication_freeze_sha256": "6dea162f6b65f573d17dea65d074db5273cd4ebd6b27a0e89c367c5bfce019f1",
+      "resource_ceiling": {
+        "case": "147_avg_pool2d_s1_d1",
+        "launch": "_avg_pool2d_main_kernel",
+        "residency_ceiling": 8
+      }
+    },
+    "147_avg_pool2d_s1_d2": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "147_avg_pool2d_s1_d2",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/147_avg_pool2d/147_avg_pool2d_s1_d2/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "aec99d3767d2dd228d1e36dcd8f770d4292dd5a4e37f5c357d97c395f74f8040",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "147_avg_pool2d_s1_d2",
+        "launch": "_avg_pool2d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 13.932714895394678,
+        "residency": 1,
+        "residency_ceiling": 8,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 16
+      },
+      "old_objects": 553,
+      "old_publication_freeze_sha256": "0870fef6ddc6f1ee2ada9ec44df057f64933e1bb8b98a0c7e38ecef249a0164c",
+      "resource_ceiling": {
+        "case": "147_avg_pool2d_s1_d2",
+        "launch": "_avg_pool2d_main_kernel",
+        "residency_ceiling": 8
+      }
+    },
+    "147_avg_pool2d_s2_d1": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "147_avg_pool2d_s2_d1",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/147_avg_pool2d/147_avg_pool2d_s2_d1/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "450ae9088b50a62c73d2dc9c66455f45f18ad24ad2ef2a05ada4d7fa2594f94a",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "147_avg_pool2d_s2_d1",
+        "launch": "_avg_pool2d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 16.15825232775288,
+        "residency": 1,
+        "residency_ceiling": 8,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 8
+      },
+      "old_objects": 416,
+      "old_publication_freeze_sha256": "4fef97506e05fa3524ed43065cc205b13c2e374094dc426fb9c6a057d96771c4",
+      "resource_ceiling": {
+        "case": "147_avg_pool2d_s2_d1",
+        "launch": "_avg_pool2d_main_kernel",
+        "residency_ceiling": 8
+      }
+    },
+    "147_avg_pool2d_s2_d2": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "147_avg_pool2d_s2_d2",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/147_avg_pool2d/147_avg_pool2d_s2_d2/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "d9cafdf1feb8c819958b90fc47828f376381a93c748f0fbaac20706864575cbf",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "147_avg_pool2d_s2_d2",
+        "launch": "_avg_pool2d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 16.211483921916447,
+        "residency": 1,
+        "residency_ceiling": 8,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 8
+      },
+      "old_objects": 436,
+      "old_publication_freeze_sha256": "c4432470c4500340f83ce56b633566d7f18afebc90f6c9fff858bf484ae99389",
+      "resource_ceiling": {
+        "case": "147_avg_pool2d_s2_d2",
+        "launch": "_avg_pool2d_main_kernel",
+        "residency_ceiling": 8
+      }
+    },
+    "148_avg_pool3d_s2_d1": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "148_avg_pool3d_s2_d1",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/148_avg_pool3d/148_avg_pool3d_s2_d1/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "4fe33b3e852c183bc4c6f53cef7f86d50d1f4f8e349b28426f4390209567fb82",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "148_avg_pool3d_s2_d1",
+        "launch": "_avg_pool3d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 17.01229662211037,
+        "residency": 1,
+        "residency_ceiling": 8,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 6
+      },
+      "old_objects": 315,
+      "old_publication_freeze_sha256": "40ec05c1bfcfd948ab629b78485ab852626fcde771bfcc1b629a2319ba3e36a2",
+      "resource_ceiling": {
+        "case": "148_avg_pool3d_s2_d1",
+        "launch": "_avg_pool3d_main_kernel",
+        "residency_ceiling": 8
+      }
+    },
+    "148_avg_pool3d_s2_d2": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "148_avg_pool3d_s2_d2",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/148_avg_pool3d/148_avg_pool3d_s2_d2/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "039b966f4b5ab838d0f25229c6efdeb2d2ea2cf8c867386ca73b6a825ebced62",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "148_avg_pool3d_s2_d2",
+        "launch": "_avg_pool3d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 17.01229662211037,
+        "residency": 1,
+        "residency_ceiling": 8,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 6
+      },
+      "old_objects": 315,
+      "old_publication_freeze_sha256": "198bd647c22ea89554cb3d52ccde95b955236e442c3462926fbba8553c635939",
+      "resource_ceiling": {
+        "case": "148_avg_pool3d_s2_d2",
+        "launch": "_avg_pool3d_main_kernel",
+        "residency_ceiling": 8
+      }
+    },
+    "149_adaptive_avg_pool2d_s1_d1": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "149_adaptive_avg_pool2d_s1_d1",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/149_adaptive_avg_pool2d/149_adaptive_avg_pool2d_s1_d1/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "69da87a88dc5badc76c8d1ce1a46d40ba57cdaa39d84298f1811ac2794e37371",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "149_adaptive_avg_pool2d_s1_d1",
+        "launch": "_adaptive_avg_pool2d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 28.426641440104085,
+        "residency": 1,
+        "residency_ceiling": 8,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 1
+      },
+      "old_objects": 79,
+      "old_publication_freeze_sha256": "d1d9675103be1ebc30b7a61a95a93c2704393562bef2cf70a2796dd5a03d752a",
+      "resource_ceiling": {
+        "case": "149_adaptive_avg_pool2d_s1_d1",
+        "launch": "_adaptive_avg_pool2d_main_kernel",
+        "residency_ceiling": 8
+      }
+    },
+    "149_adaptive_avg_pool2d_s1_d2": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "149_adaptive_avg_pool2d_s1_d2",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/149_adaptive_avg_pool2d/149_adaptive_avg_pool2d_s1_d2/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "b592ab3e3576e8a5b8b249d3007122c12c793eae4a437185979d8cd29a4ea47b",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "149_adaptive_avg_pool2d_s1_d2",
+        "launch": "_adaptive_avg_pool2d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 28.43065120577512,
+        "residency": 1,
+        "residency_ceiling": 8,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 1
+      },
+      "old_objects": 79,
+      "old_publication_freeze_sha256": "b7a7e0ffe9a465d26eff03f139708f1ef2a72cb5abcdebb4eb90d308792b3acb",
+      "resource_ceiling": {
+        "case": "149_adaptive_avg_pool2d_s1_d2",
+        "launch": "_adaptive_avg_pool2d_main_kernel",
+        "residency_ceiling": 8
+      }
+    },
+    "149_adaptive_avg_pool2d_s2_d1": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "149_adaptive_avg_pool2d_s2_d1",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/149_adaptive_avg_pool2d/149_adaptive_avg_pool2d_s2_d1/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "ff81f86900dd291d5cc41dcabe9a2e48a8829432ea8059107345fee5fb898616",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "149_adaptive_avg_pool2d_s2_d1",
+        "launch": "_adaptive_avg_pool2d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 18.884803455737774,
+        "residency": 1,
+        "residency_ceiling": 8,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 1
+      },
+      "old_objects": 79,
+      "old_publication_freeze_sha256": "d16af1d4607b62de23953a26907bfe1e701415bbf188f2351246d54bc30c6c98",
+      "resource_ceiling": {
+        "case": "149_adaptive_avg_pool2d_s2_d1",
+        "launch": "_adaptive_avg_pool2d_main_kernel",
+        "residency_ceiling": 8
+      }
+    },
+    "149_adaptive_avg_pool2d_s2_d2": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "149_adaptive_avg_pool2d_s2_d2",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/149_adaptive_avg_pool2d/149_adaptive_avg_pool2d_s2_d2/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "d34a6febd6dce845aa32183bdcf200bae3406f747c6983833ac9829c604b23ea",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "149_adaptive_avg_pool2d_s2_d2",
+        "launch": "_adaptive_avg_pool2d_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 18.90485228409295,
+        "residency": 1,
+        "residency_ceiling": 8,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 1
+      },
+      "old_objects": 79,
+      "old_publication_freeze_sha256": "e41842019bb43081f9aa5eec5279c5bb81de2d8f4368af846bf66b5260d082f7",
+      "resource_ceiling": {
+        "case": "149_adaptive_avg_pool2d_s2_d2",
+        "launch": "_adaptive_avg_pool2d_main_kernel",
+        "residency_ceiling": 8
+      }
+    },
+    "150_adaptive_max_pool2d_s1_d1": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "150_adaptive_max_pool2d_s1_d1",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/150_adaptive_max_pool2d/150_adaptive_max_pool2d_s1_d1/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "6a6d400707961098eb877edbb33dba7c87439852f87e2c4855f01fd67cd81656",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "150_adaptive_max_pool2d_s1_d1",
+        "launch": "_adaptive_max_pool2d_with_indices_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 34.946571040463475,
+        "residency": 1,
+        "residency_ceiling": 16,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 40
+      },
+      "old_objects": 296,
+      "old_publication_freeze_sha256": "41a4e6042bcddf62bb84dae8f9ca8edf9ce1eeee124d9a9440d9b2f310d245c2",
+      "resource_ceiling": {
+        "case": "150_adaptive_max_pool2d_s1_d1",
+        "launch": "_adaptive_max_pool2d_with_indices_main_kernel",
+        "residency_ceiling": 16
+      }
+    },
+    "150_adaptive_max_pool2d_s1_d2": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "150_adaptive_max_pool2d_s1_d2",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/150_adaptive_max_pool2d/150_adaptive_max_pool2d_s1_d2/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "f1a35418fd4d705434ff42d9d016b4f04aab755e4b9f22e0e72666f39bd216cc",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "150_adaptive_max_pool2d_s1_d2",
+        "launch": "_adaptive_max_pool2d_with_indices_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 34.98917480071823,
+        "residency": 1,
+        "residency_ceiling": 16,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 40
+      },
+      "old_objects": 296,
+      "old_publication_freeze_sha256": "2125f4dd22dcac1c1799ef66a9153b55b3d9d53edbf541db13e4743fd65cebb0",
+      "resource_ceiling": {
+        "case": "150_adaptive_max_pool2d_s1_d2",
+        "launch": "_adaptive_max_pool2d_with_indices_main_kernel",
+        "residency_ceiling": 16
+      }
+    },
+    "150_adaptive_max_pool2d_s2_d1": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "150_adaptive_max_pool2d_s2_d1",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/150_adaptive_max_pool2d/150_adaptive_max_pool2d_s2_d1/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "215efe1e9ffd5b6cc032ca85a1d1220018c526466134e5e216252ed5a479cf6e",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "150_adaptive_max_pool2d_s2_d1",
+        "launch": "_adaptive_max_pool2d_with_indices_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 17.89708143762699,
+        "residency": 1,
+        "residency_ceiling": 2,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 1
+      },
+      "old_objects": 229,
+      "old_publication_freeze_sha256": "1d9cbbd3133f7b184e4f74752b9a363a719f0ed0cec263a5545c8f32a67d1319",
+      "resource_ceiling": {
+        "case": "150_adaptive_max_pool2d_s2_d1",
+        "launch": "_adaptive_max_pool2d_with_indices_main_kernel",
+        "residency_ceiling": 2
+      }
+    },
+    "150_adaptive_max_pool2d_s2_d2": {
+      "candidate_objects": 238,
+      "new_publication": {
+        "candidate_files": 203,
+        "case": "150_adaptive_max_pool2d_s2_d2",
+        "independent_replay_pairs": 3,
+        "previous_version": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/150_adaptive_max_pool2d/150_adaptive_max_pool2d_s2_d2/history/before_publish_pool32_r8_20261130_ro8yh7mY/prediction_current",
+        "publication_freeze_sha256": "7162cc383d3e086c8eaa99cd16d771d195463246d752a7d965290e050bbec523",
+        "status": "pass"
+      },
+      "official_CPU_entry": {
+        "case": "150_adaptive_max_pool2d_s2_d2",
+        "launch": "_adaptive_max_pool2d_with_indices_main_kernel",
+        "prediction_field": "core_launch.total_s",
+        "prediction_us": 18.122630756622723,
+        "residency": 1,
+        "residency_ceiling": 2,
+        "residency_source": "conservative_auto_fallback",
+        "waves": 1
+      },
+      "old_objects": 229,
+      "old_publication_freeze_sha256": "35d6c2caac2809f8ecd10094f970ffbead1ff5f73dca4a22c83ea42006afe474",
+      "resource_ceiling": {
+        "case": "150_adaptive_max_pool2d_s2_d2",
+        "launch": "_adaptive_max_pool2d_with_indices_main_kernel",
+        "residency_ceiling": 2
+      }
+    }
+  },
+  "index_sha256": "37250a62369a7b35ecbea9dc8bdea7abfcb8849b3706b70d36593a1e16a36f5b",
+  "measurement_bindings_verified": 378,
+  "new_summary": {
+    "APE_gt100_count": 1,
+    "APE_gt50_count": 72,
+    "APE_le20_count": 191,
+    "MAPE_percent": 27.438465244982055,
+    "Pool32_MAPE_percent": 17.683691509615016,
+    "Pool32_geomean_APE_percent": 10.154827841701849,
+    "geomean_APE_percent": 15.211791174572365,
+    "median_APE_percent": 19.732411757934813,
+    "overprediction_count": 245,
+    "p25_APE_percent": 6.426127224043249,
+    "p75_APE_percent": 39.60899770057538,
+    "p90_APE_percent": 67.23540634666817,
+    "p95_APE_percent": 80.12342422033105
+  },
+  "old_summary": {
+    "APE_gt100_count": 1,
+    "APE_gt50_count": 71,
+    "APE_le20_count": 190,
+    "MAPE_percent": 27.579752595069486,
+    "Pool32_MAPE_percent": 19.35264833252279,
+    "Pool32_geomean_APE_percent": 14.555539909637977,
+    "geomean_APE_percent": 15.682555054196587,
+    "median_APE_percent": 19.843803606033287,
+    "overprediction_count": 237,
+    "p25_APE_percent": 7.316082761391779,
+    "p75_APE_percent": 39.36059538854272,
+    "p90_APE_percent": 67.23540634666817,
+    "p95_APE_percent": 80.12342422033105
+  },
+  "payload_copies": 0,
+  "payload_deletions": 0,
+  "previous_index_sha256": "c98112fb354ca2ef347d5d3761ff6957f61f79c8bb47f8e5b402fe5675f02d00",
+  "publication_id": "pool32_r8_20261130_ro8yh7mY",
+  "status": "pass",
+  "unchanged_prediction_rows": 348
+}

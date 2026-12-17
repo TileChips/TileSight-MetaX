@@ -1,0 +1,11 @@
+{
+  "created_UTC": "2026-11-17T09:34:30.613786+00:00",
+  "reason": "First hot batch P50=2.816us, independent confirmation=3.584us; resolve reproducibility before any target candidate prediction",
+  "additional_hot_batches": 3,
+  "warmup_per_batch": 500,
+  "samples_per_batch": 100,
+  "per_sample_read_bytes": 393216,
+  "aggregation": "pool all five equal-sized hot batches (primary, confirmation, three additional), median integer duration; cold pools the two existing 100-sample batches",
+  "no_discard_no_fastest_selection_no_target_APE_used": true,
+  "original_SELECTED_BUDGETS_preserved_as_initial_stage": true
+}

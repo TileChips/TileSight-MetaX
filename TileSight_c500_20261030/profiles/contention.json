@@ -1,0 +1,92 @@
+{
+  "archive": "c500_phase3_contention_20261213_v1",
+  "clock_hz": 1125000000,
+  "cycles": {
+    "128": {
+      "bperm": [
+        72.3,
+        13.29375
+      ],
+      "roundtrip": [
+        49.40625,
+        7.382812499999998
+      ]
+    },
+    "256": {
+      "bperm": [
+        72.44999999999999,
+        26.203125000000007
+      ],
+      "roundtrip": [
+        48.9375,
+        13.488281249999998
+      ]
+    },
+    "512": {
+      "bperm": [
+        79.425,
+        49.2
+      ],
+      "roundtrip": [
+        50.90625,
+        25.65234375
+      ]
+    },
+    "64": {
+      "bperm": [
+        72.44999999999999,
+        6.7125
+      ],
+      "roundtrip": [
+        49.78125,
+        4.640625
+      ]
+    }
+  },
+  "domain": "xcore1000, full masks. [completion, saturated AP service] in nominal cycles per instruction per CTA. LDG_U8 uses stride-equivalent L2 service bytes; physical DDR independently charged. Simultaneous streaming and uniform FP32 pair, wide LDU_B256, parameterized per CTA-pass.",
+  "evidence": {
+    "broadcast/PROTOCOL.md": "8e5bffececba57678866abcf77edb053a0f6692e8678f4260aec43a9b7a6564e",
+    "broadcast/build01/kernels.mcbin": "2b20e140b3337b8f96d1bb571929d713abd998c285d4cd9c0055fc2c96d09f3a",
+    "broadcast/build01/kernels.mir": "69d1e0bba9fb927245cccef0cc340af9d3e937217ef7c8887cc95a5a3f2f17b4",
+    "broadcast/build01/resources.tsv": "61f12413fbe068b90bccd72b89b1d8f4061496cc2a2b300b624405a1426f0266",
+    "broadcast/cells.csv": "e9434154f086d07bc0f5cf58274ffce48586dc18aeac1ca5605d7ec54669a497",
+    "broadcast/machine.json": "73a2c73e7f4297754b1f41f9792c15a583ae026b27e8fac949e9afcc2e1ab824",
+    "broadcast/measure01/readings.sha256": "e674358ac63d49a1c2556c581a9b40c7a346eabdc7176e65998fd44efb107c44",
+    "chains/PROTOCOL.md": "6208b1c568285585f41b41caa658c787c66359d83ec2c9f4b12563a5c73142fc",
+    "chains/build01/kernels.mcbin": "bfa0ac99bbc0fc37d8c07b5ca29da93349c7a74f39706d61abd938fab984fb58",
+    "chains/build01/kernels.mir": "74bef48cb1e4dd9d887bbf26b13315e13c065ba002a250c102e3cf7bc0f1a342",
+    "chains/cells.csv": "9c233d98ef1aa63017cc4a06f8d0db8c4c8416b50647354088493e81255968da",
+    "chains/machine.json": "2a28088178ac834408b749fa89bc70fb954cd3a2dd0cea7decfb2ee75ba0d515",
+    "chains/measure01/readings.sha256": "ec6028a814d6ce1e99fd0ad90acfe5089f7b9459c3e0c590c678f76885cb40a3",
+    "memory/PROTOCOL.md": "1416ba1e3ccc191ba244a1c17fd65e391194928599bd051f1234cab43798c0ed",
+    "memory/build01/kernels.mcbin": "1781e895971f43366d61b536a14aa3b5bde58783a700a5302f069586fdc840ef",
+    "memory/build01/kernels.mir": "49211362ed11f2cf6317253e4e047ec9b607a13ab0e4079ee4f58b3b40526290",
+    "memory/cells.csv": "836f75b9e98c205436301867473c4bf33d769327e58a6da234045e06aa7d8db7",
+    "memory/machine.json": "fddfd8d04562869db889255335383bb13c5303600ba9b145be971279f132ebaa",
+    "memory/measure01/readings.sha256": "4432493251722786e021d8089f69b0859657fa09cc48a5b255347a5d7871c83d",
+    "perm/PROTOCOL.md": "49c46167dca79ae5d5b27cb8a2630aa3e16e7e026311704a1b234052f6c1927c",
+    "perm/build01/kernels.mcbin": "6ec5459d8013e9998a1931c5c009086f3315e1a3d0f8bd696c81cbf611db3e82",
+    "perm/build01/kernels.mir": "f0729842fc1ffb7c8b500cb1833d8259696213707bb351ba3de301edfac45344",
+    "perm/cells.csv": "bb55eb7a6006910bac2cefc943d14c0ee65d42d841cc80e70c466f1ff5e4f80a",
+    "perm/machine.json": "e09e5dea13fb020b19003f1137cb11c280abfb97252ddc9b3266b0f0669f91b2",
+    "perm/measure01/readings.sha256": "0febda38d973c788f2ba64224a713ea371261663718343ba593f43198b9e6400",
+    "window/PROTOCOL.md": "522c243f72225a30561704d0173f46ab438b6292ece80a2c7aa7e2064637d528",
+    "window/build01/kernels.mcbin": "694336a05f8b1b0231502c10feb493833073992b3359682ffa84d973ae0c1561",
+    "window/build01/kernels.mir": "a75f6ad79448052b2ac42a3a0395418e38977551cc92fc725d58f15d7442a78a",
+    "window/build01/resources.tsv": "1ee879ade1004adaf4f85e405bd8192fca19a9dc63b69adb47b4a9d0a7ebfff6",
+    "window/cells.csv": "881d86c19dde23f9f84d84fac7f965cb16e2457c5162d63f5a4383a6efed82aa",
+    "window/machine.json": "c09461c8e25d5a2f9905f011563103e9cc425ca77ff132e01bcd6c2feedd18bc",
+    "window/measure01/readings.sha256": "38fdb48ebd61a9c0d427a9cefea4c6fe4391296b8282a89b4d2e2e9a1301eba2"
+  },
+  "l2_bandwidth": 3686477000000.0,
+  "model": "c500-contention/1",
+  "scripts": {
+    "model.py": "623cde709c3c95b1e98cbc5b06fe67b6a7e0d5d0082ad81abef3b02cae2e1f0d",
+    "readings.py": "9124b1406a175f76eea6162f74be9672923e5505fa4bb2aebfa87ae3b7ca92eb",
+    "slope.py": "de591138172e842a78b78ea6ab88ba95d5e90fb3b2aa5b02a04e48abcfba1baa",
+    "support.py": "0d6aeee44ca73f92385059b83f74981d5bfe3194395556bb1c2fd5cf1b9c2723",
+    "uniform.py": "7a0496935e60d02b6e124f5237e0440dbeede27cde0eeca12bf859b9c93b4b44"
+  },
+  "sm_count": 104,
+  "warp_size": 64
+}

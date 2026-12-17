@@ -1,0 +1,72 @@
+{
+  "status": "pass",
+  "matched_before_after": 6,
+  "complete_ir_program_export_audits": 6,
+  "contracts_member_hashes_checked": 155,
+  "reader_modules_updated": 35,
+  "published_case_packages": 378,
+  "contract_hashes_in_frozen_packages": 0,
+  "cases": {
+    "130_conv2d_s2_d1": {
+      "ir": "9dfd85654a25631ea9b9712cfe06d368937a3cf2931a64c140c90c66fc89ab0e",
+      "evidence_audit": "pass",
+      "diagnostics": [],
+      "program": "c96f6c53e0b5c93965b894c0d62529722264d7754b1e12f6f01e84e25280af2f",
+      "program_audit": "pass",
+      "exported_source": "666e1a544d146480da0f7e4c0a321d746f1844f7c137e656ef181f66a784bb2f",
+      "export_audit": "pass"
+    },
+    "130_conv2d_s2_d2": {
+      "ir": "b5a1dbb6bbe6877e30add586c9e53401c10fc4287bf4926be06ed8266bf2aae9",
+      "evidence_audit": "pass",
+      "diagnostics": [],
+      "program": "3238515005d5854448075d00ecf610ee2540a4c3326aff86a9fd0b99bda31b06",
+      "program_audit": "pass",
+      "exported_source": "5880955ebb851127a1b5738a179ee25b5436351c8424c8550dc5c5ab4413260c",
+      "export_audit": "pass"
+    },
+    "131_conv3d_s1_d1": {
+      "ir": "2a255e1337ce1618cbc20aa43c1d5cb9265d33584ad3b9a2f111b1a50edde2a8",
+      "evidence_audit": "pass",
+      "diagnostics": [],
+      "program": "183415a60e22045f26c97f18839b8f090c0d938be57ac1fa1524fd17d20e7d3e",
+      "program_audit": "pass",
+      "exported_source": "a028ae5166160d2100cf796ef17d84920e7e1d62a11eb42cc762fa6e2f3c8ae4",
+      "export_audit": "pass"
+    },
+    "131_conv3d_s1_d2": {
+      "ir": "52b7e9bc50997e59e6448a1b0a219997f58617624a6d3615f333434d5da1c3e9",
+      "evidence_audit": "pass",
+      "diagnostics": [],
+      "program": "4fb5ff3ffc4a477de9e70e8082cdedffc36c2a9271c4e0037749b4c5af0c7087",
+      "program_audit": "pass",
+      "exported_source": "697f49248acfbe7a61108a8cf730af97d7fdb82f1f84a6c5decbafafe8c23ae6",
+      "export_audit": "pass"
+    },
+    "134_grouped_conv2d_s1_d1": {
+      "ir": "a448d2720bbd18fa3633807d1786c1771689278982ae614f190d17b17297d5f7",
+      "evidence_audit": "pass",
+      "diagnostics": [],
+      "program": "72f94950d380857f36be71a8649b26fbb9585208daa665348010dc8051773971",
+      "program_audit": "pass",
+      "exported_source": "4673170263c998364d97b2f442d9bf063d516af398d2c19ebc0df4864350118b",
+      "export_audit": "pass"
+    },
+    "134_grouped_conv2d_s1_d2": {
+      "ir": "f990483333e48f657589708a58b28c26a02782959b652adac821a42dbcede8ba",
+      "evidence_audit": "pass",
+      "diagnostics": [],
+      "program": "e40ac5abf5a846b8ab78b374d30fd87c3e8feaaef55b32232697df6089053864",
+      "program_audit": "pass",
+      "exported_source": "5c9a5883acc22c2257ed4709e03c9e6ee3202c6c83d4c30df8bc931aee3a5d0e",
+      "export_audit": "pass"
+    }
+  },
+  "negative_control": {
+    "status": "pass",
+    "case": "130_conv2d_s2_d1",
+    "contract": "nchw64_1_3_112_112_64_1_fp16.json",
+    "missing_rejected": true,
+    "corrupted_C_tokens_rejected": true
+  }
+}

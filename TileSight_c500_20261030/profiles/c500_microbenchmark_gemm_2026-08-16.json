@@ -1,0 +1,205 @@
+{
+  "schema": "tilesight.c500.microbenchmark.v1",
+  "profile_name": "C500 Microbenchmark generated",
+  "input_boundary": "Architecture-only independent microbenchmarks; no target GEMM duration, MMA/MTE duty, cache hit rate, or profiler counter is consumed",
+  "device": {
+    "ap_count": 104,
+    "xcore_frequency_hz": 1125000000.0
+  },
+  "tilesight_fields": {
+    "fp16_tensor_flops": 239142150000000.03,
+    "fp32_cuda_core_flops": 13279579000000.0,
+    "fp16_cuda_core_flops": 3962930000000.0,
+    "sfu_flops": 1037088219000.0,
+    "ddr_bandwidth": 1589122048196.6082,
+    "l2_bandwidth": 3686477000000.0,
+    "l1_smem_throughput_per_cycle": 123.73,
+    "smem_bandwidth": 14476410000000.0,
+    "matrix_instruction_latency_cycles": 16.2734,
+    "shared_memory_latency_cycles": 60.0,
+    "l2_latency_cycles_observed_range": [
+      193.5,
+      219.125
+    ],
+    "dram_latency_cycles": 420.0,
+    "fp16_matrix_flops_by_resident_warps": {
+      "1": 58961096999999.99,
+      "2": 117921960000000.0,
+      "4": 235845090000000.0,
+      "8": 237722940000000.0,
+      "16": 239142150000000.03
+    }
+  },
+  "measurement_evidence": {
+    "fp16_matrix_flop_per_ap_cycle": {
+      "sample_count": 20,
+      "min": 2043.95,
+      "median": 2043.95,
+      "max": 2043.95,
+      "mean": 2043.95
+    },
+    "matrix_instruction_latency_cycles": {
+      "sample_count": 20,
+      "min": 16.2734,
+      "median": 16.2734,
+      "max": 16.2734,
+      "mean": 16.2734
+    },
+    "resident_warp_matrix_flops": {
+      "1": {
+        "sample_count": 10,
+        "min": 503.941,
+        "median": 503.941,
+        "max": 503.941,
+        "mean": 503.941
+      },
+      "2": {
+        "sample_count": 10,
+        "min": 1007.88,
+        "median": 1007.88,
+        "max": 1007.88,
+        "mean": 1007.8799999999999
+      },
+      "4": {
+        "sample_count": 10,
+        "min": 2015.77,
+        "median": 2015.77,
+        "max": 2015.77,
+        "mean": 2015.77
+      },
+      "8": {
+        "sample_count": 10,
+        "min": 2031.82,
+        "median": 2031.82,
+        "max": 2031.82,
+        "mean": 2031.8200000000002
+      },
+      "16": {
+        "sample_count": 10,
+        "min": 2043.95,
+        "median": 2043.95,
+        "max": 2043.95,
+        "mean": 2043.95
+      }
+    },
+    "hbm_official_raw_mib_per_ms": {
+      "sample_count": 10,
+      "min": 1458.707397,
+      "median": 1492.38031,
+      "max": 1515.504883,
+      "mean": 1494.1252441000001
+    },
+    "hbm_converted_decimal_gbs": {
+      "sample_count": 10,
+      "min": 1529.5655675166718,
+      "median": 1564.87417593856,
+      "max": 1589.1220481966081,
+      "mean": 1566.7038719574016
+    },
+    "l2_decimal_gbs": {
+      "sample_count": 10,
+      "min": 3680.307,
+      "median": 3683.688,
+      "max": 3686.477,
+      "mean": 3683.4699
+    },
+    "shared_bytes_per_cycle_per_ap": {
+      "sample_count": 300,
+      "min": 4.26,
+      "median": 54.375,
+      "max": 123.73,
+      "mean": 59.69606666666667
+    },
+    "shared_latency_cycles": {
+      "sample_count": 300,
+      "min": 60.0,
+      "median": 110.4,
+      "max": 1162.6,
+      "mean": 201.65233333333333
+    },
+    "l2_low_concurrency_latency_cycles": {
+      "sample_count": 10,
+      "min": 193.5,
+      "median": 197.75,
+      "max": 219.125,
+      "mean": 202.6375
+    },
+    "fp32_vector_tflops": {
+      "sample_count": 10,
+      "min": 5.122694,
+      "median": 13.260202,
+      "max": 13.279579,
+      "mean": 12.444523499999999
+    },
+    "fp16_vector_tflops": {
+      "sample_count": 10,
+      "min": 3.957752,
+      "median": 3.961922,
+      "max": 3.96293,
+      "mean": 3.961347
+    },
+    "sfu_exp_gops": {
+      "sample_count": 10,
+      "min": 1036.457455,
+      "median": 1036.772705,
+      "max": 1037.088219,
+      "mean": 1036.7727313999999
+    },
+    "sfu_reciprocal_gops": {
+      "sample_count": 10,
+      "min": 1434.289604,
+      "median": 1434.89352,
+      "max": 1436.102879,
+      "mean": 1435.0750002
+    },
+    "dram_latency_cycles": {
+      "value": 420.0,
+      "source_type": "official_reference_not_local_measurement"
+    }
+  },
+  "validation_checks": {
+    "matrix_peak_200_to_260_tflops": true,
+    "hbm_peak_1_to_2_tbps": true,
+    "l2_faster_than_hbm": true,
+    "shared_at_most_128_bytes_per_cycle_ap": true,
+    "fp32_vector_peak_5_to_20_tflops": true,
+    "fp16_vector_peak_positive": true,
+    "sfu_peak_positive": true,
+    "warp_sweep_monotonic": true
+  },
+  "raw_files": {
+    "wmma_flops": {
+      "path": "/data/Tilesight_C500/experiments/2026-08-15_tilelang_017b929_operator_validation/02_microbenchmark/raw/wmma_flops.txt",
+      "sha256": "2d8d59d49d02eda64400660244449365df98ec3606df7be74a4200392fe0eb22"
+    },
+    "wmma_latency": {
+      "path": "/data/Tilesight_C500/experiments/2026-08-15_tilelang_017b929_operator_validation/02_microbenchmark/raw/wmma_latency.txt",
+      "sha256": "596704405c333519d2d61f0a75d761abdb3e53f7d69fab98520af95651dc396a"
+    },
+    "warp_sweep": {
+      "path": "/data/Tilesight_C500/experiments/2026-08-15_tilelang_017b929_operator_validation/02_microbenchmark/raw/wmma_flops_warp_sweep.txt",
+      "sha256": "9d0157aa543d288e2f4cba146ba4c2fac0aa782fab802765fbab759d2a64668e"
+    },
+    "dram_bandwidth": {
+      "path": "/data/Tilesight_C500/experiments/2026-08-15_tilelang_017b929_operator_validation/02_microbenchmark/raw/dram_bandwidth.txt",
+      "sha256": "3169bfdc81907d2143b65e1166dab78cc91ed89d2633a8c868c7e549bfc3553f"
+    },
+    "l2_bandwidth": {
+      "path": "/data/Tilesight_C500/experiments/2026-08-15_tilelang_017b929_operator_validation/02_microbenchmark/raw/l2_bandwidth.txt",
+      "sha256": "91a9bd956ec953b0d885c38b12588c7a4fd2ef5532c4018252c19b7fd7ac49cd"
+    },
+    "shared": {
+      "path": "/data/Tilesight_C500/experiments/2026-08-15_tilelang_017b929_operator_validation/02_microbenchmark/raw/shared_latency_bandwidth.txt",
+      "sha256": "834dc7bfbc1d7073af4689c9f240c6f13af9ac0021f7930f94a9ceeeef6bd215"
+    },
+    "l2_latency": {
+      "path": "/data/Tilesight_C500/experiments/2026-08-15_tilelang_017b929_operator_validation/02_microbenchmark/raw/l2_latency.txt",
+      "sha256": "2ddf8499fc05058b66b85deb14a4294836cbc5efacde3d84afca217daf019129"
+    },
+    "vector_sfu": {
+      "path": "/data/Tilesight_C500/experiments/2026-08-15_tilelang_017b929_operator_validation/02_microbenchmark/raw/vector_sfu_throughput.txt",
+      "sha256": "af2468fc2e21fdf3665f859ef773ee101517e6d79ec443cb11ad635a2c630bd4"
+    }
+  },
+  "status": "PASS"
+}

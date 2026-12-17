@@ -1,0 +1,36 @@
+{
+  "actual_new_raw_samples_local": 0,
+  "base_program": "base_program.py",
+  "cache_plan": "cache_plan.json",
+  "case": "079_log_softmax_s1_d2",
+  "comparison": "comparison/comparison.json",
+  "configuration": "configuration.json",
+  "evidence_and_program_audits": "pass",
+  "model_assumptions": {
+    "cache_limits": "official cold/static lockstep tile-atomic SDCM; no hardware hit certification; distinct disjoint physical subregions may use explicit view IDs with shared backing documented",
+    "changes": [
+      "attach audited TileAccess on original global ops",
+      "cache none->trace",
+      "remove only corresponding explicit DDR overrides"
+    ],
+    "facts_required": [
+      "frozen TIR/MACA/LLVM launch identity",
+      "exact byte address sets and order",
+      "distinct parameters/noalias and no input writes",
+      "masks and all literal source loops",
+      "peeled chunks remain disjoint; same-range passes share value-coordinate identity",
+      "single-tile var/std/moments use held private input, not another global pass"
+    ],
+    "preserve": [
+      "full IR, math, carry/dependencies, loops, sync, logical requests, official numeric arch/cost, prior normalization and GEMM caches"
+    ],
+    "prohibited": "no target-derived hit rate, capacity, latency, manual rate, parameter fit, automatic current publication",
+    "rule": "c500.reduction.tile-cache/1",
+    "scope": "6 families x 4 original configurations;12 targets s1 +12 controls s2"
+  },
+  "original_full_IR_preserved": true,
+  "prediction": "prediction.json",
+  "replay": "replay_receipt.json",
+  "status": "candidate_complete_not_published",
+  "strict_blind": "FAIL_NOT_CERTIFIABLE/nonblind_engineering_candidate"
+}

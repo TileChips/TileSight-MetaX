@@ -1,0 +1,2164 @@
+{
+  "candidate_original_delivery_manifest": "/data/c500/c500_learning/run/ts_c500_reduction_gt50_20261107_d3c68f9a/DELIVERY_MANIFEST.json",
+  "cases": [
+    {
+      "candidate_row": {
+        "analyze": "pass",
+        "audits": {
+          "evidence": "pass",
+          "export": "pass",
+          "native_value": "pass",
+          "program": "pass"
+        },
+        "case": "077_logsumexp_s1_d1",
+        "configuration_sha256": "75af7a36a7fc37bbce054c76418abf28f5b7ae9da17fdd0043d3e95f05be4e2d",
+        "core_launch": "main_kernel",
+        "input_freeze_sha256": "a3d5fe6b67769cc9f7a086d44cd5b641a870fed058b0838764e7b9572cd0ef6a",
+        "latency_us": 21.75066809474002,
+        "native_functions_unchanged": true,
+        "operator": "077_logsumexp",
+        "output_freeze_sha256": "e5ea790f4e45489f2d603339f55c13e4fffc78bfe27f4f09642392ed4776eb57",
+        "path": "run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy": "c500.m2.fixed/1",
+        "program_sha256": "6b40e985860230d8f3f0f8f95350a4415a90329497e5a884aa0562137ee45cc0",
+        "replay": "pass",
+        "replay_checks": {
+          "analysis_result": {
+            "JSON_equal": true,
+            "sha256": "fce5af0d25dbcd50c5e3abe1e54738ed7951a578460251dab95ef4ee6490866c",
+            "sha256_equal": true
+          },
+          "configuration": {
+            "JSON_equal": true,
+            "sha256": "75af7a36a7fc37bbce054c76418abf28f5b7ae9da17fdd0043d3e95f05be4e2d",
+            "sha256_equal": true
+          },
+          "perfetto": {
+            "JSON_equal": true,
+            "sha256": "36a68fbe1967ea6ccc003383cc5da65b1bfdfc3eec05a4ff97a16274f2f91bdc",
+            "sha256_equal": true
+          },
+          "prediction": {
+            "JSON_equal": true,
+            "sha256": "29a1411b9ff5633044ce3dbdd986ce6f27d50f0f0443116d7b58d13c9ac0ebcf",
+            "sha256_equal": true
+          },
+          "program_snapshot": {
+            "JSON_equal": true,
+            "sha256": "e42a491f7d761dc678a59980e228a51c0c839cc144ca3075c7eae431ba251fc6",
+            "sha256_equal": true
+          }
+        },
+        "seconds": 5.331380324903876,
+        "source_ir_corrected": true,
+        "source_revision": "df249078a30e285de7290c800bbad387c7ab5a802178ab578855d1d4abc7a9a9",
+        "status": "complete"
+      },
+      "case": "077_logsumexp_s1_d1",
+      "comparison": {
+        "case": "077_logsumexp_s1_d1",
+        "category": "Reduction",
+        "comparison_scope": "all12 new candidates retained; formal current unchanged",
+        "delta_APE_percentage_points": 25.125709877843402,
+        "measurement_core_MCPTI_P50_us": 16.384,
+        "new_APE_Decimal": "32.755542570434692382812500",
+        "new_APE_percent": 32.75554257043469,
+        "new_prediction_us": 21.75066809474002,
+        "official_numeric_cost_parameters_unchanged": true,
+        "old_APE_Decimal": "7.62983269259129028320312500",
+        "old_APE_percent": 7.6298326925912905,
+        "old_prediction_us": 15.133928211645843,
+        "operator": "077_logsumexp",
+        "path": "run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy_capability": "same fixed/1 numeric costs and complete configuration; native math/activity correction only",
+        "source_native_functions_retained": true,
+        "strict_blind": "FAIL_NOT_CERTIFIABLE/nonblind_engineering_candidate"
+      },
+      "history_root": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/history/before_publish_reduction12_20261108_72c3abf1",
+      "new_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/_version_anchors/reduction_native12_20261107_d3c68f9a",
+      "new_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/_version_anchors/reduction_native12_20261107_d3c68f9a.json",
+      "new_source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+      "old_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/_version_anchors/v1_prediction378_20261106_45c190d2",
+      "old_anchor_object": {
+        "dev": 1804,
+        "ino": 11704448,
+        "kind": "link",
+        "mode": 511,
+        "mtime_ns": 1793969167623254058,
+        "nlink": 1,
+        "resolved": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/prediction_current",
+        "resolved_dev": 1804,
+        "resolved_ino": 4982433,
+        "target": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/prediction_current"
+      },
+      "old_current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/prediction_current",
+      "old_current_object": {
+        "dev": 1804,
+        "ino": 4982433,
+        "kind": "dir",
+        "mode": 493,
+        "mtime_ns": 1793969167759256669,
+        "nlink": 7
+      },
+      "old_history": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "old_index_row": {
+        "APE_percent": 7.629832692591291,
+        "archive_sha256": "292e39779fd26ad4eae42791d1a79554db82ddf292720434a8cf7adbdc7ab5b6",
+        "case": "077_logsumexp_s1_d1",
+        "case_report": "077_logsumexp/077_logsumexp_s1_d1/prediction_report.md",
+        "comparison_freeze_sha256": "c7c4b9afd71257012444b7eadfaeddac68cc7a281bce620127616c6649672e86",
+        "comparison_package": "077_logsumexp/077_logsumexp_s1_d1/prediction_current/comparison/compare_v1_m4_20261106_d4b18a62",
+        "comparison_status": "completed",
+        "current_package": "077_logsumexp/077_logsumexp_s1_d1/prediction_current",
+        "history": "077_logsumexp/077_logsumexp_s1_d1/history/before_publish_v1_m4_20261106_d4b18a62/prediction_current",
+        "input_freeze_sha256": "34179080e8f46e10f8434c4c7a2c3798bdcbd378d0598e08ebc3ec855f2ef55b",
+        "measurement_core_P50_us": 16.384,
+        "model_revision": "8ed8dd8c9f78a566721392b744aa0a0a382bf255ec6d2ed4b10cfd9d0d650f43",
+        "operator": "077_logsumexp",
+        "original_run": "077_logsumexp/077_logsumexp_s1_d1/runs/v1_prediction378_20261106_45c190d2/attempts/predict_data_r01",
+        "output_freeze_sha256": "5b063037b7d0c76498b8a7af61967e0dbdbfb7665635540835db9f6d950ee995",
+        "package_freeze_sha256": "e3e86dd78119443421f3d9de36888587ea6c3820110cc8d63f228e8902497ffe",
+        "policy": "c500.m2.fixed/1",
+        "prediction_us": 15.133928211645843,
+        "publication_freeze_sha256": "00e998552b5ba2966c394ffe9df051857163ff34f952931a2230868f694dbbd8",
+        "scope": "All fields cover admitted original logsumexp/softmax/log_softmax inputs. Bounded witness uses synthetic values and two source tiles for long rows; it is not the deleted original input, device final-ISA/FTZ proof, or physical-cost certification.",
+        "status": "success",
+        "strict_blind": "FAIL_NOT_CERTIFIABLE",
+        "version_registry": "077_logsumexp/077_logsumexp_s1_d1/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+      },
+      "old_real_payload": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/prediction_current",
+      "old_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/_version_anchors/v1_prediction378_20261106_45c190d2.json",
+      "old_registry_object": {
+        "dev": 1804,
+        "ino": 11704449,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969167623254058,
+        "nlink": 1,
+        "sha256": "14ce551f7c760fa7cc84d1481c57e1173effeada35deee2ebed2eff0485e7863",
+        "size": 590
+      },
+      "old_report": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/prediction_report.md",
+      "old_report_object": {
+        "dev": 1804,
+        "ino": 9866495,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969167811257667,
+        "nlink": 1,
+        "sha256": "986a9988d04c8952299dbf019b16c631f963b9681aaeaaecbb25a8e8fc54947e",
+        "size": 566
+      },
+      "old_was_history_link": false,
+      "operator": "077_logsumexp",
+      "relocate_old_route": true
+    },
+    {
+      "candidate_row": {
+        "analyze": "pass",
+        "audits": {
+          "evidence": "pass",
+          "export": "pass",
+          "native_value": "pass",
+          "program": "pass"
+        },
+        "case": "077_logsumexp_s1_d2",
+        "configuration_sha256": "75af7a36a7fc37bbce054c76418abf28f5b7ae9da17fdd0043d3e95f05be4e2d",
+        "core_launch": "main_kernel",
+        "input_freeze_sha256": "586b5019ae67565ffefe04e88cbe88bcdfca8b8760d8a1ad79ef61df18bffcf6",
+        "latency_us": 21.109105587374387,
+        "native_functions_unchanged": true,
+        "operator": "077_logsumexp",
+        "output_freeze_sha256": "157626452ca6725b78b69e1479247d528546e5ede00a84b3b92b06b716ba2381",
+        "path": "run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy": "c500.m2.fixed/1",
+        "program_sha256": "7f93f6adb4cd7fc12a9de8ec45057f83fdc9d6eb2815827fca0abc2bb6ae5ee5",
+        "replay": "pass",
+        "replay_checks": {
+          "analysis_result": {
+            "JSON_equal": true,
+            "sha256": "8f44d936a5b3fd4600656e7336caae6c2642b7c531021680f615664b14fb0cc4",
+            "sha256_equal": true
+          },
+          "configuration": {
+            "JSON_equal": true,
+            "sha256": "75af7a36a7fc37bbce054c76418abf28f5b7ae9da17fdd0043d3e95f05be4e2d",
+            "sha256_equal": true
+          },
+          "perfetto": {
+            "JSON_equal": true,
+            "sha256": "d385a545653a758de124dce770d36fd5efcf6078790e725b0d1ad7097bd1d384",
+            "sha256_equal": true
+          },
+          "prediction": {
+            "JSON_equal": true,
+            "sha256": "2b2f23bd5134e9801cbb179d3e69af964a7283e7d02e0144c09af78aa291abb7",
+            "sha256_equal": true
+          },
+          "program_snapshot": {
+            "JSON_equal": true,
+            "sha256": "86196c35bae0df4b966cda50c98cadf51ac166f89038648663182adba7663753",
+            "sha256_equal": true
+          }
+        },
+        "seconds": 5.28763349307701,
+        "source_ir_corrected": true,
+        "source_revision": "df249078a30e285de7290c800bbad387c7ab5a802178ab578855d1d4abc7a9a9",
+        "status": "complete"
+      },
+      "case": "077_logsumexp_s1_d2",
+      "comparison": {
+        "case": "077_logsumexp_s1_d2",
+        "category": "Reduction",
+        "comparison_scope": "all12 new candidates retained; formal current unchanged",
+        "delta_APE_percentage_points": 14.506592087004202,
+        "measurement_core_MCPTI_P50_us": 16.896,
+        "new_APE_Decimal": "24.935520758607877604166666666666666666666666666666666666666666666666666666666667",
+        "new_APE_percent": 24.93552075860788,
+        "new_prediction_us": 21.109105587374387,
+        "official_numeric_cost_parameters_unchanged": true,
+        "old_APE_Decimal": "10.428928671603675426136363636363636363636363636363636363636363636363636363636364",
+        "old_APE_percent": 10.428928671603675,
+        "old_prediction_us": 15.133928211645843,
+        "operator": "077_logsumexp",
+        "path": "run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy_capability": "same fixed/1 numeric costs and complete configuration; native math/activity correction only",
+        "source_native_functions_retained": true,
+        "strict_blind": "FAIL_NOT_CERTIFIABLE/nonblind_engineering_candidate"
+      },
+      "history_root": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/history/before_publish_reduction12_20261108_72c3abf1",
+      "new_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/_version_anchors/reduction_native12_20261107_d3c68f9a",
+      "new_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/_version_anchors/reduction_native12_20261107_d3c68f9a.json",
+      "new_source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+      "old_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/_version_anchors/v1_prediction378_20261106_45c190d2",
+      "old_anchor_object": {
+        "dev": 1804,
+        "ino": 11704453,
+        "kind": "link",
+        "mode": 511,
+        "mtime_ns": 1793969167859258589,
+        "nlink": 1,
+        "resolved": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/prediction_current",
+        "resolved_dev": 1804,
+        "resolved_ino": 4982516,
+        "target": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/prediction_current"
+      },
+      "old_current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/prediction_current",
+      "old_current_object": {
+        "dev": 1804,
+        "ino": 4982516,
+        "kind": "dir",
+        "mode": 493,
+        "mtime_ns": 1793969167995261200,
+        "nlink": 7
+      },
+      "old_history": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "old_index_row": {
+        "APE_percent": 10.42892867160368,
+        "archive_sha256": "ada258b292274b96ee5daa907102cf6c4a710e6d92870d9c9211eec508e5d23c",
+        "case": "077_logsumexp_s1_d2",
+        "case_report": "077_logsumexp/077_logsumexp_s1_d2/prediction_report.md",
+        "comparison_freeze_sha256": "915274d0706f4ea41d187acd74e3e3b5d722f8a8bd4b27cbbc528d0b4b850c90",
+        "comparison_package": "077_logsumexp/077_logsumexp_s1_d2/prediction_current/comparison/compare_v1_m4_20261106_d4b18a62",
+        "comparison_status": "completed",
+        "current_package": "077_logsumexp/077_logsumexp_s1_d2/prediction_current",
+        "history": "077_logsumexp/077_logsumexp_s1_d2/history/before_publish_v1_m4_20261106_d4b18a62/prediction_current",
+        "input_freeze_sha256": "b0250b4981af162a8f1a81b244c65bb8054103548c25ea3b55049f12f01e95ee",
+        "measurement_core_P50_us": 16.896,
+        "model_revision": "8ed8dd8c9f78a566721392b744aa0a0a382bf255ec6d2ed4b10cfd9d0d650f43",
+        "operator": "077_logsumexp",
+        "original_run": "077_logsumexp/077_logsumexp_s1_d2/runs/v1_prediction378_20261106_45c190d2/attempts/predict_data_r01",
+        "output_freeze_sha256": "58321c6e271fe2d749503a8a6d8413aeb38f493a5433a8addcdb932eb9a297c9",
+        "package_freeze_sha256": "fa6b32d5d7bb6dfc256810e7cd2a025ec36e68c297b5d3e9857690826c8327fe",
+        "policy": "c500.m2.fixed/1",
+        "prediction_us": 15.133928211645843,
+        "publication_freeze_sha256": "51f004fc2d8b098a5687837d5857d00fb7bad2a38aea7c924e94cbb7d8437b21",
+        "scope": "All fields cover admitted original logsumexp/softmax/log_softmax inputs. Bounded witness uses synthetic values and two source tiles for long rows; it is not the deleted original input, device final-ISA/FTZ proof, or physical-cost certification.",
+        "status": "success",
+        "strict_blind": "FAIL_NOT_CERTIFIABLE",
+        "version_registry": "077_logsumexp/077_logsumexp_s1_d2/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+      },
+      "old_real_payload": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/prediction_current",
+      "old_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/_version_anchors/v1_prediction378_20261106_45c190d2.json",
+      "old_registry_object": {
+        "dev": 1804,
+        "ino": 11704454,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969167859258589,
+        "nlink": 1,
+        "sha256": "12546ecc3889eefec642c358059e09c1518edb2cbad9a2db67298e494dd6e5a1",
+        "size": 590
+      },
+      "old_report": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/prediction_report.md",
+      "old_report_object": {
+        "dev": 1804,
+        "ino": 9866498,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969168047262198,
+        "nlink": 1,
+        "sha256": "10ccbbaba42c3af3b66c43b2917022cc467daf29110fb234c627f01e276185fb",
+        "size": 567
+      },
+      "old_was_history_link": false,
+      "operator": "077_logsumexp",
+      "relocate_old_route": true
+    },
+    {
+      "candidate_row": {
+        "analyze": "pass",
+        "audits": {
+          "evidence": "pass",
+          "export": "pass",
+          "native_value": "pass",
+          "program": "pass"
+        },
+        "case": "077_logsumexp_s2_d1",
+        "configuration_sha256": "75af7a36a7fc37bbce054c76418abf28f5b7ae9da17fdd0043d3e95f05be4e2d",
+        "core_launch": "main_kernel",
+        "input_freeze_sha256": "3c47d56c283c141c19e68363f618bb95ded2e8e52206693b0dfc28421a5e7334",
+        "latency_us": 40.22668862954562,
+        "native_functions_unchanged": true,
+        "operator": "077_logsumexp",
+        "output_freeze_sha256": "1414bec93dbbc16b2b8a28269b008acb816949ced1c2f54577fa2405fef55fd6",
+        "path": "run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy": "c500.m2.fixed/1",
+        "program_sha256": "68478e910e92c8e0f97051f05c412d6be13e9829dc580f000b54b59e38960d7b",
+        "replay": "pass",
+        "replay_checks": {
+          "analysis_result": {
+            "JSON_equal": true,
+            "sha256": "37ec659810d54ff569df0593d02877bbda4b90468d5a5a17184bee5b729fd9e2",
+            "sha256_equal": true
+          },
+          "configuration": {
+            "JSON_equal": true,
+            "sha256": "75af7a36a7fc37bbce054c76418abf28f5b7ae9da17fdd0043d3e95f05be4e2d",
+            "sha256_equal": true
+          },
+          "perfetto": {
+            "JSON_equal": true,
+            "sha256": "1a310a5138a9a1e787cd992654a32e7417ca7922dffbc41d319c93ab1b6859e6",
+            "sha256_equal": true
+          },
+          "prediction": {
+            "JSON_equal": true,
+            "sha256": "cf6538d5ea63e66e6d1ca6abb24f9527d620940e5bed39fdd1163386c78e222e",
+            "sha256_equal": true
+          },
+          "program_snapshot": {
+            "JSON_equal": true,
+            "sha256": "867de36494dfe9d11e80fbe62979ef67ac9b4094aa36df07883c38acc128e6d7",
+            "sha256_equal": true
+          }
+        },
+        "seconds": 5.286583909299225,
+        "source_ir_corrected": true,
+        "source_revision": "df249078a30e285de7290c800bbad387c7ab5a802178ab578855d1d4abc7a9a9",
+        "status": "complete"
+      },
+      "case": "077_logsumexp_s2_d1",
+      "comparison": {
+        "case": "077_logsumexp_s2_d1",
+        "category": "Reduction",
+        "comparison_scope": "all12 new candidates retained; formal current unchanged",
+        "delta_APE_percentage_points": -25.149672682951103,
+        "measurement_core_MCPTI_P50_us": 58.88,
+        "new_APE_Decimal": "31.680216322103226902173913043478260869565217391304347826086956521739130434782609",
+        "new_APE_percent": 31.680216322103227,
+        "new_prediction_us": 40.22668862954562,
+        "official_numeric_cost_parameters_unchanged": true,
+        "old_APE_Decimal": "56.829889005054330842391304347826086956521739130434782608695652173913043478260870",
+        "old_APE_percent": 56.82988900505433,
+        "old_prediction_us": 25.41856135382401,
+        "operator": "077_logsumexp",
+        "path": "run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy_capability": "same fixed/1 numeric costs and complete configuration; native math/activity correction only",
+        "source_native_functions_retained": true,
+        "strict_blind": "FAIL_NOT_CERTIFIABLE/nonblind_engineering_candidate"
+      },
+      "history_root": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/history/before_publish_reduction12_20261108_72c3abf1",
+      "new_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/_version_anchors/reduction_native12_20261107_d3c68f9a",
+      "new_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/_version_anchors/reduction_native12_20261107_d3c68f9a.json",
+      "new_source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+      "old_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/_version_anchors/v1_prediction378_20261106_45c190d2",
+      "old_anchor_object": {
+        "dev": 1804,
+        "ino": 11704458,
+        "kind": "link",
+        "mode": 511,
+        "mtime_ns": 1793969168091263042,
+        "nlink": 1,
+        "resolved": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/prediction_current",
+        "resolved_dev": 1804,
+        "resolved_ino": 4982599,
+        "target": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/prediction_current"
+      },
+      "old_current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/prediction_current",
+      "old_current_object": {
+        "dev": 1804,
+        "ino": 4982599,
+        "kind": "dir",
+        "mode": 493,
+        "mtime_ns": 1793969168227265654,
+        "nlink": 7
+      },
+      "old_history": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "old_index_row": {
+        "APE_percent": 56.82988900505433,
+        "archive_sha256": "970a94cfb342b5018104e720c2605429447136264e03a4e03b2d7f2b915b2d83",
+        "case": "077_logsumexp_s2_d1",
+        "case_report": "077_logsumexp/077_logsumexp_s2_d1/prediction_report.md",
+        "comparison_freeze_sha256": "780c616ee5653ccb62defd0d60b58e759fc7417250a02c5b1be30e6b02c4d9c3",
+        "comparison_package": "077_logsumexp/077_logsumexp_s2_d1/prediction_current/comparison/compare_v1_m4_20261106_d4b18a62",
+        "comparison_status": "completed",
+        "current_package": "077_logsumexp/077_logsumexp_s2_d1/prediction_current",
+        "history": "077_logsumexp/077_logsumexp_s2_d1/history/before_publish_v1_m4_20261106_d4b18a62/prediction_current",
+        "input_freeze_sha256": "95e3e1b21dd39c502c931873982bebd3a8bfbf58b336bf99adf47bfa2e3db59b",
+        "measurement_core_P50_us": 58.88,
+        "model_revision": "8ed8dd8c9f78a566721392b744aa0a0a382bf255ec6d2ed4b10cfd9d0d650f43",
+        "operator": "077_logsumexp",
+        "original_run": "077_logsumexp/077_logsumexp_s2_d1/runs/v1_prediction378_20261106_45c190d2/attempts/predict_data_r01",
+        "output_freeze_sha256": "fa3dd8310aad27dc61c828ab74e069bb1963d94bee21c2119e077aef99a809ad",
+        "package_freeze_sha256": "f8a2068a2352d1c6f1389bbc6b1a28a14d697b0ca4d9cae89ecfa37e445c31ba",
+        "policy": "c500.m2.fixed/1",
+        "prediction_us": 25.41856135382401,
+        "publication_freeze_sha256": "3674cc53d716f9363a407355c823689249ef44088726e115d094e18acd437cc9",
+        "scope": "All fields cover admitted original logsumexp/softmax/log_softmax inputs. Bounded witness uses synthetic values and two source tiles for long rows; it is not the deleted original input, device final-ISA/FTZ proof, or physical-cost certification.",
+        "status": "success",
+        "strict_blind": "FAIL_NOT_CERTIFIABLE",
+        "version_registry": "077_logsumexp/077_logsumexp_s2_d1/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+      },
+      "old_real_payload": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/prediction_current",
+      "old_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/_version_anchors/v1_prediction378_20261106_45c190d2.json",
+      "old_registry_object": {
+        "dev": 1804,
+        "ino": 11704459,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969168091263042,
+        "nlink": 1,
+        "sha256": "bc47574a53ebf20ba5200a68f0062e06366704f2d9bce7360112597f31f53744",
+        "size": 590
+      },
+      "old_report": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/prediction_report.md",
+      "old_report_object": {
+        "dev": 1804,
+        "ino": 9866501,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969168279266652,
+        "nlink": 1,
+        "sha256": "bf0c43c4bd967b16a71aac17412a931e58b12b52dd69a1ee28d236e8143cc980",
+        "size": 566
+      },
+      "old_was_history_link": false,
+      "operator": "077_logsumexp",
+      "relocate_old_route": true
+    },
+    {
+      "candidate_row": {
+        "analyze": "pass",
+        "audits": {
+          "evidence": "pass",
+          "export": "pass",
+          "native_value": "pass",
+          "program": "pass"
+        },
+        "case": "077_logsumexp_s2_d2",
+        "configuration_sha256": "75af7a36a7fc37bbce054c76418abf28f5b7ae9da17fdd0043d3e95f05be4e2d",
+        "core_launch": "main_kernel",
+        "input_freeze_sha256": "6768e05887c415f920dcd758db03198e1d2eedd0a4697031f4e87d5540386955",
+        "latency_us": 38.622782361131534,
+        "native_functions_unchanged": true,
+        "operator": "077_logsumexp",
+        "output_freeze_sha256": "c829b565a7fb1cbe74af7f33c12cae8e96a9fea01f043ef1e6c891efb99e9b99",
+        "path": "run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy": "c500.m2.fixed/1",
+        "program_sha256": "4e57973dc76a995eec6c47e702b69b859f1d215cea2d64daab42f76d859fb5c0",
+        "replay": "pass",
+        "replay_checks": {
+          "analysis_result": {
+            "JSON_equal": true,
+            "sha256": "1875f94da5e478678b714a50d7899dd65c6bfa660bf92862a3d0a2870893f894",
+            "sha256_equal": true
+          },
+          "configuration": {
+            "JSON_equal": true,
+            "sha256": "75af7a36a7fc37bbce054c76418abf28f5b7ae9da17fdd0043d3e95f05be4e2d",
+            "sha256_equal": true
+          },
+          "perfetto": {
+            "JSON_equal": true,
+            "sha256": "1877b1d6653f79bf43f33517a23f4c243a0e3776be39addaa372f1057c9218cf",
+            "sha256_equal": true
+          },
+          "prediction": {
+            "JSON_equal": true,
+            "sha256": "8a5a9626a15969f7fa78d639e22f84330edeed59b5220025e25903944a793115",
+            "sha256_equal": true
+          },
+          "program_snapshot": {
+            "JSON_equal": true,
+            "sha256": "643e5f4ff590a7d9bbb66edee5d5333843dbda7b9e3a791f66ddb636810a77e0",
+            "sha256_equal": true
+          }
+        },
+        "seconds": 5.281412209384143,
+        "source_ir_corrected": true,
+        "source_revision": "df249078a30e285de7290c800bbad387c7ab5a802178ab578855d1d4abc7a9a9",
+        "status": "complete"
+      },
+      "case": "077_logsumexp_s2_d2",
+      "comparison": {
+        "case": "077_logsumexp_s2_d2",
+        "category": "Reduction",
+        "comparison_scope": "all12 new candidates retained; formal current unchanged",
+        "delta_APE_percentage_points": -21.763286206664564,
+        "measurement_core_MCPTI_P50_us": 60.672,
+        "new_APE_Decimal": "36.341669367860736418776371308016877637130801687763713080168776371308016877637131",
+        "new_APE_percent": 36.34166936786074,
+        "new_prediction_us": 38.622782361131534,
+        "official_numeric_cost_parameters_unchanged": true,
+        "old_APE_Decimal": "58.104955574525299973628691983122362869198312236286919831223628691983122362869198",
+        "old_APE_percent": 58.1049555745253,
+        "old_prediction_us": 25.41856135382401,
+        "operator": "077_logsumexp",
+        "path": "run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy_capability": "same fixed/1 numeric costs and complete configuration; native math/activity correction only",
+        "source_native_functions_retained": true,
+        "strict_blind": "FAIL_NOT_CERTIFIABLE/nonblind_engineering_candidate"
+      },
+      "history_root": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/history/before_publish_reduction12_20261108_72c3abf1",
+      "new_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/_version_anchors/reduction_native12_20261107_d3c68f9a",
+      "new_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/_version_anchors/reduction_native12_20261107_d3c68f9a.json",
+      "new_source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+      "old_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/_version_anchors/v1_prediction378_20261106_45c190d2",
+      "old_anchor_object": {
+        "dev": 1804,
+        "ino": 11704463,
+        "kind": "link",
+        "mode": 511,
+        "mtime_ns": 1793969168327267573,
+        "nlink": 1,
+        "resolved": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/prediction_current",
+        "resolved_dev": 1804,
+        "resolved_ino": 4982682,
+        "target": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/prediction_current"
+      },
+      "old_current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/prediction_current",
+      "old_current_object": {
+        "dev": 1804,
+        "ino": 4982682,
+        "kind": "dir",
+        "mode": 493,
+        "mtime_ns": 1793969168463270184,
+        "nlink": 7
+      },
+      "old_history": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "old_index_row": {
+        "APE_percent": 58.1049555745253,
+        "archive_sha256": "be33e3336ec3cf82b1265102e14c1127a96822e457130ddd5ff0c8e697ea2dbf",
+        "case": "077_logsumexp_s2_d2",
+        "case_report": "077_logsumexp/077_logsumexp_s2_d2/prediction_report.md",
+        "comparison_freeze_sha256": "862536ddd5e8396443a32398d2f2efaa5783938dfa1f7917a53d248cc7f955d6",
+        "comparison_package": "077_logsumexp/077_logsumexp_s2_d2/prediction_current/comparison/compare_v1_m4_20261106_d4b18a62",
+        "comparison_status": "completed",
+        "current_package": "077_logsumexp/077_logsumexp_s2_d2/prediction_current",
+        "history": "077_logsumexp/077_logsumexp_s2_d2/history/before_publish_v1_m4_20261106_d4b18a62/prediction_current",
+        "input_freeze_sha256": "1624aa83614ba701a494a4370ad49061e081c367b430713ec4f5a919d589e4af",
+        "measurement_core_P50_us": 60.672,
+        "model_revision": "8ed8dd8c9f78a566721392b744aa0a0a382bf255ec6d2ed4b10cfd9d0d650f43",
+        "operator": "077_logsumexp",
+        "original_run": "077_logsumexp/077_logsumexp_s2_d2/runs/v1_prediction378_20261106_45c190d2/attempts/predict_data_r01",
+        "output_freeze_sha256": "9440625c4d00df46779f82ec4ac85ee8451e03c339d05e156e1b8b6d74f2ad24",
+        "package_freeze_sha256": "38b50830f0930a831c8e25f97100390cca20910a7b04f4d8d2573d077a7e66b3",
+        "policy": "c500.m2.fixed/1",
+        "prediction_us": 25.41856135382401,
+        "publication_freeze_sha256": "108126bf1ba6451f3dd1d2a6c83f04dbc2c4d323e2fd50187ad9bb8d8b0f4c1f",
+        "scope": "All fields cover admitted original logsumexp/softmax/log_softmax inputs. Bounded witness uses synthetic values and two source tiles for long rows; it is not the deleted original input, device final-ISA/FTZ proof, or physical-cost certification.",
+        "status": "success",
+        "strict_blind": "FAIL_NOT_CERTIFIABLE",
+        "version_registry": "077_logsumexp/077_logsumexp_s2_d2/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+      },
+      "old_real_payload": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/prediction_current",
+      "old_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/_version_anchors/v1_prediction378_20261106_45c190d2.json",
+      "old_registry_object": {
+        "dev": 1804,
+        "ino": 11704464,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969168327267573,
+        "nlink": 1,
+        "sha256": "c2ee6d14f4072a13f731591b9feedd70eb50521f4f6ece7714e83aad319970b6",
+        "size": 590
+      },
+      "old_report": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/prediction_report.md",
+      "old_report_object": {
+        "dev": 1804,
+        "ino": 9866504,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969168515271183,
+        "nlink": 1,
+        "sha256": "9ddd72736a6e92dc45e8a7b7346962b779b4a3471197c929a59af37ba7814606",
+        "size": 567
+      },
+      "old_was_history_link": false,
+      "operator": "077_logsumexp",
+      "relocate_old_route": true
+    },
+    {
+      "candidate_row": {
+        "analyze": "pass",
+        "audits": {
+          "evidence": "pass",
+          "export": "pass",
+          "native_value": "pass",
+          "program": "pass"
+        },
+        "case": "078_softmax_s1_d1",
+        "configuration_sha256": "10bbbff13fce267ce7ce810a74de0cbf96445abb3f2ddbdccf42cc9ab90af5e6",
+        "core_launch": "main_kernel",
+        "input_freeze_sha256": "a2a023b8c568f2ae74a50e42c9e8058373f3b31440fd6c4729e963f28cc44a1f",
+        "latency_us": 45.48085339490163,
+        "native_functions_unchanged": true,
+        "operator": "078_softmax",
+        "output_freeze_sha256": "7930bde53a6f378099e4f89f5067b40c9aa7d63fa9cb6b653dd6f6dda0af1c69",
+        "path": "run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy": "c500.m2.fixed/1",
+        "program_sha256": "2ddb62e4f978dde9a3311db378d19f04d06cc28b1c08d240e70373407b681e7a",
+        "replay": "pass",
+        "replay_checks": {
+          "analysis_result": {
+            "JSON_equal": true,
+            "sha256": "3537e10c455e3615e59fff3f19bc4e72f088503162b68677b6d16a0fd1317cea",
+            "sha256_equal": true
+          },
+          "configuration": {
+            "JSON_equal": true,
+            "sha256": "10bbbff13fce267ce7ce810a74de0cbf96445abb3f2ddbdccf42cc9ab90af5e6",
+            "sha256_equal": true
+          },
+          "perfetto": {
+            "JSON_equal": true,
+            "sha256": "f9c8de7e21a01dc403e957c88f35ab8fc1bdbcac9d2ae46fa428bf7e36229d1e",
+            "sha256_equal": true
+          },
+          "prediction": {
+            "JSON_equal": true,
+            "sha256": "4703e4be08d67010c9624839af39f33cd491464d9245a4cfc9e56d94b3cb49cc",
+            "sha256_equal": true
+          },
+          "program_snapshot": {
+            "JSON_equal": true,
+            "sha256": "b38d22de2ad45e570ea2cb5c69404572946cc357d4ca18c070e56afe738682ec",
+            "sha256_equal": true
+          }
+        },
+        "seconds": 5.360442268662155,
+        "source_ir_corrected": true,
+        "source_revision": "df249078a30e285de7290c800bbad387c7ab5a802178ab578855d1d4abc7a9a9",
+        "status": "complete"
+      },
+      "case": "078_softmax_s1_d1",
+      "comparison": {
+        "case": "078_softmax_s1_d1",
+        "category": "Reduction",
+        "comparison_scope": "all12 new candidates retained; formal current unchanged",
+        "delta_APE_percentage_points": 53.39709256527701,
+        "measurement_core_MCPTI_P50_us": 28.16,
+        "new_APE_Decimal": "61.508712339849538352272727272727272727272727272727272727272727272727272727272727",
+        "new_APE_percent": 61.50871233984954,
+        "new_prediction_us": 45.48085339490163,
+        "official_numeric_cost_parameters_unchanged": true,
+        "old_APE_Decimal": "8.1116197745725248579545454545454545454545454545454545454545454545454545454545455",
+        "old_APE_percent": 8.111619774572524,
+        "old_prediction_us": 30.444232128519623,
+        "operator": "078_softmax",
+        "path": "run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy_capability": "same fixed/1 numeric costs and complete configuration; native math/activity correction only",
+        "source_native_functions_retained": true,
+        "strict_blind": "FAIL_NOT_CERTIFIABLE/nonblind_engineering_candidate"
+      },
+      "history_root": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/history/before_publish_reduction12_20261108_72c3abf1",
+      "new_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/_version_anchors/reduction_native12_20261107_d3c68f9a",
+      "new_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/_version_anchors/reduction_native12_20261107_d3c68f9a.json",
+      "new_source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+      "old_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/_version_anchors/v1_prediction378_20261106_45c190d2",
+      "old_anchor_object": {
+        "dev": 1804,
+        "ino": 11835916,
+        "kind": "link",
+        "mode": 511,
+        "mtime_ns": 1793969168559272027,
+        "nlink": 1,
+        "resolved": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/prediction_current",
+        "resolved_dev": 1804,
+        "resolved_ino": 12901565,
+        "target": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/prediction_current"
+      },
+      "old_current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/prediction_current",
+      "old_current_object": {
+        "dev": 1804,
+        "ino": 12901565,
+        "kind": "dir",
+        "mode": 493,
+        "mtime_ns": 1793969168695274638,
+        "nlink": 7
+      },
+      "old_history": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "old_index_row": {
+        "APE_percent": 8.111619774572524,
+        "archive_sha256": "a054408b951b1c3818dac0ff8058ca489e727bfd08c4c03d9f8b406ba6951685",
+        "case": "078_softmax_s1_d1",
+        "case_report": "078_softmax/078_softmax_s1_d1/prediction_report.md",
+        "comparison_freeze_sha256": "540f1fb66b4b0fa72a455c5786f1d426db42e102f651b1a63065604db3bcc0c4",
+        "comparison_package": "078_softmax/078_softmax_s1_d1/prediction_current/comparison/compare_v1_m4_20261106_d4b18a62",
+        "comparison_status": "completed",
+        "current_package": "078_softmax/078_softmax_s1_d1/prediction_current",
+        "history": "078_softmax/078_softmax_s1_d1/history/before_publish_v1_m4_20261106_d4b18a62/prediction_current",
+        "input_freeze_sha256": "80bf2bcc677737e9e60ffc6e4f569e499b32a954656c2c7b0fa50438fcc42123",
+        "measurement_core_P50_us": 28.16,
+        "model_revision": "8ed8dd8c9f78a566721392b744aa0a0a382bf255ec6d2ed4b10cfd9d0d650f43",
+        "operator": "078_softmax",
+        "original_run": "078_softmax/078_softmax_s1_d1/runs/v1_prediction378_20261106_45c190d2/attempts/predict_data_r01",
+        "output_freeze_sha256": "3b25e6fd4e3df658947a5300bc52c2a8f29c59dd09c9e3d97b7a9e73ad48b637",
+        "package_freeze_sha256": "8bc56ca2a9bfd1aef6c53f31fc33f2a970fe024954f5446691ba9f8ef577e23e",
+        "policy": "c500.m2.fixed/1",
+        "prediction_us": 30.444232128519623,
+        "publication_freeze_sha256": "363d6110da4b58097bfe1005df030a8456f9a0200fc30669e65fcc1de15a72df",
+        "scope": "All fields cover admitted original logsumexp/softmax/log_softmax inputs. Bounded witness uses synthetic values and two source tiles for long rows; it is not the deleted original input, device final-ISA/FTZ proof, or physical-cost certification.",
+        "status": "success",
+        "strict_blind": "FAIL_NOT_CERTIFIABLE",
+        "version_registry": "078_softmax/078_softmax_s1_d1/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+      },
+      "old_real_payload": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/prediction_current",
+      "old_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/_version_anchors/v1_prediction378_20261106_45c190d2.json",
+      "old_registry_object": {
+        "dev": 1804,
+        "ino": 11835917,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969168559272027,
+        "nlink": 1,
+        "sha256": "bd310d26191c38d97a5b3558097be618d660521dbcf917eed044509490b3de9a",
+        "size": 584
+      },
+      "old_report": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/prediction_report.md",
+      "old_report_object": {
+        "dev": 1804,
+        "ino": 9866507,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969168747275636,
+        "nlink": 1,
+        "sha256": "4e155425a28d21ac89923d14e49a8b79aefb4792b87d43e0a3885a55b5c501aa",
+        "size": 563
+      },
+      "old_was_history_link": false,
+      "operator": "078_softmax",
+      "relocate_old_route": true
+    },
+    {
+      "candidate_row": {
+        "analyze": "pass",
+        "audits": {
+          "evidence": "pass",
+          "export": "pass",
+          "native_value": "pass",
+          "program": "pass"
+        },
+        "case": "078_softmax_s1_d2",
+        "configuration_sha256": "10bbbff13fce267ce7ce810a74de0cbf96445abb3f2ddbdccf42cc9ab90af5e6",
+        "core_launch": "main_kernel",
+        "input_freeze_sha256": "3767aaef320261ee32f316452a523a1b0424a24ed00fbbd175311d60e2bbdfda",
+        "latency_us": 45.962025275425844,
+        "native_functions_unchanged": true,
+        "operator": "078_softmax",
+        "output_freeze_sha256": "7cc12a39c7fd010d1e336fb0b4e572c1d70958b91dbd0ce84de4459c3c57a5d8",
+        "path": "run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy": "c500.m2.fixed/1",
+        "program_sha256": "a9bf6d00e8d8d7d31d7d963780818b461461de206c2ccb1c4b26fe9db068456c",
+        "replay": "pass",
+        "replay_checks": {
+          "analysis_result": {
+            "JSON_equal": true,
+            "sha256": "abfbb98f55bfd72b8a9506ee590dca7cd39d2a536a936495c6b7ab5fcfb9ebb4",
+            "sha256_equal": true
+          },
+          "configuration": {
+            "JSON_equal": true,
+            "sha256": "10bbbff13fce267ce7ce810a74de0cbf96445abb3f2ddbdccf42cc9ab90af5e6",
+            "sha256_equal": true
+          },
+          "perfetto": {
+            "JSON_equal": true,
+            "sha256": "bc9efa527bbd1d5bda6864d438212d5f28c02109dc65e87ffe887237b918d775",
+            "sha256_equal": true
+          },
+          "prediction": {
+            "JSON_equal": true,
+            "sha256": "66cd08cc8c10f9086faab1ada30aeefa960716c39b5e89dd42cd6e1a9a020b31",
+            "sha256_equal": true
+          },
+          "program_snapshot": {
+            "JSON_equal": true,
+            "sha256": "74c71c08f42c8def7ed828b0c725c1bbd5f5f0753e03a1314a4e2bca68c1ab61",
+            "sha256_equal": true
+          }
+        },
+        "seconds": 5.328687787055969,
+        "source_ir_corrected": true,
+        "source_revision": "df249078a30e285de7290c800bbad387c7ab5a802178ab578855d1d4abc7a9a9",
+        "status": "complete"
+      },
+      "case": "078_softmax_s1_d2",
+      "comparison": {
+        "case": "078_softmax_s1_d2",
+        "category": "Reduction",
+        "comparison_scope": "all12 new candidates retained; formal current unchanged",
+        "delta_APE_percentage_points": 48.71828582013498,
+        "measurement_core_MCPTI_P50_us": 30.72,
+        "new_APE_Decimal": "49.615967693443502604166666666666666666666666666666666666666666666666666666666667",
+        "new_APE_percent": 49.6159676934435,
+        "new_prediction_us": 45.962025275425844,
+        "official_numeric_cost_parameters_unchanged": true,
+        "old_APE_Decimal": "0.89768187330851888020833333333333333333333333333333333333333333333333333333333333",
+        "old_APE_percent": 0.8976818733085189,
+        "old_prediction_us": 30.444232128519623,
+        "operator": "078_softmax",
+        "path": "run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy_capability": "same fixed/1 numeric costs and complete configuration; native math/activity correction only",
+        "source_native_functions_retained": true,
+        "strict_blind": "FAIL_NOT_CERTIFIABLE/nonblind_engineering_candidate"
+      },
+      "history_root": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/history/before_publish_reduction12_20261108_72c3abf1",
+      "new_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/_version_anchors/reduction_native12_20261107_d3c68f9a",
+      "new_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/_version_anchors/reduction_native12_20261107_d3c68f9a.json",
+      "new_source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+      "old_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/_version_anchors/v1_prediction378_20261106_45c190d2",
+      "old_anchor_object": {
+        "dev": 1804,
+        "ino": 11835922,
+        "kind": "link",
+        "mode": 511,
+        "mtime_ns": 1793969168791276481,
+        "nlink": 1,
+        "resolved": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/prediction_current",
+        "resolved_dev": 1804,
+        "resolved_ino": 12770712,
+        "target": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/prediction_current"
+      },
+      "old_current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/prediction_current",
+      "old_current_object": {
+        "dev": 1804,
+        "ino": 12770712,
+        "kind": "dir",
+        "mode": 493,
+        "mtime_ns": 1793969168927279092,
+        "nlink": 7
+      },
+      "old_history": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "old_index_row": {
+        "APE_percent": 0.8976818733085156,
+        "archive_sha256": "d188819b6bc0c213e8573f93e353cf0071a1e8a9018ac966cec73446d3f12b2d",
+        "case": "078_softmax_s1_d2",
+        "case_report": "078_softmax/078_softmax_s1_d2/prediction_report.md",
+        "comparison_freeze_sha256": "8aa138471f4218b681cf13e2a7d4fe35d492b08a40d675e8790c9356b6de58a7",
+        "comparison_package": "078_softmax/078_softmax_s1_d2/prediction_current/comparison/compare_v1_m4_20261106_d4b18a62",
+        "comparison_status": "completed",
+        "current_package": "078_softmax/078_softmax_s1_d2/prediction_current",
+        "history": "078_softmax/078_softmax_s1_d2/history/before_publish_v1_m4_20261106_d4b18a62/prediction_current",
+        "input_freeze_sha256": "102da84c6a435318cf0a51a0aa674c6ffd0cef782714edca84cf5f485c6d7d65",
+        "measurement_core_P50_us": 30.72,
+        "model_revision": "8ed8dd8c9f78a566721392b744aa0a0a382bf255ec6d2ed4b10cfd9d0d650f43",
+        "operator": "078_softmax",
+        "original_run": "078_softmax/078_softmax_s1_d2/runs/v1_prediction378_20261106_45c190d2/attempts/predict_data_r01",
+        "output_freeze_sha256": "421d5eaf3a117f956f91a5eb30b3ed89b07f7fd1cf0177f941abfdb374a526f1",
+        "package_freeze_sha256": "cd8b552e43a7830089de5ca1867721b5e9c9b6a15e6c2263e74f6658cfda4d6c",
+        "policy": "c500.m2.fixed/1",
+        "prediction_us": 30.444232128519623,
+        "publication_freeze_sha256": "1d6e96a914cedd10f4304c9f17d710981d295718a71a9531e87298bf326dbc48",
+        "scope": "All fields cover admitted original logsumexp/softmax/log_softmax inputs. Bounded witness uses synthetic values and two source tiles for long rows; it is not the deleted original input, device final-ISA/FTZ proof, or physical-cost certification.",
+        "status": "success",
+        "strict_blind": "FAIL_NOT_CERTIFIABLE",
+        "version_registry": "078_softmax/078_softmax_s1_d2/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+      },
+      "old_real_payload": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/prediction_current",
+      "old_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/_version_anchors/v1_prediction378_20261106_45c190d2.json",
+      "old_registry_object": {
+        "dev": 1804,
+        "ino": 11835923,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969168791276481,
+        "nlink": 1,
+        "sha256": "1d5150c65b4a7cd28dafab502db983e47a90527e1fb579041cef63ce73b1cc4a",
+        "size": 584
+      },
+      "old_report": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/prediction_report.md",
+      "old_report_object": {
+        "dev": 1804,
+        "ino": 9866510,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969168979280090,
+        "nlink": 1,
+        "sha256": "b217c25ccebb8842393a92ba3e009b328543c452cd9a64b5bf5fcbb69373af98",
+        "size": 563
+      },
+      "old_was_history_link": false,
+      "operator": "078_softmax",
+      "relocate_old_route": true
+    },
+    {
+      "candidate_row": {
+        "analyze": "pass",
+        "audits": {
+          "evidence": "pass",
+          "export": "pass",
+          "native_value": "pass",
+          "program": "pass"
+        },
+        "case": "078_softmax_s2_d1",
+        "configuration_sha256": "10bbbff13fce267ce7ce810a74de0cbf96445abb3f2ddbdccf42cc9ab90af5e6",
+        "core_launch": "main_kernel",
+        "input_freeze_sha256": "de44d79748614ea58df453a865d643ded12510eefe884fb8cd604afbd7c5a345",
+        "latency_us": 77.61797011323557,
+        "native_functions_unchanged": true,
+        "operator": "078_softmax",
+        "output_freeze_sha256": "9019c489d25a59381258ef30fcd508f2fa6b1b7942b434093a0d46c0e478ac49",
+        "path": "run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy": "c500.m2.fixed/1",
+        "program_sha256": "456a20e671c5a88b028883bcaf2051a99869f1461c519ec9ea2fd9f7f70ff31d",
+        "replay": "pass",
+        "replay_checks": {
+          "analysis_result": {
+            "JSON_equal": true,
+            "sha256": "7ccd9cbf00bbb1368e92fd3f4878733cac5362b267bd9a38d6a18dfce6f5d0e3",
+            "sha256_equal": true
+          },
+          "configuration": {
+            "JSON_equal": true,
+            "sha256": "10bbbff13fce267ce7ce810a74de0cbf96445abb3f2ddbdccf42cc9ab90af5e6",
+            "sha256_equal": true
+          },
+          "perfetto": {
+            "JSON_equal": true,
+            "sha256": "e9de10c0c1be6040497c73ed167d327877db360b94d450cb5fe85dabea920901",
+            "sha256_equal": true
+          },
+          "prediction": {
+            "JSON_equal": true,
+            "sha256": "a22ef32b560c3b1293cf7f4d31b15c5109d66e77b6182dd027ee5801fcd75354",
+            "sha256_equal": true
+          },
+          "program_snapshot": {
+            "JSON_equal": true,
+            "sha256": "dd76d9a2fc873a29389fe0324934216f34ca5950e7670a47ea3de14b3e955ea3",
+            "sha256_equal": true
+          }
+        },
+        "seconds": 5.347680647857487,
+        "source_ir_corrected": true,
+        "source_revision": "df249078a30e285de7290c800bbad387c7ab5a802178ab578855d1d4abc7a9a9",
+        "status": "complete"
+      },
+      "case": "078_softmax_s2_d1",
+      "comparison": {
+        "case": "078_softmax_s2_d1",
+        "category": "Reduction",
+        "comparison_scope": "all12 new candidates retained; formal current unchanged",
+        "delta_APE_percentage_points": -30.914106222002506,
+        "measurement_core_MCPTI_P50_us": 121.6,
+        "new_APE_Decimal": "36.169432472668116776315789473684210526315789473684210526315789473684210526315789",
+        "new_APE_percent": 36.16943247266812,
+        "new_prediction_us": 77.61797011323557,
+        "official_numeric_cost_parameters_unchanged": true,
+        "old_APE_Decimal": "67.083538694670621710526315789473684210526315789473684210526315789473684210526316",
+        "old_APE_percent": 67.08353869467062,
+        "old_prediction_us": 40.026416947280524,
+        "operator": "078_softmax",
+        "path": "run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy_capability": "same fixed/1 numeric costs and complete configuration; native math/activity correction only",
+        "source_native_functions_retained": true,
+        "strict_blind": "FAIL_NOT_CERTIFIABLE/nonblind_engineering_candidate"
+      },
+      "history_root": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/history/before_publish_reduction12_20261108_72c3abf1",
+      "new_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/_version_anchors/reduction_native12_20261107_d3c68f9a",
+      "new_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/_version_anchors/reduction_native12_20261107_d3c68f9a.json",
+      "new_source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+      "old_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/_version_anchors/v1_prediction378_20261106_45c190d2",
+      "old_anchor_object": {
+        "dev": 1804,
+        "ino": 11835928,
+        "kind": "link",
+        "mode": 511,
+        "mtime_ns": 1793969169027281011,
+        "nlink": 1,
+        "resolved": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/prediction_current",
+        "resolved_dev": 1804,
+        "resolved_ino": 4913374,
+        "target": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/prediction_current"
+      },
+      "old_current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/prediction_current",
+      "old_current_object": {
+        "dev": 1804,
+        "ino": 4913374,
+        "kind": "dir",
+        "mode": 493,
+        "mtime_ns": 1793969169159283546,
+        "nlink": 7
+      },
+      "old_history": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "old_index_row": {
+        "APE_percent": 67.08353869467062,
+        "archive_sha256": "de12a26b0e26dd2f54cab405c7e7f9a93779ff9a17b1f33d6ead2139dbd676cf",
+        "case": "078_softmax_s2_d1",
+        "case_report": "078_softmax/078_softmax_s2_d1/prediction_report.md",
+        "comparison_freeze_sha256": "85288cb7fa0acc428fe5f07b69e963f3dfb56ad7f67c72a8625fcbd6cfc8f6e7",
+        "comparison_package": "078_softmax/078_softmax_s2_d1/prediction_current/comparison/compare_v1_m4_20261106_d4b18a62",
+        "comparison_status": "completed",
+        "current_package": "078_softmax/078_softmax_s2_d1/prediction_current",
+        "history": "078_softmax/078_softmax_s2_d1/history/before_publish_v1_m4_20261106_d4b18a62/prediction_current",
+        "input_freeze_sha256": "8dfa39bcd5f748d810ee9f661b3d0aa55320f729510547bc460693d347253f36",
+        "measurement_core_P50_us": 121.6,
+        "model_revision": "8ed8dd8c9f78a566721392b744aa0a0a382bf255ec6d2ed4b10cfd9d0d650f43",
+        "operator": "078_softmax",
+        "original_run": "078_softmax/078_softmax_s2_d1/runs/v1_prediction378_20261106_45c190d2/attempts/predict_data_r01",
+        "output_freeze_sha256": "6d6d108031e2839afb71ad7fe280ef0b0305fcc405cb793ed95c12ff295fe612",
+        "package_freeze_sha256": "5b0cead01f42a77801223cb6592d985ef0c38533fd1cc1fe1dd29223859cba7c",
+        "policy": "c500.m2.fixed/1",
+        "prediction_us": 40.026416947280524,
+        "publication_freeze_sha256": "62a8ebf573227c03dfd7c14165dc86146e706186100eb198044cdb42824c477f",
+        "scope": "All fields cover admitted original logsumexp/softmax/log_softmax inputs. Bounded witness uses synthetic values and two source tiles for long rows; it is not the deleted original input, device final-ISA/FTZ proof, or physical-cost certification.",
+        "status": "success",
+        "strict_blind": "FAIL_NOT_CERTIFIABLE",
+        "version_registry": "078_softmax/078_softmax_s2_d1/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+      },
+      "old_real_payload": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/prediction_current",
+      "old_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/_version_anchors/v1_prediction378_20261106_45c190d2.json",
+      "old_registry_object": {
+        "dev": 1804,
+        "ino": 11835929,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969169027281011,
+        "nlink": 1,
+        "sha256": "73899f45a175bb8e94dd64a9748a0ed7fe2c742537311b2671178a2f2f93a15b",
+        "size": 584
+      },
+      "old_report": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/prediction_report.md",
+      "old_report_object": {
+        "dev": 1804,
+        "ino": 9866513,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969169211284544,
+        "nlink": 1,
+        "sha256": "5b542bb1f956c3a0e917d15e9c1466cb2a16ad8f6fb6be54feed292731166009",
+        "size": 564
+      },
+      "old_was_history_link": false,
+      "operator": "078_softmax",
+      "relocate_old_route": true
+    },
+    {
+      "candidate_row": {
+        "analyze": "pass",
+        "audits": {
+          "evidence": "pass",
+          "export": "pass",
+          "native_value": "pass",
+          "program": "pass"
+        },
+        "case": "078_softmax_s2_d2",
+        "configuration_sha256": "10bbbff13fce267ce7ce810a74de0cbf96445abb3f2ddbdccf42cc9ab90af5e6",
+        "core_launch": "main_kernel",
+        "input_freeze_sha256": "e06a901918a3e08466500d366c66cbb443759dc6533f4b00c48a9939d13b50a7",
+        "latency_us": 78.82089981454612,
+        "native_functions_unchanged": true,
+        "operator": "078_softmax",
+        "output_freeze_sha256": "36913ea033c1351d321d825c54f1604755d1c5ed8438d1972120b1f7bd836553",
+        "path": "run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy": "c500.m2.fixed/1",
+        "program_sha256": "458d0947d461cb457d72c647e9b1e5d9a940b8bd615d28b44a26359a48e3ada9",
+        "replay": "pass",
+        "replay_checks": {
+          "analysis_result": {
+            "JSON_equal": true,
+            "sha256": "79caa1ffd7d209b512b05d478ba1af4615d40476a473a4809229c8906559cf51",
+            "sha256_equal": true
+          },
+          "configuration": {
+            "JSON_equal": true,
+            "sha256": "10bbbff13fce267ce7ce810a74de0cbf96445abb3f2ddbdccf42cc9ab90af5e6",
+            "sha256_equal": true
+          },
+          "perfetto": {
+            "JSON_equal": true,
+            "sha256": "ffb42836c0d980533e1fe4e137f200fff354dbf988dbc707e43e427b30fb15ec",
+            "sha256_equal": true
+          },
+          "prediction": {
+            "JSON_equal": true,
+            "sha256": "8674892da9d1cc50660d3042137a367f25f4b639fa0c45db1aeb49d17d8b8c6c",
+            "sha256_equal": true
+          },
+          "program_snapshot": {
+            "JSON_equal": true,
+            "sha256": "d88d4f7bd8351652c91a955cfec955032cf78f06e8c39b3815ee20cf0987ec52",
+            "sha256_equal": true
+          }
+        },
+        "seconds": 5.306278523989022,
+        "source_ir_corrected": true,
+        "source_revision": "df249078a30e285de7290c800bbad387c7ab5a802178ab578855d1d4abc7a9a9",
+        "status": "complete"
+      },
+      "case": "078_softmax_s2_d2",
+      "comparison": {
+        "case": "078_softmax_s2_d2",
+        "category": "Reduction",
+        "comparison_scope": "all12 new candidates retained; formal current unchanged",
+        "delta_APE_percentage_points": -33.305703011045324,
+        "measurement_core_MCPTI_P50_us": 116.48,
+        "new_APE_Decimal": "32.330958263610817307692307692307692307692307692307692307692307692307692307692308",
+        "new_APE_percent": 32.33095826361082,
+        "new_prediction_us": 78.82089981454612,
+        "official_numeric_cost_parameters_unchanged": true,
+        "old_APE_Decimal": "65.636661274656143543956043956043956043956043956043956043956043956043956043956044",
+        "old_APE_percent": 65.63666127465615,
+        "old_prediction_us": 40.026416947280524,
+        "operator": "078_softmax",
+        "path": "run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy_capability": "same fixed/1 numeric costs and complete configuration; native math/activity correction only",
+        "source_native_functions_retained": true,
+        "strict_blind": "FAIL_NOT_CERTIFIABLE/nonblind_engineering_candidate"
+      },
+      "history_root": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/history/before_publish_reduction12_20261108_72c3abf1",
+      "new_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/_version_anchors/reduction_native12_20261107_d3c68f9a",
+      "new_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/_version_anchors/reduction_native12_20261107_d3c68f9a.json",
+      "new_source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+      "old_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/_version_anchors/v1_prediction378_20261106_45c190d2",
+      "old_anchor_object": {
+        "dev": 1804,
+        "ino": 11835934,
+        "kind": "link",
+        "mode": 511,
+        "mtime_ns": 1793969169259285465,
+        "nlink": 1,
+        "resolved": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/prediction_current",
+        "resolved_dev": 1804,
+        "resolved_ino": 4982810,
+        "target": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/prediction_current"
+      },
+      "old_current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/prediction_current",
+      "old_current_object": {
+        "dev": 1804,
+        "ino": 4982810,
+        "kind": "dir",
+        "mode": 493,
+        "mtime_ns": 1793969169395288076,
+        "nlink": 7
+      },
+      "old_history": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "old_index_row": {
+        "APE_percent": 65.63666127465615,
+        "archive_sha256": "806e078d7120da2e19f8923e5126812ac6a63d64bce868b4205790869897ac3c",
+        "case": "078_softmax_s2_d2",
+        "case_report": "078_softmax/078_softmax_s2_d2/prediction_report.md",
+        "comparison_freeze_sha256": "a6a19d09db626a052f968ed7b361754032695f4f50e39712c93563e05836e855",
+        "comparison_package": "078_softmax/078_softmax_s2_d2/prediction_current/comparison/compare_v1_m4_20261106_d4b18a62",
+        "comparison_status": "completed",
+        "current_package": "078_softmax/078_softmax_s2_d2/prediction_current",
+        "history": "078_softmax/078_softmax_s2_d2/history/before_publish_v1_m4_20261106_d4b18a62/prediction_current",
+        "input_freeze_sha256": "26f609eb14b3a9fb1496ab2ef72ae38f25b125339449d3be27e9d2e76ea95908",
+        "measurement_core_P50_us": 116.48,
+        "model_revision": "8ed8dd8c9f78a566721392b744aa0a0a382bf255ec6d2ed4b10cfd9d0d650f43",
+        "operator": "078_softmax",
+        "original_run": "078_softmax/078_softmax_s2_d2/runs/v1_prediction378_20261106_45c190d2/attempts/predict_data_r01",
+        "output_freeze_sha256": "edc42a83bc83874cb4cc9e4f9b2081265af007a0ace1744d4b3d41d9afaff7c9",
+        "package_freeze_sha256": "648bd44e9f7624066ecc9fed5235023bdda5297b04f8ae8544cf533eb819c5d6",
+        "policy": "c500.m2.fixed/1",
+        "prediction_us": 40.026416947280524,
+        "publication_freeze_sha256": "82a2a1e56ed8bb75cf5d9d2cb84998d86b8f4797c4cfa2b5670e71217567ffc6",
+        "scope": "All fields cover admitted original logsumexp/softmax/log_softmax inputs. Bounded witness uses synthetic values and two source tiles for long rows; it is not the deleted original input, device final-ISA/FTZ proof, or physical-cost certification.",
+        "status": "success",
+        "strict_blind": "FAIL_NOT_CERTIFIABLE",
+        "version_registry": "078_softmax/078_softmax_s2_d2/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+      },
+      "old_real_payload": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/prediction_current",
+      "old_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/_version_anchors/v1_prediction378_20261106_45c190d2.json",
+      "old_registry_object": {
+        "dev": 1804,
+        "ino": 11835935,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969169259285465,
+        "nlink": 1,
+        "sha256": "e582e67eb01688d63b9bbcb2894dce6bcfb69a7851838addfe24619db0487d09",
+        "size": 584
+      },
+      "old_report": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/prediction_report.md",
+      "old_report_object": {
+        "dev": 1804,
+        "ino": 9866516,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969169447289075,
+        "nlink": 1,
+        "sha256": "189127113961e3f2649778d419ca06121a5373a5d5a7423948fe1be7cde79376",
+        "size": 565
+      },
+      "old_was_history_link": false,
+      "operator": "078_softmax",
+      "relocate_old_route": true
+    },
+    {
+      "candidate_row": {
+        "analyze": "pass",
+        "audits": {
+          "evidence": "pass",
+          "export": "pass",
+          "native_value": "pass",
+          "program": "pass"
+        },
+        "case": "079_log_softmax_s1_d1",
+        "configuration_sha256": "10bbbff13fce267ce7ce810a74de0cbf96445abb3f2ddbdccf42cc9ab90af5e6",
+        "core_launch": "main_kernel",
+        "input_freeze_sha256": "f04791c952674f4eccc4e2ee718e7bf38af1ee8cf5a4dd65b51d081c40dc4159",
+        "latency_us": 41.23050178360431,
+        "native_functions_unchanged": true,
+        "operator": "079_log_softmax",
+        "output_freeze_sha256": "48d618c67e7426baebbfa24abb4c82fdee33de7e3dec33af411ffd653c5a303e",
+        "path": "run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy": "c500.m2.fixed/1",
+        "program_sha256": "80700c568cb051552b872565daba561eac7fd94340ea830a0fa15d4fb80b8795",
+        "replay": "pass",
+        "replay_checks": {
+          "analysis_result": {
+            "JSON_equal": true,
+            "sha256": "8b105bfc022ceb8e7206cb47ca8db955699f832487628892771f5bbeea7bcacb",
+            "sha256_equal": true
+          },
+          "configuration": {
+            "JSON_equal": true,
+            "sha256": "10bbbff13fce267ce7ce810a74de0cbf96445abb3f2ddbdccf42cc9ab90af5e6",
+            "sha256_equal": true
+          },
+          "perfetto": {
+            "JSON_equal": true,
+            "sha256": "f11d1a98f83eb0d7b457670ee9ea7fb42f6120b4f50bc46147f7c0f3165e3c85",
+            "sha256_equal": true
+          },
+          "prediction": {
+            "JSON_equal": true,
+            "sha256": "15bac428c14ca4b6ba3602837e5929a54734b80324ae2a36a8da5cb428253a05",
+            "sha256_equal": true
+          },
+          "program_snapshot": {
+            "JSON_equal": true,
+            "sha256": "02d2e79fcdd01e23bf452b24e2eab305530725f08cf4b8f8d0e5d2c2d5203ec9",
+            "sha256_equal": true
+          }
+        },
+        "seconds": 5.3059363989159465,
+        "source_ir_corrected": true,
+        "source_revision": "df249078a30e285de7290c800bbad387c7ab5a802178ab578855d1d4abc7a9a9",
+        "status": "complete"
+      },
+      "case": "079_log_softmax_s1_d1",
+      "comparison": {
+        "case": "079_log_softmax_s1_d1",
+        "category": "Reduction",
+        "comparison_scope": "all12 new candidates retained; formal current unchanged",
+        "delta_APE_percentage_points": 48.52170585279518,
+        "measurement_core_MCPTI_P50_us": 23.552,
+        "new_APE_Decimal": "75.061573469787321671195652173913043478260869565217391304347826086956521739130435",
+        "new_APE_percent": 75.06157346978732,
+        "new_prediction_us": 41.23050178360431,
+        "official_numeric_cost_parameters_unchanged": true,
+        "old_APE_Decimal": "26.539867616992145040760869565217391304347826086956521739130434782608695652173913",
+        "old_APE_percent": 26.539867616992144,
+        "old_prediction_us": 29.80266962115399,
+        "operator": "079_log_softmax",
+        "path": "run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy_capability": "same fixed/1 numeric costs and complete configuration; native math/activity correction only",
+        "source_native_functions_retained": true,
+        "strict_blind": "FAIL_NOT_CERTIFIABLE/nonblind_engineering_candidate"
+      },
+      "history_root": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/history/before_publish_reduction12_20261108_72c3abf1",
+      "new_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/_version_anchors/reduction_native12_20261107_d3c68f9a",
+      "new_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/_version_anchors/reduction_native12_20261107_d3c68f9a.json",
+      "new_source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+      "old_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/_version_anchors/v1_prediction378_20261106_45c190d2",
+      "old_anchor_object": {
+        "dev": 1804,
+        "ino": 10543905,
+        "kind": "link",
+        "mode": 511,
+        "mtime_ns": 1793969169491289919,
+        "nlink": 1,
+        "resolved": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/prediction_current",
+        "resolved_dev": 1804,
+        "resolved_ino": 10542513,
+        "target": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/prediction_current"
+      },
+      "old_current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/prediction_current",
+      "old_current_object": {
+        "dev": 1804,
+        "ino": 10542513,
+        "kind": "dir",
+        "mode": 493,
+        "mtime_ns": 1793969169635292684,
+        "nlink": 7
+      },
+      "old_history": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "old_index_row": {
+        "APE_percent": 26.53986761699214,
+        "archive_sha256": "cff3834edf1af68a53af8f3d7cb5ed245b4f30a427a7c91ce564c9514729a93a",
+        "case": "079_log_softmax_s1_d1",
+        "case_report": "079_log_softmax/079_log_softmax_s1_d1/prediction_report.md",
+        "comparison_freeze_sha256": "67e5958cc75b4d98d5ed71753d689ec64450008ecdd728d987325388704c396d",
+        "comparison_package": "079_log_softmax/079_log_softmax_s1_d1/prediction_current/comparison/compare_v1_m4_20261106_d4b18a62",
+        "comparison_status": "completed",
+        "current_package": "079_log_softmax/079_log_softmax_s1_d1/prediction_current",
+        "history": "079_log_softmax/079_log_softmax_s1_d1/history/before_publish_v1_m4_20261106_d4b18a62/prediction_current",
+        "input_freeze_sha256": "e7685a5e464b01167d49b8bc3fcca5d844be73fe6a0378b3d32f7ba102f49cb8",
+        "measurement_core_P50_us": 23.552,
+        "model_revision": "8ed8dd8c9f78a566721392b744aa0a0a382bf255ec6d2ed4b10cfd9d0d650f43",
+        "operator": "079_log_softmax",
+        "original_run": "079_log_softmax/079_log_softmax_s1_d1/runs/v1_prediction378_20261106_45c190d2/attempts/predict_data_r01",
+        "output_freeze_sha256": "2a83283f0b1a76c71ffc43e9c75055fe9b4fe4a9f95998cccfde78b0b9d8c68c",
+        "package_freeze_sha256": "4318a3786dc7b5b49508226adf8d83542ec081dcb583f7479012fb21b63e3eb5",
+        "policy": "c500.m2.fixed/1",
+        "prediction_us": 29.80266962115399,
+        "publication_freeze_sha256": "ff7f04516b1f6a455c8f3c6cd8749fea0f7258a8c11f3c1905f2bd5643e9680c",
+        "scope": "All fields cover admitted original logsumexp/softmax/log_softmax inputs. Bounded witness uses synthetic values and two source tiles for long rows; it is not the deleted original input, device final-ISA/FTZ proof, or physical-cost certification.",
+        "status": "success",
+        "strict_blind": "FAIL_NOT_CERTIFIABLE",
+        "version_registry": "079_log_softmax/079_log_softmax_s1_d1/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+      },
+      "old_real_payload": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/prediction_current",
+      "old_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/_version_anchors/v1_prediction378_20261106_45c190d2.json",
+      "old_registry_object": {
+        "dev": 1804,
+        "ino": 10543906,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969169495289996,
+        "nlink": 1,
+        "sha256": "34f190dccd88fe9935fae80d00baa5e52120bcfe8ab7199fc02a01e5ca0ac262",
+        "size": 596
+      },
+      "old_report": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/prediction_report.md",
+      "old_report_object": {
+        "dev": 1804,
+        "ino": 9866519,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969169687293682,
+        "nlink": 1,
+        "sha256": "9f477ac3f3a9be1acbad9664c67a607cc9ec7c8acea6e82c0595bc98d96f40b7",
+        "size": 569
+      },
+      "old_was_history_link": false,
+      "operator": "079_log_softmax",
+      "relocate_old_route": true
+    },
+    {
+      "candidate_row": {
+        "analyze": "pass",
+        "audits": {
+          "evidence": "pass",
+          "export": "pass",
+          "native_value": "pass",
+          "program": "pass"
+        },
+        "case": "079_log_softmax_s1_d2",
+        "configuration_sha256": "10bbbff13fce267ce7ce810a74de0cbf96445abb3f2ddbdccf42cc9ab90af5e6",
+        "core_launch": "main_kernel",
+        "input_freeze_sha256": "ed7457c40dc4302842dd96625ede3e5aa045fc69d1904b08dc6c2789f556d2a7",
+        "latency_us": 41.71167366412854,
+        "native_functions_unchanged": true,
+        "operator": "079_log_softmax",
+        "output_freeze_sha256": "3b7d48d4827e4826c25b4edb8d3f2ace4af379dad5cdff86cf475accd10c313d",
+        "path": "run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy": "c500.m2.fixed/1",
+        "program_sha256": "85fb8182a8b53164618fe763823abd0ec2f493ad81ea665a8159144f4e42cae1",
+        "replay": "pass",
+        "replay_checks": {
+          "analysis_result": {
+            "JSON_equal": true,
+            "sha256": "5b210f4c3467a1584e4f9fdf5fcb960cf89477bcd369e92e0556da6ca979ff09",
+            "sha256_equal": true
+          },
+          "configuration": {
+            "JSON_equal": true,
+            "sha256": "10bbbff13fce267ce7ce810a74de0cbf96445abb3f2ddbdccf42cc9ab90af5e6",
+            "sha256_equal": true
+          },
+          "perfetto": {
+            "JSON_equal": true,
+            "sha256": "c9e12be3e93d0d656f7ce7fae6f54d08678f9457d76f6f3f088bf940a9f1a87b",
+            "sha256_equal": true
+          },
+          "prediction": {
+            "JSON_equal": true,
+            "sha256": "1916feaeca0a1cce1b0055da680bb39abec03346942e7d89fba5f0c0647231dd",
+            "sha256_equal": true
+          },
+          "program_snapshot": {
+            "JSON_equal": true,
+            "sha256": "1f9f5a4db92f20e24845fec0772a99b7af7b6d2365a73de0c43386008e762a5a",
+            "sha256_equal": true
+          }
+        },
+        "seconds": 5.288653372786939,
+        "source_ir_corrected": true,
+        "source_revision": "df249078a30e285de7290c800bbad387c7ab5a802178ab578855d1d4abc7a9a9",
+        "status": "complete"
+      },
+      "case": "079_log_softmax_s1_d2",
+      "comparison": {
+        "case": "079_log_softmax_s1_d2",
+        "category": "Reduction",
+        "comparison_scope": "all12 new candidates retained; formal current unchanged",
+        "delta_APE_percentage_points": 47.4689255539483,
+        "measurement_core_MCPTI_P50_us": 25.088,
+        "new_APE_Decimal": "66.261454337247050382653061224489795918367346938775510204081632653061224489795918",
+        "new_APE_percent": 66.26145433724705,
+        "new_prediction_us": 41.71167366412854,
+        "official_numeric_cost_parameters_unchanged": true,
+        "old_APE_Decimal": "18.792528783298748405612244897959183673469387755102040816326530612244897959183673",
+        "old_APE_percent": 18.79252878329875,
+        "old_prediction_us": 29.80266962115399,
+        "operator": "079_log_softmax",
+        "path": "run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy_capability": "same fixed/1 numeric costs and complete configuration; native math/activity correction only",
+        "source_native_functions_retained": true,
+        "strict_blind": "FAIL_NOT_CERTIFIABLE/nonblind_engineering_candidate"
+      },
+      "history_root": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/history/before_publish_reduction12_20261108_72c3abf1",
+      "new_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/_version_anchors/reduction_native12_20261107_d3c68f9a",
+      "new_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/_version_anchors/reduction_native12_20261107_d3c68f9a.json",
+      "new_source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+      "old_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/_version_anchors/v1_prediction378_20261106_45c190d2",
+      "old_anchor_object": {
+        "dev": 1804,
+        "ino": 10543921,
+        "kind": "link",
+        "mode": 511,
+        "mtime_ns": 1793969169735294603,
+        "nlink": 1,
+        "resolved": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/prediction_current",
+        "resolved_dev": 1804,
+        "resolved_ino": 4982892,
+        "target": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/prediction_current"
+      },
+      "old_current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/prediction_current",
+      "old_current_object": {
+        "dev": 1804,
+        "ino": 4982892,
+        "kind": "dir",
+        "mode": 493,
+        "mtime_ns": 1793969169871297214,
+        "nlink": 7
+      },
+      "old_history": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "old_index_row": {
+        "APE_percent": 18.79252878329874,
+        "archive_sha256": "733044ca5d543a4036e6d8dcde2e39cf4afd99df7e0d0fa5781cffc2f7e7e8e2",
+        "case": "079_log_softmax_s1_d2",
+        "case_report": "079_log_softmax/079_log_softmax_s1_d2/prediction_report.md",
+        "comparison_freeze_sha256": "1cbfc2a6f7f5acae0f3547b34012b1903d93f622005da7da28678b8b84f4e14b",
+        "comparison_package": "079_log_softmax/079_log_softmax_s1_d2/prediction_current/comparison/compare_v1_m4_20261106_d4b18a62",
+        "comparison_status": "completed",
+        "current_package": "079_log_softmax/079_log_softmax_s1_d2/prediction_current",
+        "history": "079_log_softmax/079_log_softmax_s1_d2/history/before_publish_v1_m4_20261106_d4b18a62/prediction_current",
+        "input_freeze_sha256": "122125ee2cf043447a9df8c99f301f2aa9c152c642b99e7b203a75e2bcf5a691",
+        "measurement_core_P50_us": 25.088,
+        "model_revision": "8ed8dd8c9f78a566721392b744aa0a0a382bf255ec6d2ed4b10cfd9d0d650f43",
+        "operator": "079_log_softmax",
+        "original_run": "079_log_softmax/079_log_softmax_s1_d2/runs/v1_prediction378_20261106_45c190d2/attempts/predict_data_r01",
+        "output_freeze_sha256": "56fab41fe936c08bc483d4b50cd69a1d3b0ff8893ba44461a554ce5b34858628",
+        "package_freeze_sha256": "07a810f75234df9b77051ed9c4ee8008dc88ab28585d058d7e27de311306ae96",
+        "policy": "c500.m2.fixed/1",
+        "prediction_us": 29.80266962115399,
+        "publication_freeze_sha256": "9d929d8f411c83279428f1ae12857b1f1e49a3a6a55a52a673df9a5d195df1bc",
+        "scope": "All fields cover admitted original logsumexp/softmax/log_softmax inputs. Bounded witness uses synthetic values and two source tiles for long rows; it is not the deleted original input, device final-ISA/FTZ proof, or physical-cost certification.",
+        "status": "success",
+        "strict_blind": "FAIL_NOT_CERTIFIABLE",
+        "version_registry": "079_log_softmax/079_log_softmax_s1_d2/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+      },
+      "old_real_payload": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/prediction_current",
+      "old_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/_version_anchors/v1_prediction378_20261106_45c190d2.json",
+      "old_registry_object": {
+        "dev": 1804,
+        "ino": 10543922,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969169735294603,
+        "nlink": 1,
+        "sha256": "3f4aa893f6e4ddbcb22a5d1d70b47e52c1ce6ae5118bf58d9d5b0fb5018791c2",
+        "size": 596
+      },
+      "old_report": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/prediction_report.md",
+      "old_report_object": {
+        "dev": 1804,
+        "ino": 9866522,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969169927298289,
+        "nlink": 1,
+        "sha256": "d20fe707eac59f9e79287bfa8e641360f01046cd3b7434adc5df895a3ac56a17",
+        "size": 569
+      },
+      "old_was_history_link": false,
+      "operator": "079_log_softmax",
+      "relocate_old_route": true
+    },
+    {
+      "candidate_row": {
+        "analyze": "pass",
+        "audits": {
+          "evidence": "pass",
+          "export": "pass",
+          "native_value": "pass",
+          "program": "pass"
+        },
+        "case": "079_log_softmax_s2_d1",
+        "configuration_sha256": "10bbbff13fce267ce7ce810a74de0cbf96445abb3f2ddbdccf42cc9ab90af5e6",
+        "core_launch": "main_kernel",
+        "input_freeze_sha256": "055e26cc50baa1e59b77a08f0f6ddadb5733d6795b14bcace7d6b83e37db4c9b",
+        "latency_us": 64.87493481068569,
+        "native_functions_unchanged": true,
+        "operator": "079_log_softmax",
+        "output_freeze_sha256": "23abcc3edf6ac1ed865659179ce919e24a99e744d11cec8a1d55e8de96368823",
+        "path": "run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy": "c500.m2.fixed/1",
+        "program_sha256": "7919734ad3ee04e28c733be28501b911a1e0d94df401aa8227ffba9280df1954",
+        "replay": "pass",
+        "replay_checks": {
+          "analysis_result": {
+            "JSON_equal": true,
+            "sha256": "7314f201a33472c31b9a03c0b02b02d7315907e82de562898aa6396f78647148",
+            "sha256_equal": true
+          },
+          "configuration": {
+            "JSON_equal": true,
+            "sha256": "10bbbff13fce267ce7ce810a74de0cbf96445abb3f2ddbdccf42cc9ab90af5e6",
+            "sha256_equal": true
+          },
+          "perfetto": {
+            "JSON_equal": true,
+            "sha256": "c0b086ef380d77ad42a099120a991a5479b1180eaabe1627d1b10441f0f625dd",
+            "sha256_equal": true
+          },
+          "prediction": {
+            "JSON_equal": true,
+            "sha256": "8e37d3ceec7aeb68a446f0b06174dac5cd080697bf274a7ed31f0d79f4979759",
+            "sha256_equal": true
+          },
+          "program_snapshot": {
+            "JSON_equal": true,
+            "sha256": "e588921fd81a0fe728accfef8e966841bf1998e922217d03a3203c2ffabc3267",
+            "sha256_equal": true
+          }
+        },
+        "seconds": 5.301260945387185,
+        "source_ir_corrected": true,
+        "source_revision": "df249078a30e285de7290c800bbad387c7ab5a802178ab578855d1d4abc7a9a9",
+        "status": "complete"
+      },
+      "case": "079_log_softmax_s2_d1",
+      "comparison": {
+        "case": "079_log_softmax_s2_d1",
+        "category": "Reduction",
+        "comparison_scope": "all12 new candidates retained; formal current unchanged",
+        "delta_APE_percentage_points": -24.898742593956364,
+        "measurement_core_MCPTI_P50_us": 106.24,
+        "new_APE_Decimal": "38.935490577291330948795180722891566265060240963855421686746987951807228915662651",
+        "new_APE_percent": 38.93549057729133,
+        "new_prediction_us": 64.87493481068569,
+        "official_numeric_cost_parameters_unchanged": true,
+        "old_APE_Decimal": "63.834233171247693900602409638554216867469879518072289156626506024096385542168675",
+        "old_APE_percent": 63.834233171247696,
+        "old_prediction_us": 38.42251067886645,
+        "operator": "079_log_softmax",
+        "path": "run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy_capability": "same fixed/1 numeric costs and complete configuration; native math/activity correction only",
+        "source_native_functions_retained": true,
+        "strict_blind": "FAIL_NOT_CERTIFIABLE/nonblind_engineering_candidate"
+      },
+      "history_root": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/history/before_publish_reduction12_20261108_72c3abf1",
+      "new_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/_version_anchors/reduction_native12_20261107_d3c68f9a",
+      "new_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/_version_anchors/reduction_native12_20261107_d3c68f9a.json",
+      "new_source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+      "old_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/_version_anchors/v1_prediction378_20261106_45c190d2",
+      "old_anchor_object": {
+        "dev": 1804,
+        "ino": 10543927,
+        "kind": "link",
+        "mode": 511,
+        "mtime_ns": 1793969169975299211,
+        "nlink": 1,
+        "resolved": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/prediction_current",
+        "resolved_dev": 1804,
+        "resolved_ino": 4982974,
+        "target": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/prediction_current"
+      },
+      "old_current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/prediction_current",
+      "old_current_object": {
+        "dev": 1804,
+        "ino": 4982974,
+        "kind": "dir",
+        "mode": 493,
+        "mtime_ns": 1793969170119301975,
+        "nlink": 7
+      },
+      "old_history": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "old_index_row": {
+        "APE_percent": 63.834233171247675,
+        "archive_sha256": "48a26e338c066419a93d88b481a21daa712d6ffbb0b6658bc6d9bcfa118515c5",
+        "case": "079_log_softmax_s2_d1",
+        "case_report": "079_log_softmax/079_log_softmax_s2_d1/prediction_report.md",
+        "comparison_freeze_sha256": "0e1aef05cc2c2c67bc86bf3edc59efd2f09deaf7039c723210fd459fd390675b",
+        "comparison_package": "079_log_softmax/079_log_softmax_s2_d1/prediction_current/comparison/compare_v1_m4_20261106_d4b18a62",
+        "comparison_status": "completed",
+        "current_package": "079_log_softmax/079_log_softmax_s2_d1/prediction_current",
+        "history": "079_log_softmax/079_log_softmax_s2_d1/history/before_publish_v1_m4_20261106_d4b18a62/prediction_current",
+        "input_freeze_sha256": "1edc61e1aaa87f78275bcb363f263f2cafa57c360544f424404159492599aca0",
+        "measurement_core_P50_us": 106.24,
+        "model_revision": "8ed8dd8c9f78a566721392b744aa0a0a382bf255ec6d2ed4b10cfd9d0d650f43",
+        "operator": "079_log_softmax",
+        "original_run": "079_log_softmax/079_log_softmax_s2_d1/runs/v1_prediction378_20261106_45c190d2/attempts/predict_data_r01",
+        "output_freeze_sha256": "7c307a8018e4480ce3681005a411255d1408ea305c0396c5496ed533dbf07340",
+        "package_freeze_sha256": "b8ce7163b3a826cb6ffa3d65b70aabdf3deb743016fa6b21e0a39ede841d8979",
+        "policy": "c500.m2.fixed/1",
+        "prediction_us": 38.42251067886645,
+        "publication_freeze_sha256": "90b605e2e39fb23193aa6d8fc2b6aa7ebf0a6436217405fc1dd7f23caeb2ea6a",
+        "scope": "All fields cover admitted original logsumexp/softmax/log_softmax inputs. Bounded witness uses synthetic values and two source tiles for long rows; it is not the deleted original input, device final-ISA/FTZ proof, or physical-cost certification.",
+        "status": "success",
+        "strict_blind": "FAIL_NOT_CERTIFIABLE",
+        "version_registry": "079_log_softmax/079_log_softmax_s2_d1/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+      },
+      "old_real_payload": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/prediction_current",
+      "old_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/_version_anchors/v1_prediction378_20261106_45c190d2.json",
+      "old_registry_object": {
+        "dev": 1804,
+        "ino": 10543928,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969169975299211,
+        "nlink": 1,
+        "sha256": "f55c79e8338bf30881a51247ad96933ffc066e33853333cb985da3e8987bf997",
+        "size": 596
+      },
+      "old_report": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/prediction_report.md",
+      "old_report_object": {
+        "dev": 1804,
+        "ino": 9866525,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969170171302974,
+        "nlink": 1,
+        "sha256": "951d453714add443211007dd0e23e6ff62ed38d6c7444cb4482c2f983e1caa3b",
+        "size": 569
+      },
+      "old_was_history_link": false,
+      "operator": "079_log_softmax",
+      "relocate_old_route": true
+    },
+    {
+      "candidate_row": {
+        "analyze": "pass",
+        "audits": {
+          "evidence": "pass",
+          "export": "pass",
+          "native_value": "pass",
+          "program": "pass"
+        },
+        "case": "079_log_softmax_s2_d2",
+        "configuration_sha256": "10bbbff13fce267ce7ce810a74de0cbf96445abb3f2ddbdccf42cc9ab90af5e6",
+        "core_launch": "main_kernel",
+        "input_freeze_sha256": "24f28300c359f5df06aa71ed1205d1f222d593ad887df59596a2ddf2cb8d85dd",
+        "latency_us": 66.07786451199625,
+        "native_functions_unchanged": true,
+        "operator": "079_log_softmax",
+        "output_freeze_sha256": "1f53ec91049bee192213427d4414f9296fc94672e9c28855e3130074af619653",
+        "path": "run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy": "c500.m2.fixed/1",
+        "program_sha256": "4b88788accb8bd3f57b5024c483ded899737f7ee9c5054173a2a348ff79b4b06",
+        "replay": "pass",
+        "replay_checks": {
+          "analysis_result": {
+            "JSON_equal": true,
+            "sha256": "ee7d763eabf8e92aa2e4b7c0265a79d7ae19c6cb85f6425918cadcf1f341ffb5",
+            "sha256_equal": true
+          },
+          "configuration": {
+            "JSON_equal": true,
+            "sha256": "10bbbff13fce267ce7ce810a74de0cbf96445abb3f2ddbdccf42cc9ab90af5e6",
+            "sha256_equal": true
+          },
+          "perfetto": {
+            "JSON_equal": true,
+            "sha256": "e4f4ccf43bc2cb865aab94c51ccde1eb6e83d63eb3631c6225483254bd9c860a",
+            "sha256_equal": true
+          },
+          "prediction": {
+            "JSON_equal": true,
+            "sha256": "4419ccbf429b5f8b39f49e3ca1ce90397845c6ed79bd1e56fa4a1e78e86b1591",
+            "sha256_equal": true
+          },
+          "program_snapshot": {
+            "JSON_equal": true,
+            "sha256": "e3a5af95ddf8a682ac08d41d753879dbe33fe28fd23e627ac5ec208313687122",
+            "sha256_equal": true
+          }
+        },
+        "seconds": 5.311842347960919,
+        "source_ir_corrected": true,
+        "source_revision": "df249078a30e285de7290c800bbad387c7ab5a802178ab578855d1d4abc7a9a9",
+        "status": "complete"
+      },
+      "case": "079_log_softmax_s2_d2",
+      "comparison": {
+        "case": "079_log_softmax_s2_d2",
+        "category": "Reduction",
+        "comparison_scope": "all12 new candidates retained; formal current unchanged",
+        "delta_APE_percentage_points": -27.770880696828605,
+        "measurement_core_MCPTI_P50_us": 99.584,
+        "new_APE_Decimal": "33.646103277638727104755784061696658097686375321336760925449871465295629820051414",
+        "new_APE_percent": 33.64610327763873,
+        "new_prediction_us": 66.07786451199625,
+        "official_numeric_cost_parameters_unchanged": true,
+        "old_APE_Decimal": "61.416983974467334109897172236503856041131105398457583547557840616966580976863753",
+        "old_APE_percent": 61.416983974467335,
+        "old_prediction_us": 38.42251067886645,
+        "operator": "079_log_softmax",
+        "path": "run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+        "policy_capability": "same fixed/1 numeric costs and complete configuration; native math/activity correction only",
+        "source_native_functions_retained": true,
+        "strict_blind": "FAIL_NOT_CERTIFIABLE/nonblind_engineering_candidate"
+      },
+      "history_root": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/history/before_publish_reduction12_20261108_72c3abf1",
+      "new_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/_version_anchors/reduction_native12_20261107_d3c68f9a",
+      "new_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/_version_anchors/reduction_native12_20261107_d3c68f9a.json",
+      "new_source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01",
+      "old_anchor": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/_version_anchors/v1_prediction378_20261106_45c190d2",
+      "old_anchor_object": {
+        "dev": 1804,
+        "ino": 10543933,
+        "kind": "link",
+        "mode": 511,
+        "mtime_ns": 1793969170219303895,
+        "nlink": 1,
+        "resolved": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/prediction_current",
+        "resolved_dev": 1804,
+        "resolved_ino": 10542595,
+        "target": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/prediction_current"
+      },
+      "old_current": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/prediction_current",
+      "old_current_object": {
+        "dev": 1804,
+        "ino": 10542595,
+        "kind": "dir",
+        "mode": 493,
+        "mtime_ns": 1793969170355306506,
+        "nlink": 7
+      },
+      "old_history": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "old_index_row": {
+        "APE_percent": 61.41698397446733,
+        "archive_sha256": "42a9c5848a07c9315fa0e525c656b3417340d7b688668e6903a0da7542720575",
+        "case": "079_log_softmax_s2_d2",
+        "case_report": "079_log_softmax/079_log_softmax_s2_d2/prediction_report.md",
+        "comparison_freeze_sha256": "205a99a7af8d3223170841b4b9822a5647b0888adf8973e860587250b17b258b",
+        "comparison_package": "079_log_softmax/079_log_softmax_s2_d2/prediction_current/comparison/compare_v1_m4_20261106_d4b18a62",
+        "comparison_status": "completed",
+        "current_package": "079_log_softmax/079_log_softmax_s2_d2/prediction_current",
+        "history": "079_log_softmax/079_log_softmax_s2_d2/history/before_publish_v1_m4_20261106_d4b18a62/prediction_current",
+        "input_freeze_sha256": "bc56627c8b41a0b2b7c1c223901ecbcff829787cfe5f6dde7b0bc97dddbbc086",
+        "measurement_core_P50_us": 99.584,
+        "model_revision": "8ed8dd8c9f78a566721392b744aa0a0a382bf255ec6d2ed4b10cfd9d0d650f43",
+        "operator": "079_log_softmax",
+        "original_run": "079_log_softmax/079_log_softmax_s2_d2/runs/v1_prediction378_20261106_45c190d2/attempts/predict_data_r01",
+        "output_freeze_sha256": "62a1b19cf4feacc9ef2cc19b1dd92a7bbdfc7cd0c990c2805229917ecc901ff2",
+        "package_freeze_sha256": "09962415f38ed151fd55b48ce12cacf3ae187403a8aa1e7e994ab2c735929d03",
+        "policy": "c500.m2.fixed/1",
+        "prediction_us": 38.42251067886645,
+        "publication_freeze_sha256": "d6c00c3fb774325ef0af99cec9d13e9110d6ccb1f6cad43af8f4b4c0ca5aeab6",
+        "scope": "All fields cover admitted original logsumexp/softmax/log_softmax inputs. Bounded witness uses synthetic values and two source tiles for long rows; it is not the deleted original input, device final-ISA/FTZ proof, or physical-cost certification.",
+        "status": "success",
+        "strict_blind": "FAIL_NOT_CERTIFIABLE",
+        "version_registry": "079_log_softmax/079_log_softmax_s2_d2/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+      },
+      "old_real_payload": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/prediction_current",
+      "old_registry": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/_version_anchors/v1_prediction378_20261106_45c190d2.json",
+      "old_registry_object": {
+        "dev": 1804,
+        "ino": 10543934,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969170219303895,
+        "nlink": 1,
+        "sha256": "c5fe395df6942c78a6ac88636fc199e10cf4e02be4756311aaa726b60761ce4d",
+        "size": 596
+      },
+      "old_report": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/prediction_report.md",
+      "old_report_object": {
+        "dev": 1804,
+        "ino": 9866528,
+        "kind": "file",
+        "mode": 420,
+        "mtime_ns": 1793969170411307581,
+        "nlink": 1,
+        "sha256": "8e428aa8b57980985b4e1d5420b1f27622964c2d02b76e465cd79ccb211e026f",
+        "size": 569
+      },
+      "old_was_history_link": false,
+      "operator": "079_log_softmax",
+      "relocate_old_route": true
+    }
+  ],
+  "historical_resolution": "longest-prefix map, preserve original science/manifest bytes;12 relocated old version routes fixed to history; raw archived routing snapshots are provenance only",
+  "moves": [
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2",
+      "kind": "preserved_pre_resume_rename",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/_version_anchors/v1_prediction378_20261106_45c190d2"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2.json",
+      "kind": "preserved_pre_resume_rename",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "kind": "preserved_pre_resume_rename",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/prediction_current"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/_version_anchors/v1_prediction378_20261106_45c190d2.json",
+      "kind": "preserved_pre_resume_rename",
+      "source": "/data/c500/c500_learning/run/ts_c500_reduction12_publish_20261108_72c3abf1/staging/077_logsumexp_s1_d1/old_registry.json"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/prediction_current",
+      "kind": "preserved_pre_resume_rename",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/_version_anchors/reduction_native12_20261107_d3c68f9a.json",
+      "kind": "preserved_pre_resume_rename",
+      "source": "/data/c500/c500_learning/run/ts_c500_reduction12_publish_20261108_72c3abf1/staging/077_logsumexp_s1_d1/new_registry.json"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/prediction_current/dependency_locations.json",
+      "kind": "preserved_pre_resume_rename",
+      "source": "/data/c500/c500_learning/run/ts_c500_reduction12_publish_20261108_72c3abf1/staging/077_logsumexp_s1_d1/dependency_locations.json"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/prediction_current/publication_report.json",
+      "kind": "preserved_pre_resume_rename",
+      "source": "/data/c500/c500_learning/run/ts_c500_reduction12_publish_20261108_72c3abf1/staging/077_logsumexp_s1_d1/publication_report.json"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/prediction_current/publication_report.md",
+      "kind": "preserved_pre_resume_rename",
+      "source": "/data/c500/c500_learning/run/ts_c500_reduction12_publish_20261108_72c3abf1/staging/077_logsumexp_s1_d1/publication_report.md"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/prediction_report.md",
+      "kind": "old_root_report",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d1/prediction_report.md"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/_version_anchors/v1_prediction378_20261106_45c190d2"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2.json",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "kind": "old_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/prediction_current"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/prediction_current",
+      "kind": "new_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/prediction_report.md",
+      "kind": "old_root_report",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s1_d2/prediction_report.md"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/_version_anchors/v1_prediction378_20261106_45c190d2"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2.json",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "kind": "old_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/prediction_current"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/prediction_current",
+      "kind": "new_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/prediction_report.md",
+      "kind": "old_root_report",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d1/prediction_report.md"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/_version_anchors/v1_prediction378_20261106_45c190d2"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2.json",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "kind": "old_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/prediction_current"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/prediction_current",
+      "kind": "new_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/prediction_report.md",
+      "kind": "old_root_report",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/077_logsumexp/077_logsumexp_s2_d2/prediction_report.md"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/_version_anchors/v1_prediction378_20261106_45c190d2"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2.json",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "kind": "old_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/prediction_current"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/prediction_current",
+      "kind": "new_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/prediction_report.md",
+      "kind": "old_root_report",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d1/prediction_report.md"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/_version_anchors/v1_prediction378_20261106_45c190d2"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2.json",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "kind": "old_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/prediction_current"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/prediction_current",
+      "kind": "new_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/prediction_report.md",
+      "kind": "old_root_report",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s1_d2/prediction_report.md"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/_version_anchors/v1_prediction378_20261106_45c190d2"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2.json",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "kind": "old_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/prediction_current"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/prediction_current",
+      "kind": "new_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/prediction_report.md",
+      "kind": "old_root_report",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d1/prediction_report.md"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/_version_anchors/v1_prediction378_20261106_45c190d2"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2.json",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "kind": "old_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/prediction_current"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/prediction_current",
+      "kind": "new_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/prediction_report.md",
+      "kind": "old_root_report",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/078_softmax/078_softmax_s2_d2/prediction_report.md"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/_version_anchors/v1_prediction378_20261106_45c190d2"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2.json",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "kind": "old_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/prediction_current"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/prediction_current",
+      "kind": "new_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/prediction_report.md",
+      "kind": "old_root_report",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d1/prediction_report.md"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/_version_anchors/v1_prediction378_20261106_45c190d2"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2.json",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "kind": "old_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/prediction_current"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/prediction_current",
+      "kind": "new_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/prediction_report.md",
+      "kind": "old_root_report",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s1_d2/prediction_report.md"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/_version_anchors/v1_prediction378_20261106_45c190d2"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2.json",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "kind": "old_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/prediction_current"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/prediction_current",
+      "kind": "new_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/prediction_report.md",
+      "kind": "old_root_report",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d1/prediction_report.md"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/_version_anchors/v1_prediction378_20261106_45c190d2"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/v1_prediction378_20261106_45c190d2.json",
+      "kind": "old_routing_snapshot",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/_version_anchors/v1_prediction378_20261106_45c190d2.json"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/history/before_publish_reduction12_20261108_72c3abf1/prediction_current",
+      "kind": "old_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/prediction_current"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/prediction_current",
+      "kind": "new_current_payload",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/runs/reduction_native12_20261107_d3c68f9a/attempts/predict_r01"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/history/before_publish_reduction12_20261108_72c3abf1/previous_routing/prediction_report.md",
+      "kind": "old_root_report",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/079_log_softmax/079_log_softmax_s2_d2/prediction_report.md"
+    },
+    {
+      "destination": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/history/before_publish_reduction12_20261108_72c3abf1/current_prediction_index.json",
+      "kind": "old_global_index",
+      "source": "/data/c500/c500_learning/run/150Test_TS_predict_20261030/current_prediction_index.json"
+    }
+  ],
+  "new_fixed_source_aliases": 12,
+  "publish_id": "reduction12_20261108_72c3abf1"
+}

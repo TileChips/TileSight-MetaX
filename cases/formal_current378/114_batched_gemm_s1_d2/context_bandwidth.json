@@ -1,0 +1,25 @@
+{
+  "active_AP": 16,
+  "architecture_budget_Bps": {
+    "ddr": 1589122048196.6082,
+    "l2": 3686477000000.0
+  },
+  "case": "114_batched_gemm_s1_d2",
+  "core_launch": "_bmm_main_kernel",
+  "lookup_group": "ap16_t256",
+  "memory_scope": "total read-throughput budget shared by reads/writes in TS; hot-cache L2 proxy",
+  "residency": 1,
+  "source_measurement": "/data/c500/c500_learning/run/c500_bandwidth15_peak_20261120_6a58f1d2/bandwidth_lookup15.json",
+  "source_measurement_sha256": "cc5b92a027da7bdcf528d77fc350f1ce3ef2072d13880c654afb77c589f0a315",
+  "target_latency_used": false,
+  "threads_per_CTA": 256,
+  "total_AP": 104,
+  "total_budget_Bps": {
+    "ddr": 134085705151.85048,
+    "l2": 216034200360.546
+  },
+  "util": {
+    "ddr": 0.08437722282188186,
+    "l2": 0.058601803391299064
+  }
+}

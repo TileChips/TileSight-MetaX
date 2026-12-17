@@ -1,0 +1,407 @@
+{
+  "schema": "tilesight.program/1",
+  "name": "case_55",
+  "launches": [
+    {
+      "name": "launch_00",
+      "body": {
+        "type": "Sequence",
+        "name": null,
+        "children": [
+          {
+            "op_id": "r0000_l1_global_to_register",
+            "actor": "compute",
+            "reads": [],
+            "writes": [],
+            "timing": null,
+            "latency_extra_s": null,
+            "metadata": {
+              "policy": "c500.compiled-source-projection/1",
+              "source_line": 1,
+              "source_ports": [
+                "llvm_inputs"
+              ]
+            },
+            "type": "Load",
+            "source": "global",
+            "destination": "register",
+            "engine": "ldst",
+            "access": null,
+            "bytes": 4096.0
+          },
+          {
+            "op_id": "r0000_l1_scalar",
+            "actor": "compute",
+            "reads": [],
+            "writes": [],
+            "timing": null,
+            "latency_extra_s": null,
+            "metadata": {
+              "policy": "c500.compiled-source-projection/1",
+              "source_line": 1
+            },
+            "type": "Compute",
+            "spec": {
+              "type": "ElementwiseOpSpec",
+              "op_id": "compiled.scalar",
+              "operands": [
+                {
+                  "name": "logical_inputs",
+                  "shape": [
+                    1
+                  ],
+                  "storage_dtype": "fp32",
+                  "access": "identity",
+                  "index_map": {}
+                }
+              ],
+              "result": {
+                "name": "logical_results",
+                "shape": [
+                  1
+                ],
+                "storage_dtype": "fp32"
+              },
+              "operations": [
+                {
+                  "op_class": "add",
+                  "count": 5120.0,
+                  "engine": "cuda",
+                  "dtype": "fp32",
+                  "semantic_flops_per_op": 1.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "and",
+                  "count": 4864.0,
+                  "engine": "cuda",
+                  "dtype": "fp32",
+                  "semantic_flops_per_op": 0.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "fadd",
+                  "count": 256.0,
+                  "engine": "cuda",
+                  "dtype": "fp32",
+                  "semantic_flops_per_op": 0.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "fcmp",
+                  "count": 256.0,
+                  "engine": "cuda",
+                  "dtype": "fp32",
+                  "semantic_flops_per_op": 0.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "fmul",
+                  "count": 2048.0,
+                  "engine": "cuda",
+                  "dtype": "fp16",
+                  "semantic_flops_per_op": 0.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "fmul",
+                  "count": 256.0,
+                  "engine": "cuda",
+                  "dtype": "fp32",
+                  "semantic_flops_per_op": 0.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "lshr",
+                  "count": 6912.0,
+                  "engine": "cuda",
+                  "dtype": "fp32",
+                  "semantic_flops_per_op": 0.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "mul",
+                  "count": 5120.0,
+                  "engine": "cuda",
+                  "dtype": "fp32",
+                  "semantic_flops_per_op": 1.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "or",
+                  "count": 1024.0,
+                  "engine": "cuda",
+                  "dtype": "fp32",
+                  "semantic_flops_per_op": 0.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "shl",
+                  "count": 1792.0,
+                  "engine": "cuda",
+                  "dtype": "fp32",
+                  "semantic_flops_per_op": 0.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "trunc",
+                  "count": 3840.0,
+                  "engine": "cuda",
+                  "dtype": "fp32",
+                  "semantic_flops_per_op": 0.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "uitofp",
+                  "count": 256.0,
+                  "engine": "cuda",
+                  "dtype": "fp32",
+                  "semantic_flops_per_op": 0.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "xor",
+                  "count": 9984.0,
+                  "engine": "cuda",
+                  "dtype": "fp32",
+                  "semantic_flops_per_op": 0.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                },
+                {
+                  "op_class": "zext",
+                  "count": 2560.0,
+                  "engine": "cuda",
+                  "dtype": "fp32",
+                  "semantic_flops_per_op": 0.0,
+                  "issue_equivalent_flops_per_op": 1.0,
+                  "attrs": {}
+                }
+              ],
+              "compute_dtype": "fp32",
+              "accumulation_dtype": "fp32",
+              "attrs": {}
+            },
+            "engine": null,
+            "effective_fraction": 1.0
+          },
+          {
+            "op_id": "r0000_l1_register_to_global",
+            "actor": "compute",
+            "reads": [],
+            "writes": [],
+            "timing": null,
+            "latency_extra_s": null,
+            "metadata": {
+              "destination_ports": [
+                "llvm_outputs"
+              ],
+              "policy": "c500.compiled-source-projection/1",
+              "source_line": 1
+            },
+            "type": "Store",
+            "source": "register",
+            "destination": "global",
+            "engine": "ldst",
+            "access": null,
+            "bytes": 4096.0
+          }
+        ]
+      },
+      "work_axes": [
+        {
+          "name": "z",
+          "extent": 1
+        },
+        {
+          "name": "y",
+          "extent": 1
+        },
+        {
+          "name": "x",
+          "extent": 2048
+        }
+      ],
+      "threads": 256,
+      "grid": [
+        2048,
+        1,
+        1
+      ],
+      "cluster": [
+        1,
+        1,
+        1
+      ],
+      "residency": 1,
+      "work_units": null,
+      "scheduler": "static_dispatch",
+      "dispatch_order": "linear_block_id",
+      "requires_arch": [],
+      "metadata": {
+        "block_xyz": [
+          256,
+          1,
+          1
+        ],
+        "policy": "c500.compiled-source-projection/1",
+        "source": "main_kernel"
+      },
+      "cta_schedule": {
+        "sm_count": 104,
+        "resident_limit": 4,
+        "phase_ids": [
+          "r0000_l1_global_to_register",
+          "r0000_l1_scalar",
+          "r0000_l1_register_to_global"
+        ],
+        "cache_ctas": [],
+        "stripe_orders": [
+          [
+            19,
+            [
+              0,
+              0,
+              1,
+              2,
+              1,
+              0,
+              2,
+              1,
+              3,
+              2,
+              3,
+              4,
+              3,
+              4,
+              5,
+              4,
+              5,
+              6,
+              5,
+              6,
+              7,
+              6,
+              7,
+              8,
+              7,
+              8,
+              9,
+              8,
+              9,
+              10,
+              9,
+              10,
+              11,
+              10,
+              11,
+              12,
+              11,
+              12,
+              13,
+              12,
+              13,
+              14,
+              13,
+              14,
+              15,
+              14,
+              15,
+              16,
+              15,
+              16,
+              17,
+              16,
+              17,
+              18,
+              17,
+              18,
+              18
+            ]
+          ],
+          [
+            20,
+            [
+              0,
+              0,
+              1,
+              2,
+              1,
+              0,
+              2,
+              1,
+              3,
+              2,
+              3,
+              4,
+              3,
+              4,
+              5,
+              4,
+              5,
+              6,
+              5,
+              6,
+              7,
+              6,
+              7,
+              8,
+              7,
+              8,
+              9,
+              8,
+              9,
+              10,
+              9,
+              10,
+              11,
+              10,
+              11,
+              12,
+              11,
+              12,
+              13,
+              12,
+              13,
+              14,
+              13,
+              14,
+              15,
+              14,
+              15,
+              16,
+              15,
+              16,
+              17,
+              16,
+              17,
+              18,
+              17,
+              18,
+              19,
+              18,
+              19,
+              19
+            ]
+          ]
+        ]
+      },
+      "buffers": [],
+      "storage_groups": []
+    }
+  ],
+  "edges": [],
+  "metadata": {}
+}
