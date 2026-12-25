@@ -205,3 +205,10 @@ print(result.prediction_field, result.prediction_us)
 ```
 
 3. 将有效 Program、配置、目标字段、证据摘要、预测值和完整 AnalysisResult 冻结到新目录。用独立 CPU 进程经 `load_frozen()` 和 `run()` 重放，确认完整结果一致后，再按相同计时范围与 P50 比较。不要用目标时延反推成本，也不要覆盖现有两套冻结目录。
+
+## 致谢
+
+感谢以下社区和项目对本项目的支持：
+
+- [tile-ai 社区](https://github.com/tile-ai/) 提供指导和支持。
+- [TileSight](https://github.com/tile-ai/TileSight) 提供重要参考。
